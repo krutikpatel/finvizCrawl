@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html",
+    "fetched_at": "2026-12-15T07:00:03.582570-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Tesla (TSLA) stock rose more than 2% in premarket trading on Tuesday after the company announced that European Union member states backed a plan to allow the automaker to roll out its assisted-driving software. At least 15 of the EU's 27 member states voted in favor of approving the system. The European Commission said it would adopt a decision in January authorizing Dutch regulators to grant EU-wide approval.\nThe software, sold in the US as Full Self-Driving (Supervised), goes by Tesla Assisted Driving in Europe. It can steer, accelerate, and brake, while requiring drivers to watch the road and be ready to take over. The Netherlands gave the system provisional approval in April, and it's now available in a dozen EU countries.\nCEO Elon Musk has argued that the software could help sell more cars. On Tesla's July 2025 earnings call, he called supervised FSD \"a huge selling point\" and said he expected European sales to \"improve significantly once we are able to give customers the same experience that they have in the US.\"\nTesla's EU registrations were already rebounding ahead of the vote, rising nearly 70% year over year through October. Chinese rival BYD's registrations rose 151% over the same period, putting it ahead of Tesla at about 237,000 vehicles to 198,000, according to European Automobile Manufacturers' Association data.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+    "text_blocks": [
+      "Tesla (TSLA) stock rose more than 2% in premarket trading on Tuesday after the company announced that European Union member states backed a plan to allow the automaker to roll out its assisted-driving software. At least 15 of the EU's 27 member states voted in favor of approving the system. The European Commission said it would adopt a decision in January authorizing Dutch regulators to grant EU-wide approval.",
+      "The software, sold in the US as Full Self-Driving (Supervised), goes by Tesla Assisted Driving in Europe. It can steer, accelerate, and brake, while requiring drivers to watch the road and be ready to take over. The Netherlands gave the system provisional approval in April, and it's now available in a dozen EU countries.",
+      "CEO Elon Musk has argued that the software could help sell more cars. On Tesla's July 2025 earnings call, he called supervised FSD \"a huge selling point\" and said he expected European sales to \"improve significantly once we are able to give customers the same experience that they have in the US.\"",
+      "Tesla's EU registrations were already rebounding ahead of the vote, rising nearly 70% year over year through October. Chinese rival BYD's registrations rose 151% over the same period, putting it ahead of Tesla at about 237,000 vehicles to 198,000, according to European Automobile Manufacturers' Association data.",
+      "Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/clickhouse-raises-500-million-ceo-153200621.html",
+    "fetched_at": "2026-12-15T07:00:41.910114-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "ClickHouse raises $500 million as CEO flags cost of AI queries",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "ClickHouse raised $500 million in a funding round announced Monday, lifting the database company's valuation to $25 billion from $15 billion in January.\nThe growth equity team at Goldman Sachs Alternatives led the Series E round, which drew new investors Qube Research & Technologies and Archerman Capital.\nClickHouse also secured backing from returning investors including Bessemer Venture Partners, Coatue Management and Index Ventures.\nAlongside the financing, the company announced the appointment of Palo Alto Networks Chairman and CEO Nikesh Arora to its board.\nThe company plans to spend more on research and development and on bringing its products to large enterprises.\nIts expansion plans cover managed Postgres databases, tools for tracking system performance, AI engineering tools and security.\nClickHouse CEO Aaron Katz said a single AI task can generate hundreds of database queries, making costs a concern when millions of agents run those tasks.\nThe company now serves more than 5,000 customers, including Visa Inc (NYSE:V, XETRA:3V64), Cisco Systems Inc (NASDAQ:CSCO, XETRA:CIS), Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) and Tesla Inc (NASDAQ:TSLA).",
+    "text_blocks": [
+      "ClickHouse raised $500 million in a funding round announced Monday, lifting the database company's valuation to $25 billion from $15 billion in January.",
+      "The growth equity team at Goldman Sachs Alternatives led the Series E round, which drew new investors Qube Research & Technologies and Archerman Capital.",
+      "ClickHouse also secured backing from returning investors including Bessemer Venture Partners, Coatue Management and Index Ventures.",
+      "Alongside the financing, the company announced the appointment of Palo Alto Networks Chairman and CEO Nikesh Arora to its board.",
+      "The company plans to spend more on research and development and on bringing its products to large enterprises.",
+      "Its expansion plans cover managed Postgres databases, tools for tracking system performance, AI engineering tools and security.",
+      "ClickHouse CEO Aaron Katz said a single AI task can generate hundreds of database queries, making costs a concern when millions of agents run those tasks.",
+      "The company now serves more than 5,000 customers, including Visa Inc (NYSE:V, XETRA:3V64), Cisco Systems Inc (NASDAQ:CSCO, XETRA:CIS), Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) and Tesla Inc (NASDAQ:TSLA)."
+    ],
+    "html": null
+  }
+}

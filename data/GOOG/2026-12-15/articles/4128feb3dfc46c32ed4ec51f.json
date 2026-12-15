@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/australia-says-big-tech-failing-110643606.html",
+    "fetched_at": "2026-12-15T07:00:22.873835-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "SYDNEY, Dec 15 (Reuters) - The world's biggest social media companies are falling short in tackling child sexual abuse material, including AI-generated and livestreamed content, Australia's internet regulator said on Tuesday.\nMany in the industry are failing to use tools to detect online abuse material despite them being available, eSafety said in a transparency report.\nCommissioner Julie Inman Grant said the findings of the report, which tracked Apple, Discord, Google, Meta, Microsoft, Snap and WhatsApp, were \"deeply concerning\".\n\"Technology companies continue to offer new products, features and increasingly powerful AI capabilities, but too many are failing to develop and deploy the safeguards needed to prevent those same technologies being used to facilitate the sexual abuse and exploitation of children,\" Inman Grant said.\n\"The question is not whether solutions exist, but whether companies are willing to use them.\"\nThe report said there were \"persistent safety gaps\" in the detection and prevention of child abuse material.\nThe issue was particularly evident for newly created material, including AI-generated and livestreamed content.\nGoogle had no proactive detection of new child sexual abuse material across Gmail, Google Chat, Google Meet or Google Messages, it said.\nMicrosoft did not use tools to proactively detect new abuse images on OneDrive, Outlook.com or Teams, and had cut staff focused on trust and safety by 72% to 57, according to the report.\nMeta had no proactive detection of livestreamed abuse in video calls, while Discord also had no tools to proactively detect live online abuse material. Snap and WhatsApp did not use tools to proactively detect the material in video calls, the report found.\n\"Children are being groomed and coerced in real time through video calls, offenders are exploiting private messaging services, and AI is creating entirely new pathways for abuse,\" Inman Grant said.\nMeta — owner of Facebook, Instagram and Threads, three of the biggest platforms with more than 3 billion users worldwide — has said previously it prohibits graphic videos.\neSafety noted there had been improvements in how companies detected and removed abuse material that had been identified by reporting hotlines and law enforcement.\nThe report is the fourth and final one to be published as part of a two-year transparency exercise. In 2024, eSafety directed the platforms to report every six months on measures they had taken to address child exploitation and abuse material.",
+    "text_blocks": [
+      "SYDNEY, Dec 15 (Reuters) - The world's biggest social media companies are falling short in tackling child sexual abuse material, including AI-generated and livestreamed content, Australia's internet regulator said on Tuesday.",
+      "Many in the industry are failing to use tools to detect online abuse material despite them being available, eSafety said in a transparency report.",
+      "Commissioner Julie Inman Grant said the findings of the report, which tracked Apple, Discord, Google, Meta, Microsoft, Snap and WhatsApp, were \"deeply concerning\".",
+      "\"Technology companies continue to offer new products, features and increasingly powerful AI capabilities, but too many are failing to develop and deploy the safeguards needed to prevent those same technologies being used to facilitate the sexual abuse and exploitation of children,\" Inman Grant said.",
+      "\"The question is not whether solutions exist, but whether companies are willing to use them.\"",
+      "The report said there were \"persistent safety gaps\" in the detection and prevention of child abuse material.",
+      "The issue was particularly evident for newly created material, including AI-generated and livestreamed content.",
+      "Google had no proactive detection of new child sexual abuse material across Gmail, Google Chat, Google Meet or Google Messages, it said.",
+      "Microsoft did not use tools to proactively detect new abuse images on OneDrive, Outlook.com or Teams, and had cut staff focused on trust and safety by 72% to 57, according to the report.",
+      "Meta had no proactive detection of livestreamed abuse in video calls, while Discord also had no tools to proactively detect live online abuse material. Snap and WhatsApp did not use tools to proactively detect the material in video calls, the report found.",
+      "\"Children are being groomed and coerced in real time through video calls, offenders are exploiting private messaging services, and AI is creating entirely new pathways for abuse,\" Inman Grant said.",
+      "Meta — owner of Facebook, Instagram and Threads, three of the biggest platforms with more than 3 billion users worldwide — has said previously it prohibits graphic videos.",
+      "eSafety noted there had been improvements in how companies detected and removed abuse material that had been identified by reporting hotlines and law enforcement.",
+      "The report is the fourth and final one to be published as part of a two-year transparency exercise. In 2024, eSafety directed the platforms to report every six months on measures they had taken to address child exploitation and abuse material."
+    ],
+    "html": null
+  }
+}

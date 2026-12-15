@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-ceo-says-232246680.html",
+    "fetched_at": "2026-12-15T07:00:41.864212-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Palo Alto Networks CEO says the ‘genie’s out of the bottle’ as AI-powered attacks have his 300-plus cyber incident responders working 80-hour weeks",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "One of the world's biggest cybersecurity companies has its cyber incident responders working 80-hour weeks to address the growing threat of hackers fueled by AI.\nNikesh Arora, the CEO of Palo Alto Networks, said his company's 300 to 400 responders are being pushed to their limits.\n\"I think we have never seen a threat environment like this before. Nobody in cybersecurity right now has resources for incident response,\" he said at the Barclays Global Technology Conference last week. \"People are calling, saying, 'We are undergoing an attack. Please help.' We are literally backed up.\"\nPalo Alto Networks, one of the largest cybersecurity firms in the world by market cap, has 75,000 customers worldwide and more than 22,000 employees, according to its website. The company has a market value of more than $350 billion.\n\"We have 300 people, 400 people who work in this space. They are working 80 hours a week, who are calling around, trying to get resources from other people,\" Arora said.\nWhile companies across corporate America are spending billions of dollars to make their workers more productive, hackers are also using AI to supercharge their cyber threats. Cybersecurity companies are similarly deploying AI to beef up their clients' defenses, but the technology is allowing hackers to attack relentlessly with fewer resources.\nArora said hackers are using many of the same techniques as before but now have very accessible, open-source AI models to increase the pace of their attacks.\n\"The challenge is that these models are really good,\" Arora told CNBC last week. \"The genie's out of the bottle.\"\nHis comments come as companies and government agencies alike have faced a flurry of new cyber threats. Earlier this month, food delivery app DoorDash said hackers used AI to access customer information including delivery addresses. Maryland Gov. Wes Moore declared a state of emergency last week after AI-driven cyberattacks prompted officials to take the state's unemployment insurance system offline.\nRecent cyberattacks have even targeted some of America's most high-profile government agencies. Just last month, hackers broke into the FBI's National Crime Information Center, a national computer database of criminal justice information. A previous hack of the FBI's recruitment portal compromised the personal information of about 100,000 people, including some congressional staff and White House personnel.\nEven the CIA saw some of its unclassified information exposed in a hack that also affected the Office of the Director of National Intelligence and the National Geospatial-Intelligence Agency.",
+    "text_blocks": [
+      "One of the world's biggest cybersecurity companies has its cyber incident responders working 80-hour weeks to address the growing threat of hackers fueled by AI.",
+      "Nikesh Arora, the CEO of Palo Alto Networks, said his company's 300 to 400 responders are being pushed to their limits.",
+      "\"I think we have never seen a threat environment like this before. Nobody in cybersecurity right now has resources for incident response,\" he said at the Barclays Global Technology Conference last week. \"People are calling, saying, 'We are undergoing an attack. Please help.' We are literally backed up.\"",
+      "Palo Alto Networks, one of the largest cybersecurity firms in the world by market cap, has 75,000 customers worldwide and more than 22,000 employees, according to its website. The company has a market value of more than $350 billion.",
+      "\"We have 300 people, 400 people who work in this space. They are working 80 hours a week, who are calling around, trying to get resources from other people,\" Arora said.",
+      "While companies across corporate America are spending billions of dollars to make their workers more productive, hackers are also using AI to supercharge their cyber threats. Cybersecurity companies are similarly deploying AI to beef up their clients' defenses, but the technology is allowing hackers to attack relentlessly with fewer resources.",
+      "Arora said hackers are using many of the same techniques as before but now have very accessible, open-source AI models to increase the pace of their attacks.",
+      "\"The challenge is that these models are really good,\" Arora told CNBC last week. \"The genie's out of the bottle.\"",
+      "His comments come as companies and government agencies alike have faced a flurry of new cyber threats. Earlier this month, food delivery app DoorDash said hackers used AI to access customer information including delivery addresses. Maryland Gov. Wes Moore declared a state of emergency last week after AI-driven cyberattacks prompted officials to take the state's unemployment insurance system offline.",
+      "Recent cyberattacks have even targeted some of America's most high-profile government agencies. Just last month, hackers broke into the FBI's National Crime Information Center, a national computer database of criminal justice information. A previous hack of the FBI's recruitment portal compromised the personal information of about 100,000 people, including some congressional staff and White House personnel.",
+      "Even the CIA saw some of its unclassified information exposed in a hack that also affected the Office of the Director of National Intelligence and the National Geospatial-Intelligence Agency."
+    ],
+    "html": null
+  }
+}

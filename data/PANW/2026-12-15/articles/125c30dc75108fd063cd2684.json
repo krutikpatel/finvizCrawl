@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/database-startup-clickhouse-targets-2028-170058771.html",
+    "fetched_at": "2026-12-15T07:00:41.861405-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Database startup ClickHouse targets 2028 IPO following $500M round - Bloomberg",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Database management startup ClickHouse Inc. has secured $500 million in a Series E financing round led by Goldman Sachs' growth equity arm, lifting its post-money valuation to $25.5 billion as enterprise demand for artificial intelligence infrastructure accelerates. Chief Executive Officer Aaron Katz told Bloomberg in an interview that the company expects to surpass $500 million in annualized revenue by the end of 2026, doubling its May run rate and positioning the business for a potential initial public offering as early as 2028.\nThe financing, which drew participation from existing backers including Benchmark and Coatue Management, bolsters ClickHouse's balance sheet to more than $1 billion in cash. Alongside the capital injection, Palo Alto Networks Inc. Chairman and CEO Nikesh Arora is joining the company's board, adding seasoned public-market governance experience ahead of a prospective listing.\nSpun out of Yandex in 2021, ClickHouse has emerged as a critical data layer for autonomous AI agents that require rapid, low-latency querying across vast enterprise datasets. Major AI developers, including Anthropic PBC, OpenAI, Harvey, and Sierra Technologies Inc., rely on the platform to power agentic workflows and evaluate applications.\nThat adoption has propelled ClickHouse's customer base past 5,000 organizations, up from more than 3,000 in January, while pushing net revenue retention above 200%. While lead investor Goldman Sachs is not yet a commercial client, Katz noted the bank is exploring deploying the technology alongside other major financial institutions.\nStrategically, ClickHouse is encroaching on the core territories of established enterprise software incumbents by offering lower costs and faster query execution. Its architecture competes directly with Snowflake Inc. in centralized data warehousing, Datadog Inc. in software observability, and Databricks Inc. in real-time data processing.\nManagement plans to deploy a portion of the fresh capital toward further consolidation, building on a track record of eight acquisitions, including three in 2026, most recently database-cloning startup Xata. Katz indicated to Bloomberg that ClickHouse is currently finalizing a ninth transaction within the business intelligence sector.",
+    "text_blocks": [
+      "Investing.com -- Database management startup ClickHouse Inc. has secured $500 million in a Series E financing round led by Goldman Sachs' growth equity arm, lifting its post-money valuation to $25.5 billion as enterprise demand for artificial intelligence infrastructure accelerates. Chief Executive Officer Aaron Katz told Bloomberg in an interview that the company expects to surpass $500 million in annualized revenue by the end of 2026, doubling its May run rate and positioning the business for a potential initial public offering as early as 2028.",
+      "The financing, which drew participation from existing backers including Benchmark and Coatue Management, bolsters ClickHouse's balance sheet to more than $1 billion in cash. Alongside the capital injection, Palo Alto Networks Inc. Chairman and CEO Nikesh Arora is joining the company's board, adding seasoned public-market governance experience ahead of a prospective listing.",
+      "Spun out of Yandex in 2021, ClickHouse has emerged as a critical data layer for autonomous AI agents that require rapid, low-latency querying across vast enterprise datasets. Major AI developers, including Anthropic PBC, OpenAI, Harvey, and Sierra Technologies Inc., rely on the platform to power agentic workflows and evaluate applications.",
+      "That adoption has propelled ClickHouse's customer base past 5,000 organizations, up from more than 3,000 in January, while pushing net revenue retention above 200%. While lead investor Goldman Sachs is not yet a commercial client, Katz noted the bank is exploring deploying the technology alongside other major financial institutions.",
+      "Strategically, ClickHouse is encroaching on the core territories of established enterprise software incumbents by offering lower costs and faster query execution. Its architecture competes directly with Snowflake Inc. in centralized data warehousing, Datadog Inc. in software observability, and Databricks Inc. in real-time data processing.",
+      "Management plans to deploy a portion of the fresh capital toward further consolidation, building on a track record of eight acquisitions, including three in 2026, most recently database-cloning startup Xata. Katz indicated to Bloomberg that ClickHouse is currently finalizing a ninth transaction within the business intelligence sector."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adds-microsoft-focus-list-122950934.html",
+    "fetched_at": "2026-12-15T07:00:25.655325-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "JPMorgan adds Microsoft to focus list, calls selloff concerns overblown",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- JPMorgan has added Microsoft (NASDAQ: MSFT) to its Analyst Focus List, describing the stock's recent pullback as an attractive entry point.\nThe bank maintained an Overweight rating and a December 2027 price target of $625 on the stock.\nAnalyst Samik Chatterjee noted that the shares have derated from 27 times forward earnings to 21 times on concerns about a potential slowdown at a frontier AI model lab and the impact on Azure growth.\n\"The challenges are much more muted than investors currently anticipate,\" he wrote.\nChatterjee expects Microsoft 365 commercial cloud growth to keep accelerating through the year, despite a one- to two-percentage-point headwind from outages in the fiscal second quarter.\nHe sees upselling to premium subscriptions as the main driver over the medium term, alongside rapid adoption of Copilot.\nOn Azure, the analyst said execution has driven the recent acceleration. He believes revenue sharing with a leading frontier model lab has contributed far less than investors presume.\nCapital spending is forecast to rise 63% in fiscal 2027. Even so, Chatterjee said cash generation in the core business and greater discipline than other hyperscalers should limit the size of any capital raises needed.\nThe stock trades at 21 times 2027 consensus earnings, against an estimated 18% annual earnings growth rate through fiscal 2031. The $625 target is based on a 24-times multiple.\nOriginal Article\nJPMorgan adds Microsoft to focus list, calls selloff concerns overblown\nInvestor sentiment not at bear levels that usually end a selloff: BofA\nPremarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster's jump",
+    "text_blocks": [
+      "Investing.com -- JPMorgan has added Microsoft (NASDAQ: MSFT) to its Analyst Focus List, describing the stock's recent pullback as an attractive entry point.",
+      "The bank maintained an Overweight rating and a December 2027 price target of $625 on the stock.",
+      "Analyst Samik Chatterjee noted that the shares have derated from 27 times forward earnings to 21 times on concerns about a potential slowdown at a frontier AI model lab and the impact on Azure growth.",
+      "\"The challenges are much more muted than investors currently anticipate,\" he wrote.",
+      "Chatterjee expects Microsoft 365 commercial cloud growth to keep accelerating through the year, despite a one- to two-percentage-point headwind from outages in the fiscal second quarter.",
+      "He sees upselling to premium subscriptions as the main driver over the medium term, alongside rapid adoption of Copilot.",
+      "On Azure, the analyst said execution has driven the recent acceleration. He believes revenue sharing with a leading frontier model lab has contributed far less than investors presume.",
+      "Capital spending is forecast to rise 63% in fiscal 2027. Even so, Chatterjee said cash generation in the core business and greater discipline than other hyperscalers should limit the size of any capital raises needed.",
+      "The stock trades at 21 times 2027 consensus earnings, against an estimated 18% annual earnings growth rate through fiscal 2031. The $625 target is based on a 24-times multiple.",
+      "Original Article",
+      "JPMorgan adds Microsoft to focus list, calls selloff concerns overblown",
+      "Investor sentiment not at bear levels that usually end a selloff: BofA",
+      "Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster's jump"
+    ],
+    "html": null
+  }
+}

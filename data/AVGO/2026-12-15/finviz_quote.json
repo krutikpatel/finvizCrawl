@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "finviz",
+    "url": "https://finviz.com/stock?t=AVGO",
+    "fetched_at": "2026-12-15T07:00:26.623385-08:00"
+  },
+  "company": {
+    "name": "Broadcom Inc",
+    "sector": "Show Previous News",
+    "industry": null,
+    "country": null
+  },
+  "price": {
+    "value": 353.62,
+    "change": null,
+    "change_percent": null
+  },
+  "snapshot_table": {
+    "Index": "NDX, S&P 500, RUI",
+    "Market Cap": "1688.07B",
+    "Enterprise Value": "1716.67B",
+    "Income": "45.47B",
+    "Sales": "106.53B",
+    "Book/sh": "20.88",
+    "Cash/sh": "6.00",
+    "Dividend Est.": "2.92 (0.83%)",
+    "Dividend TTM": "2.60 (0.74%)",
+    "Dividend Ex-Date": "Dec 21, 2026",
+    "Dividend Gr. 3/5Y": "12.22% 12.54%",
+    "Payout": "27.93%",
+    "Employees": "33000",
+    "IPO": "Aug 06, 2009"
+  },
+  "raw": null
+}

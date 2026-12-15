@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/clickhouse-raises-500m-series-e-101926786.html",
+    "fetched_at": "2026-12-15T07:00:41.869332-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "ClickHouse raises $500m Series E at $25bn valuation",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Database management startup ClickHouse has raised $500m in a Series E funding round led by Growth Equity at Goldman Sachs Alternatives at a valuation of $25bn.\nThe valuation marks an increase from $15bn at its Series D in January 2026, less than a year ago.\nThe company also announced that Nikesh Arora, chairman and CEO of Palo Alto Networks, has joined its board of directors.\nArora has led Palo Alto Networks since 2018 and previously held senior roles at SoftBank Group and Google. He also sits on the board of Uber.\nArora said: \"Every conversation I have with customers comes back to the same point - AI is only as good as the data underneath it. Today, most enterprises have that data spread across dozens of tools that don't talk to each other.\n\"That doesn't work when agents need answers in real time. ClickHouse has built the foundation the leading AI companies already run on, and I'm looking forward to helping Aaron and the team scale it.\"\nClickHouse said it plans to direct the capital towards research and development (R&D) across its platform and towards expanding its commercial operations with large enterprise customers.\nAreas of investment include ClickHouse Managed Postgres, ClickHouse Observability, ClickHouse Security, and Langfuse, alongside its existing analytics and data warehousing services.\nThe company now claims to serve more than 5,000 customers, including Tesla, Visa, Meta, Cisco, Lovable, Ramp, and Sierra.\nClickHouse CEO and co-founder Aaron Katz said: \"AI agents are changing the standards for data infrastructure. A single task can trigger hundreds of queries, and when you multiply that across millions of agents, the costs can get out of hand fast.\n\"This investment lets us deliver even more value to our customers as we go after the huge opportunity to build the data platform that puts AI to work at massive scale without the cost and complexity holding them back.\"\nNew investors taking part in the round were Archerman Capital and Qube Research & Technologies (QRT).\nExisting backers also joined the financing. These included BDT & MSD Partners, Bessemer Venture Partners, Benchmark Capital Advisors, Coatue Management, Index Ventures, Hanabi Capital, J.P. Morgan Private Capital, 20VC, Lightspeed Venture Partners, and T. Rowe Price Associates.\n\"ClickHouse raises $500m Series E at $25bn valuation\" was originally created and published by Verdict, a GlobalData owned brand.",
+    "text_blocks": [
+      "Database management startup ClickHouse has raised $500m in a Series E funding round led by Growth Equity at Goldman Sachs Alternatives at a valuation of $25bn.",
+      "The valuation marks an increase from $15bn at its Series D in January 2026, less than a year ago.",
+      "The company also announced that Nikesh Arora, chairman and CEO of Palo Alto Networks, has joined its board of directors.",
+      "Arora has led Palo Alto Networks since 2018 and previously held senior roles at SoftBank Group and Google. He also sits on the board of Uber.",
+      "Arora said: \"Every conversation I have with customers comes back to the same point - AI is only as good as the data underneath it. Today, most enterprises have that data spread across dozens of tools that don't talk to each other.",
+      "\"That doesn't work when agents need answers in real time. ClickHouse has built the foundation the leading AI companies already run on, and I'm looking forward to helping Aaron and the team scale it.\"",
+      "ClickHouse said it plans to direct the capital towards research and development (R&D) across its platform and towards expanding its commercial operations with large enterprise customers.",
+      "Areas of investment include ClickHouse Managed Postgres, ClickHouse Observability, ClickHouse Security, and Langfuse, alongside its existing analytics and data warehousing services.",
+      "The company now claims to serve more than 5,000 customers, including Tesla, Visa, Meta, Cisco, Lovable, Ramp, and Sierra.",
+      "ClickHouse CEO and co-founder Aaron Katz said: \"AI agents are changing the standards for data infrastructure. A single task can trigger hundreds of queries, and when you multiply that across millions of agents, the costs can get out of hand fast.",
+      "\"This investment lets us deliver even more value to our customers as we go after the huge opportunity to build the data platform that puts AI to work at massive scale without the cost and complexity holding them back.\"",
+      "New investors taking part in the round were Archerman Capital and Qube Research & Technologies (QRT).",
+      "Existing backers also joined the financing. These included BDT & MSD Partners, Bessemer Venture Partners, Benchmark Capital Advisors, Coatue Management, Index Ventures, Hanabi Capital, J.P. Morgan Private Capital, 20VC, Lightspeed Venture Partners, and T. Rowe Price Associates.",
+      "\"ClickHouse raises $500m Series E at $25bn valuation\" was originally created and published by Verdict, a GlobalData owned brand."
+    ],
+    "html": null
+  }
+}

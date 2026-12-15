@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html",
+    "fetched_at": "2026-12-15T07:00:22.865523-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Alphabet may have the upper hand in AI agents despite early Gemini setback: Jefferies",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Alphabet Inc (NASDAQ:GOOG) has an edge over Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) in the longer-term race to commercialize AI agents, despite Google's Gemini Agent lagging Meta's Muse in early tests, according to Jefferies.\nMuse took about a minute to build a playlist compared with 10 minutes for Gemini, with both offering similar recommendations.\nMuse also followed up on earlier requests and suggested next steps, and several testers said they were more inclined to use Muse again.\nRead more about Meta Platforms Inc\nGemini's strength showed up when testers connected the agent to Google services, including Gmail, Calendar, and Drive, within 30 seconds, while the same team hesitated to give Muse access to personal data.\nJefferies sees those connections and Google's existing user base as advantages for Alphabet, though Gemini Agent is still hard to find.\nJefferies rates Alphabet 'buy' and considers fears about AI search overdone after the shares fell 33% and the valuation multiple dropped 46% from their May highs.\nThe analysts see upside with Alphabet's enterprise value at 10.6 times forecast EBITDA for the next 12 months, compared with about 12 times historically, and expect improving AI capabilities and easier comparisons to support the company in 2027.",
+    "text_blocks": [
+      "Alphabet Inc (NASDAQ:GOOG) has an edge over Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) in the longer-term race to commercialize AI agents, despite Google's Gemini Agent lagging Meta's Muse in early tests, according to Jefferies.",
+      "Muse took about a minute to build a playlist compared with 10 minutes for Gemini, with both offering similar recommendations.",
+      "Muse also followed up on earlier requests and suggested next steps, and several testers said they were more inclined to use Muse again.",
+      "Read more about Meta Platforms Inc",
+      "Gemini's strength showed up when testers connected the agent to Google services, including Gmail, Calendar, and Drive, within 30 seconds, while the same team hesitated to give Muse access to personal data.",
+      "Jefferies sees those connections and Google's existing user base as advantages for Alphabet, though Gemini Agent is still hard to find.",
+      "Jefferies rates Alphabet 'buy' and considers fears about AI search overdone after the shares fell 33% and the valuation multiple dropped 46% from their May highs.",
+      "The analysts see upside with Alphabet's enterprise value at 10.6 times forecast EBITDA for the next 12 months, compared with about 12 times historically, and expect improving AI capabilities and easier comparisons to support the company in 2027."
+    ],
+    "html": null
+  }
+}

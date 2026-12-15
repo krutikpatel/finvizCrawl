@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/article/amd-just-delivered-a-massive-ai-demand-signal-not-unlike-broadcom-180056253.html",
+    "fetched_at": "2026-12-15T07:00:39.234249-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Advanced Micro Devices (AMD) is reminding investors of its strong investment thesis going into 2027.\nThe demand picture at AMD has not budged, according to Stifel analyst Ruben Roy, even as investors search for signs that the AI infrastructure boom is losing steam.\nRoy said Monday after meeting with AMD execs that \"nothing has changed over the last 8 to 10 weeks\" in its order book. Demand remains ahead of supply into the first half of 2028.\nThe customer behavior is just as telling. Roy said that \"partners have increased their order books since receiving racks.\" AMD began shipping production systems into Helios builds in September and is now scaling output with its manufacturing partners by an order of magnitude or more.\nThis is not a company trying to convince customers to buy excess chips because AI demand is shifting down a gear. It is a company trying to get enough product out the door.\nThe comparison with Broadcom (AVGO) is worth making after Broadcom's strong quarter and outlook last week.\nBoth companies are benefiting from an AI infrastructure build-out that extends well beyond the traditional GPU race. As customers build out massive AI data centers, demand is spreading across the computing, networking, and systems required to make those facilities work.\nAMD is positioning itself to capture more of that spending. Roy said management expects \"sequential growth in both server and data center AI in every quarter of 2027,\" with demand continuing to outstrip supply.\nThe server business is another potential growth engine, Roy said. AMD is targeting more than 30% server socket growth in 2027, with revenue ideally more than doubling. Higher core counts and premium server products should also lift average selling prices.\nPC and gaming demand remains weak, Roy noted, and rising high-bandwidth memory costs are a challenge. AMD says it is passing those costs through to customers rather than absorbing them.\nRoy reiterated his Buy rating and $725 price target on AMD. Shares are up 99% year to date.\nThe AI trade has plenty of skeptics right now, in no part helped by the saga at Nvidia (NVDA). AMD's latest demand update and Broadcom's huge earnings day give the AI bears something important to contend with.\nBrian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.",
+    "text_blocks": [
+      "Advanced Micro Devices (AMD) is reminding investors of its strong investment thesis going into 2027.",
+      "The demand picture at AMD has not budged, according to Stifel analyst Ruben Roy, even as investors search for signs that the AI infrastructure boom is losing steam.",
+      "Roy said Monday after meeting with AMD execs that \"nothing has changed over the last 8 to 10 weeks\" in its order book. Demand remains ahead of supply into the first half of 2028.",
+      "The customer behavior is just as telling. Roy said that \"partners have increased their order books since receiving racks.\" AMD began shipping production systems into Helios builds in September and is now scaling output with its manufacturing partners by an order of magnitude or more.",
+      "This is not a company trying to convince customers to buy excess chips because AI demand is shifting down a gear. It is a company trying to get enough product out the door.",
+      "The comparison with Broadcom (AVGO) is worth making after Broadcom's strong quarter and outlook last week.",
+      "Both companies are benefiting from an AI infrastructure build-out that extends well beyond the traditional GPU race. As customers build out massive AI data centers, demand is spreading across the computing, networking, and systems required to make those facilities work.",
+      "AMD is positioning itself to capture more of that spending. Roy said management expects \"sequential growth in both server and data center AI in every quarter of 2027,\" with demand continuing to outstrip supply.",
+      "The server business is another potential growth engine, Roy said. AMD is targeting more than 30% server socket growth in 2027, with revenue ideally more than doubling. Higher core counts and premium server products should also lift average selling prices.",
+      "PC and gaming demand remains weak, Roy noted, and rising high-bandwidth memory costs are a challenge. AMD says it is passing those costs through to customers rather than absorbing them.",
+      "Roy reiterated his Buy rating and $725 price target on AMD. Shares are up 99% year to date.",
+      "The AI trade has plenty of skeptics right now, in no part helped by the saga at Nvidia (NVDA). AMD's latest demand update and Broadcom's huge earnings day give the AI bears something important to contend with.",
+      "Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team."
+    ],
+    "html": null
+  }
+}

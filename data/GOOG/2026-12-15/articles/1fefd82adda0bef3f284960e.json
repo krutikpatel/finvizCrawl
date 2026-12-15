@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "source": {
+    "name": "article",
+    "url": "https://www.digitimes.com/news/a20261215VL211/google-investment-financing-infrastructure-technology.html",
+    "fetched_at": "2026-12-15T07:00:23.146774-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia-backed Nscale reportedly discussed Google chip deal",
+    "byline": null,
+    "published_at": null,
+    "site_name": "www.digitimes.com",
+    "language": null
+  },
+  "content": {
+    "text": "British AI cloud provider Nscale has discussed a potential equity investment from Google tied to purchases of the US technology giant's AI chips, Reuters reported, as mounting financing pressures slow the Nvidia-backed company's expansion plans.\nThe article requires paid subscription.\nSubscribe Now",
+    "text_blocks": [
+      "British AI cloud provider Nscale has discussed a potential equity investment from Google tied to purchases of the US technology giant's AI chips, Reuters reported, as mounting financing pressures slow the Nvidia-backed company's expansion plans.",
+      "The article requires paid subscription.",
+      "Subscribe Now"
+    ],
+    "html": null
+  }
+}

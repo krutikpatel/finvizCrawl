@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
+    "fetched_at": "2026-12-15T07:00:36.510988-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.\nAnalyst Edward Kelly lowered his price target to $11 from $12, arguing that Albertsons faces structural challenges that are likely to weigh on its performance.\nKelly estimates that Albertsons' prices are 10%-12% higher than Kroger's and more than 20% above value-oriented competitors such as Walmart. He warned that the significant price gaps are contributing to competitive disadvantages, while the company's relatively slow pace of investment is unlikely to meaningfully improve comparable-store sales.\nThe analyst expects Albertsons to continue losing market share, with EBITDA declines likely to persist.\nThe downgrade comes amid intensifying competition in the grocery industry, as larger retailers such as Walmart, Costco and Amazon capture a disproportionate share of industry growth. Kelly also expects grocery industry volumes to remain flat at best in 2027, adding to the challenges facing traditional food retailers.\nAlbertsons shares closed yesterday at $11.92.\nOriginal Article\nAlbertsons shares fall as Wells Fargo downgrades grocery retailer\nMetLife discloses data breach as cyber incidents hit financial services\nLegal tech platform Atticor to go public via $2.6 billion Irenic SPAC deal",
+    "text_blocks": [
+      "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.",
+      "Analyst Edward Kelly lowered his price target to $11 from $12, arguing that Albertsons faces structural challenges that are likely to weigh on its performance.",
+      "Kelly estimates that Albertsons' prices are 10%-12% higher than Kroger's and more than 20% above value-oriented competitors such as Walmart. He warned that the significant price gaps are contributing to competitive disadvantages, while the company's relatively slow pace of investment is unlikely to meaningfully improve comparable-store sales.",
+      "The analyst expects Albertsons to continue losing market share, with EBITDA declines likely to persist.",
+      "The downgrade comes amid intensifying competition in the grocery industry, as larger retailers such as Walmart, Costco and Amazon capture a disproportionate share of industry growth. Kelly also expects grocery industry volumes to remain flat at best in 2027, adding to the challenges facing traditional food retailers.",
+      "Albertsons shares closed yesterday at $11.92.",
+      "Original Article",
+      "Albertsons shares fall as Wells Fargo downgrades grocery retailer",
+      "MetLife discloses data breach as cyber incidents hit financial services",
+      "Legal tech platform Atticor to go public via $2.6 billion Irenic SPAC deal"
+    ],
+    "html": null
+  }
+}

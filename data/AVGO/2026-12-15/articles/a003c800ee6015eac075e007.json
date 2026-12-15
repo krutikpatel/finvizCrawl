@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-custom-ai-chip-sales-144306193.html",
+    "fetched_at": "2026-12-15T07:00:28.417793-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible'",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nBroadcom (NASDAQ:AVGO) reported a 270% year-over-year jump in custom AI chip sales last quarter.\nBased on Broadcom's figures, those chips generated about $16.7 billion, nearly half its revenue.\n\"As big as the custom business is, the custom business is terrible,\" Seaport Research Partners analyst Jay Goldberg said Monday on The Circuit.\nYet Goldberg had few complaints about the results, which showed Broadcom nearly doubling its adjusted operating profit.\nWhy Customers Want Custom Chips but Chipmakers Don't.\nWhen Nvidia (NASDAQ:NVDA) develops a new AI chip, it can sell it to any number of companies. Broadcom, by contrast, works with individual customers to design chips specifically for their AI models.\nCustom chips typically carry lower profit margins, Goldberg said. They also leave chipmakers dependent on a handful of customers who can take their business elsewhere with each new generation of chips.\nBroadcom shipped custom AI processors in volume to just three customers in fiscal 2026, and CEO Hock Tan expects four next year.\nFor those customers, the appeal of designing their own chips lies in how much money they could save running their AI models.\nTan gave one example during last week's earnings call. Training certain AI models involves repeatedly multiplying numbers by zero, a calculation that custom chips can skip automatically.\n\"Why do you bother to multiply zeros?\" Tan asked.\nGoogle Keeps Its Options Open\nFor nine years, Alphabet (NASDAQ:GOOGL) worked exclusively with Broadcom to design its AI chips. But last year, Google enlisted Taiwanese chipmaker MediaTek to help develop a cheaper alternative.\nHaving a second supplier could give Google greater bargaining power when negotiating prices with Broadcom.\nGoldberg, however, said Google's demand for AI chips was growing so quickly that Broadcom could lose market share and still increase sales to one of its biggest customers.\nWhat Broadcom Brings to the Table\nTan argued in March that few companies have Broadcom's expertise in bringing a new chip into mass production.\n\"Anybody can design a chip in a lab that works well. Can you produce 100,000 of those chips quickly, at yields that you can afford?\" he asked.\nThe fewer working chips a manufacturer gets from each batch, the more expensive each chip becomes.\nThat has been a concern surrounding Jalapeño, the first AI chip OpenAI designed with Broadcom. Goldberg said Broadcom's latest earnings call offered some reassurance that the project remains on track.",
+    "text_blocks": [
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Broadcom (NASDAQ:AVGO) reported a 270% year-over-year jump in custom AI chip sales last quarter.",
+      "Based on Broadcom's figures, those chips generated about $16.7 billion, nearly half its revenue.",
+      "\"As big as the custom business is, the custom business is terrible,\" Seaport Research Partners analyst Jay Goldberg said Monday on The Circuit.",
+      "Yet Goldberg had few complaints about the results, which showed Broadcom nearly doubling its adjusted operating profit.",
+      "Why Customers Want Custom Chips but Chipmakers Don't.",
+      "When Nvidia (NASDAQ:NVDA) develops a new AI chip, it can sell it to any number of companies. Broadcom, by contrast, works with individual customers to design chips specifically for their AI models.",
+      "Custom chips typically carry lower profit margins, Goldberg said. They also leave chipmakers dependent on a handful of customers who can take their business elsewhere with each new generation of chips.",
+      "Broadcom shipped custom AI processors in volume to just three customers in fiscal 2026, and CEO Hock Tan expects four next year.",
+      "For those customers, the appeal of designing their own chips lies in how much money they could save running their AI models.",
+      "Tan gave one example during last week's earnings call. Training certain AI models involves repeatedly multiplying numbers by zero, a calculation that custom chips can skip automatically.",
+      "\"Why do you bother to multiply zeros?\" Tan asked.",
+      "Google Keeps Its Options Open",
+      "For nine years, Alphabet (NASDAQ:GOOGL) worked exclusively with Broadcom to design its AI chips. But last year, Google enlisted Taiwanese chipmaker MediaTek to help develop a cheaper alternative.",
+      "Having a second supplier could give Google greater bargaining power when negotiating prices with Broadcom.",
+      "Goldberg, however, said Google's demand for AI chips was growing so quickly that Broadcom could lose market share and still increase sales to one of its biggest customers.",
+      "What Broadcom Brings to the Table",
+      "Tan argued in March that few companies have Broadcom's expertise in bringing a new chip into mass production.",
+      "\"Anybody can design a chip in a lab that works well. Can you produce 100,000 of those chips quickly, at yields that you can afford?\" he asked.",
+      "The fewer working chips a manufacturer gets from each batch, the more expensive each chip becomes.",
+      "That has been a concern surrounding Jalapeño, the first AI chip OpenAI designed with Broadcom. Goldberg said Broadcom's latest earnings call offered some reassurance that the project remains on track."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MRVL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/bank-america-names-5-top-144024593.html",
+    "fetched_at": "2026-12-15T07:00:47.521628-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Bank of America names 5 top chip stocks for 2027",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Bank of America said it favors \"selective exposure to technology inflections\" in U.S. semiconductors in 2027, naming five top picks and upgrading three stocks, while warning the sector could hit a trough in the first quarter.\nAnalysts led by Vivek Arya said global AI adoption is \"still early,\" with token demand, the agentic AI ramp, GPU rental rates and infrastructure utilization all remaining strong. The team expects most 2027 AI projects to stay on track, supporting cloud capex growth of more than 60% and semiconductor sales growth of more than 40%.\nThe analysts see growth slowing in late 2027 as token and chip pricing moderate and scrutiny of China customers and neocloud funding intensifies. BofA cut its 2028 semiconductor sales growth forecast to 8% from 12%, and its 2028 company estimates are 5% to 10% below consensus.\nThe semiconductor index has already fallen more than 40%, but rising rates, uncertainty around Nvidia and tighter scrutiny of China customers leave room for further downside, the analysts said. Past cycles suggest another decline of 10% to 15%, to 8,000 to 8,500, with a potential first-quarter trough as earnings estimates reset. The index trades at 13.5 times forward earnings, 15% below the S&P 500 and near its historical floor of about 12 times.\nBofA's top five picks are Broadcom, Marvell, Coherent, Micron and Synopsys, chosen for exposure to custom chips, connectivity and design complexity. The bank maintained a Buy rating on Nvidia but models lower estimates and a loss of ASIC share.\nBofA also upgraded Marvell and Coherent to Buy from Neutral, with price objectives of $200 and $325. It lifted Lattice to Neutral from Underperform.\nThe analysts said Marvell offers a \"differentiated way to invest in AI infrastructure,\" with limited direct reliance on frontier AI labs or neocloud financing, while Coherent is seen as \"one of the strongest ways to invest in the accelerating optical networking cycle.\"\nIn semiconductor equipment, BofA expects wafer fab equipment spending to rise 32% to $208 billion in 2027 and 18% to $246 billion in 2028. The bank favors Lam Research, Applied Materials and Teradyne.",
+    "text_blocks": [
+      "Investing.com -- Bank of America said it favors \"selective exposure to technology inflections\" in U.S. semiconductors in 2027, naming five top picks and upgrading three stocks, while warning the sector could hit a trough in the first quarter.",
+      "Analysts led by Vivek Arya said global AI adoption is \"still early,\" with token demand, the agentic AI ramp, GPU rental rates and infrastructure utilization all remaining strong. The team expects most 2027 AI projects to stay on track, supporting cloud capex growth of more than 60% and semiconductor sales growth of more than 40%.",
+      "The analysts see growth slowing in late 2027 as token and chip pricing moderate and scrutiny of China customers and neocloud funding intensifies. BofA cut its 2028 semiconductor sales growth forecast to 8% from 12%, and its 2028 company estimates are 5% to 10% below consensus.",
+      "The semiconductor index has already fallen more than 40%, but rising rates, uncertainty around Nvidia and tighter scrutiny of China customers leave room for further downside, the analysts said. Past cycles suggest another decline of 10% to 15%, to 8,000 to 8,500, with a potential first-quarter trough as earnings estimates reset. The index trades at 13.5 times forward earnings, 15% below the S&P 500 and near its historical floor of about 12 times.",
+      "BofA's top five picks are Broadcom, Marvell, Coherent, Micron and Synopsys, chosen for exposure to custom chips, connectivity and design complexity. The bank maintained a Buy rating on Nvidia but models lower estimates and a loss of ASIC share.",
+      "BofA also upgraded Marvell and Coherent to Buy from Neutral, with price objectives of $200 and $325. It lifted Lattice to Neutral from Underperform.",
+      "The analysts said Marvell offers a \"differentiated way to invest in AI infrastructure,\" with limited direct reliance on frontier AI labs or neocloud financing, while Coherent is seen as \"one of the strongest ways to invest in the accelerating optical networking cycle.\"",
+      "In semiconductor equipment, BofA expects wafer fab equipment spending to rise 32% to $208 billion in 2027 and 18% to $246 billion in 2028. The bank favors Lam Research, Applied Materials and Teradyne."
+    ],
+    "html": null
+  }
+}

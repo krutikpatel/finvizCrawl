@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AAPL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/apple-begins-shipping-mac-mini-132434097.html",
+    "fetched_at": "2026-12-15T07:00:07.227687-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Apple Inc. has begun shipping Mac mini computers assembled at its Houston manufacturing facility, with the first units scheduled to reach US customers, according to a company statement.\nThe introduction of Mac mini final assembly doubles the footprint of the Houston facility, which previously began shipping advanced artificial intelligence servers for Apple's data centres. The company expects its Houston operations to create thousands of jobs.\n\"Mac mini is one of the most capable and versatile computers we make, and we're proud that final assembly is now taking place in Houston,\" said John Ternus, Apple's CEO. \"This milestone reflects the extraordinary work of our team here and the support we've had from local leaders every step of the way.\"\nThe Houston-assembled Mac mini computers incorporate components sourced internationally, with the latest models featuring Apple's M4 and M4 Pro processors.\nApple Expands Manufacturing and Training Operations in Texas\nThe Houston facility also houses Apple's Advanced Manufacturing Center, which opened in August and provides free training sessions for small and medium-sized businesses led by the company's engineers.\nStudents from Rice University and the University of Houston have also participated in the programme.\nThe manufacturing expansion forms part of Apple's previously announced $600 billion investment commitment in the United States.\nApple expects to invest more than $60 billion in Texas between 2025 and 2028. The company already maintains a substantial presence in the state, employing more than 10,000 people at its Austin campus, its largest US campus outside its headquarters in Cupertino, California.\nApple stock price",
+    "text_blocks": [
+      "Apple Inc. has begun shipping Mac mini computers assembled at its Houston manufacturing facility, with the first units scheduled to reach US customers, according to a company statement.",
+      "The introduction of Mac mini final assembly doubles the footprint of the Houston facility, which previously began shipping advanced artificial intelligence servers for Apple's data centres. The company expects its Houston operations to create thousands of jobs.",
+      "\"Mac mini is one of the most capable and versatile computers we make, and we're proud that final assembly is now taking place in Houston,\" said John Ternus, Apple's CEO. \"This milestone reflects the extraordinary work of our team here and the support we've had from local leaders every step of the way.\"",
+      "The Houston-assembled Mac mini computers incorporate components sourced internationally, with the latest models featuring Apple's M4 and M4 Pro processors.",
+      "Apple Expands Manufacturing and Training Operations in Texas",
+      "The Houston facility also houses Apple's Advanced Manufacturing Center, which opened in August and provides free training sessions for small and medium-sized businesses led by the company's engineers.",
+      "Students from Rice University and the University of Houston have also participated in the programme.",
+      "The manufacturing expansion forms part of Apple's previously announced $600 billion investment commitment in the United States.",
+      "Apple expects to invest more than $60 billion in Texas between 2025 and 2028. The company already maintains a substantial presence in the state, employing more than 10,000 people at its Austin campus, its largest US campus outside its headquarters in Cupertino, California.",
+      "Apple stock price"
+    ],
+    "html": null
+  }
+}

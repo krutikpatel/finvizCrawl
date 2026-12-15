@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
+    "fetched_at": "2026-12-15T07:00:09.986069-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Outages continue to impact a range of companies and products in December, following hardware mishaps and cyberattacks that led to a wave of outages last month.\nAs worries over AI tools boosting hacking capabilities have grown and dragged some areas of the market lower, outages have become a near-daily subject of headlines. Hacks are only part of the story; companies are also looking to upgrade their hardware and software quickly to defend against future threats, a move that can have unintended consequences, such as the rare FAA groundstop that was blamed on an upgrade.\nReuters reported Monday that new data revealed that NASA, the Department of Energy, and the US Patent and Trademark Office are among some 80 federal, state, and local government offices targeted by hackers in recent weeks, though specific dates weren't listed. The report said that a recently revealed flaw in Microsoft software led to a sharp uptick in AI-powered hacking attempts on the agencies.\nHere's a roundup of some high-profile incidents that have taken place to date in December:\nDec. 2 to 15: Principal Financial Group shuts down its back-end systems\nAmong the most notable outages in the first half of December is the one affecting Principal Financial Group (PFG). Principal, one of the largest providers of retirement plans in the country, suffered a nearly two-week outage after the company \"identified suspicious activity\" in its systems on Dec. 2 and proactively took its systems offline.\nPrincipal said in a Dec. 15 statement that its systems are \"back online, and customers have access to the services they depend on,\" and that retirement account customers can perform transactions. The previous day, the company had said that users could log in and view their accounts and that it was \"working to restore full functionality as soon as possible.\"\nDec. 9 and 14: British financial firms face cyberattacks\nThe issue has also impacted companies outside the US. Last week, British financial services firm Hargreaves Lansdown said that a third party had stolen some customer data. On Monday, Manchester's AJ Bell said personal data of a \"small number\" of clients was exposed following a cyberattack.\nDec. 11: Maryland declares state of emergency\nMaryland Governor Wes Moore's office declared a state of emergency last Friday following a recent spate of \"cybersecurity incidents,\" including one involving the state's unemployment system. Moore said the state of emergency \"gives us the authority to adapt rules and regulations quickly, mobilize state resources, and activate agency emergency preparedness plans.\"",
+    "text_blocks": [
+      "Outages continue to impact a range of companies and products in December, following hardware mishaps and cyberattacks that led to a wave of outages last month.",
+      "As worries over AI tools boosting hacking capabilities have grown and dragged some areas of the market lower, outages have become a near-daily subject of headlines. Hacks are only part of the story; companies are also looking to upgrade their hardware and software quickly to defend against future threats, a move that can have unintended consequences, such as the rare FAA groundstop that was blamed on an upgrade.",
+      "Reuters reported Monday that new data revealed that NASA, the Department of Energy, and the US Patent and Trademark Office are among some 80 federal, state, and local government offices targeted by hackers in recent weeks, though specific dates weren't listed. The report said that a recently revealed flaw in Microsoft software led to a sharp uptick in AI-powered hacking attempts on the agencies.",
+      "Here's a roundup of some high-profile incidents that have taken place to date in December:",
+      "Dec. 2 to 15: Principal Financial Group shuts down its back-end systems",
+      "Among the most notable outages in the first half of December is the one affecting Principal Financial Group (PFG). Principal, one of the largest providers of retirement plans in the country, suffered a nearly two-week outage after the company \"identified suspicious activity\" in its systems on Dec. 2 and proactively took its systems offline.",
+      "Principal said in a Dec. 15 statement that its systems are \"back online, and customers have access to the services they depend on,\" and that retirement account customers can perform transactions. The previous day, the company had said that users could log in and view their accounts and that it was \"working to restore full functionality as soon as possible.\"",
+      "Dec. 9 and 14: British financial firms face cyberattacks",
+      "The issue has also impacted companies outside the US. Last week, British financial services firm Hargreaves Lansdown said that a third party had stolen some customer data. On Monday, Manchester's AJ Bell said personal data of a \"small number\" of clients was exposed following a cyberattack.",
+      "Dec. 11: Maryland declares state of emergency",
+      "Maryland Governor Wes Moore's office declared a state of emergency last Friday following a recent spate of \"cybersecurity incidents,\" including one involving the state's unemployment system. Moore said the state of emergency \"gives us the authority to adapt rules and regulations quickly, mobilize state resources, and activate agency emergency preparedness plans.\""
+    ],
+    "html": null
+  }
+}

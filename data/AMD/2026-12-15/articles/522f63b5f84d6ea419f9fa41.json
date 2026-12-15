@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-competitors-trying-close-chip-130000996.html",
+    "fetched_at": "2026-12-15T07:00:39.091396-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia’s Competitors Are Trying to Close the Chip Gap. Investors Want In",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Concerned about an AI bubble? Sign up for The Daily Upside for smart and actionable market news, built for investors.\n\"Move fast and break things,\" or \"slow and steady wins the race\"?\nNvidia has been on a roll. Despite the well-documented affair between its now reinstated CEO Jensen Huang and an alleged Chinese spy, the company boasted strong revenue growth on its most recent quarterly earnings call and still represents a significant chunk of many investors' portfolios. Part of the reason for this dominance is its CUDA software, which allows graphics processing units, or GPUs — chips that can run many calculations at once, key for training AI models — to process different kinds of data. (Before, GPUs could only be used for graphics in things like video games.)\n\"You have pure-play GPU competitors, like [Advanced Micro Devices] that are already public. You have hyperscalers like Google, Amazon [and] Meta that compete in the same ecosystem but also rely very heavily on Nvidia's technology,\" said David Shapiro, co-founder of the private-markets index company Open. \"Some others [are] up-and-coming. … So there's a number of competitors for folks who are looking to diversify away from Nvidia's GPUs.\"\nSign up for The Daily Upside at no cost for premium analysis on all your favorite stocks.\nREAD ALSO: SEC's Off-Channel Comms Proposal Needs Clarity, Advisors Say and Why Advisors Are Cautiously Optimistic Heading Into 2027\nChipping Away at Nvidia's Lead\nNvidia's hold on the market has meant that its role in fueling the AI boom is outsized, too. But competitors are waiting in the wings: Companies both public and private are looking to ride Nvidia's tailwinds or even offer cheaper products. One such company, the AI infrastructure and cloud computing firm Cerebras, went public earlier this year in a $5 billion IPO. Cerebras, which makes larger, wafer-style chips, claims its systems are cheaper than Nvidia's flagship GPUs. That could appeal to large companies seeking lower-cost ways to train their AI models, Shapiro said. Still, Cerebras is tackling a slightly different niche: Its products are better suited for situations where users want fast answers from AI, while Nvidia's tech is ideal for \"more thinking and depth,\" said Brian Colello, technology equity strategist at Morningstar.\nAnother area in which Nvidia could face some competition is chip supply. Last month, Amazon announced that it will expand development of its Trainium chips, allowing customers outside of Amazon Web Services to buy them for data centers beginning in late 2027. But Nvidia has a big head start due to its existing deals with chip buyers. For example, if OpenAI doesn't have the cash on hand to buy all the chips it needs, Nvidia might finance the transaction, locking OpenAI into that purchase, said Richard McWhorter, managing partner at SRM Private Wealth. \"[Nvidia will] do these circular deals: 'We'll finance it, you're going to buy from us.' … It's like me giving you 100 bucks, you giving me 100 bucks, and we both log that as revenue,\" McWhorter said. \"I don't know how many other companies are doing those types of deals with their purchasers. That's why their importance to the AI trade is so massive.\"",
+    "text_blocks": [
+      "Concerned about an AI bubble? Sign up for The Daily Upside for smart and actionable market news, built for investors.",
+      "\"Move fast and break things,\" or \"slow and steady wins the race\"?",
+      "Nvidia has been on a roll. Despite the well-documented affair between its now reinstated CEO Jensen Huang and an alleged Chinese spy, the company boasted strong revenue growth on its most recent quarterly earnings call and still represents a significant chunk of many investors' portfolios. Part of the reason for this dominance is its CUDA software, which allows graphics processing units, or GPUs — chips that can run many calculations at once, key for training AI models — to process different kinds of data. (Before, GPUs could only be used for graphics in things like video games.)",
+      "\"You have pure-play GPU competitors, like [Advanced Micro Devices] that are already public. You have hyperscalers like Google, Amazon [and] Meta that compete in the same ecosystem but also rely very heavily on Nvidia's technology,\" said David Shapiro, co-founder of the private-markets index company Open. \"Some others [are] up-and-coming. … So there's a number of competitors for folks who are looking to diversify away from Nvidia's GPUs.\"",
+      "Sign up for The Daily Upside at no cost for premium analysis on all your favorite stocks.",
+      "READ ALSO: SEC's Off-Channel Comms Proposal Needs Clarity, Advisors Say and Why Advisors Are Cautiously Optimistic Heading Into 2027",
+      "Chipping Away at Nvidia's Lead",
+      "Nvidia's hold on the market has meant that its role in fueling the AI boom is outsized, too. But competitors are waiting in the wings: Companies both public and private are looking to ride Nvidia's tailwinds or even offer cheaper products. One such company, the AI infrastructure and cloud computing firm Cerebras, went public earlier this year in a $5 billion IPO. Cerebras, which makes larger, wafer-style chips, claims its systems are cheaper than Nvidia's flagship GPUs. That could appeal to large companies seeking lower-cost ways to train their AI models, Shapiro said. Still, Cerebras is tackling a slightly different niche: Its products are better suited for situations where users want fast answers from AI, while Nvidia's tech is ideal for \"more thinking and depth,\" said Brian Colello, technology equity strategist at Morningstar.",
+      "Another area in which Nvidia could face some competition is chip supply. Last month, Amazon announced that it will expand development of its Trainium chips, allowing customers outside of Amazon Web Services to buy them for data centers beginning in late 2027. But Nvidia has a big head start due to its existing deals with chip buyers. For example, if OpenAI doesn't have the cash on hand to buy all the chips it needs, Nvidia might finance the transaction, locking OpenAI into that purchase, said Richard McWhorter, managing partner at SRM Private Wealth. \"[Nvidia will] do these circular deals: 'We'll finance it, you're going to buy from us.' … It's like me giving you 100 bucks, you giving me 100 bucks, and we both log that as revenue,\" McWhorter said. \"I don't know how many other companies are doing those types of deals with their purchasers. That's why their importance to the AI trade is so massive.\""
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-calls-microsoft-selloff-buying-130419529.html",
+    "fetched_at": "2026-12-15T07:00:25.756093-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown — Here’s Why The Analyst Is Bullish",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown — Here’s Why The Analyst Is Bullish\n-\nThe analyst believes the potential challenges are \"much more muted than investors currently anticipate.\"\n-\nOn Monday, Microsoft faced separate Azure service disruptions, while a reported IIS-related hacking campaign targeted nearly 80 U.S. government agencies, including NASA, the Department of Energy and the U.S. Patent and Trademark Office.\n-\nOpenAI's annualized revenue was around $50 billion in November, nearly 20% below its internal fourth-quarter outlook, raising questions about the growth outlook for a major customer of Microsoft's Azure cloud platform, The Wall Street Journal reported.\nJPMorgan on Tuesday added Microsoft (MSFT) to its Analyst Focus List as a growth strategy pick, viewing the stock's recent selloff as an attractive entry point amid concerns about a potential slowdown at a frontier model lab and the impact on Azure growth.\nAccording to The Fly, the analyst said the challenges are \"much more muted than investors currently anticipate.\" JPMorgan maintained its 'Overweight' rating on Microsoft with a $625 price target.\nMSFT shares traded 1.5% higher in premarket trading at the time of writing, following four consecutive sessions of declines.\nWhat's Happening With MSFT Stock Lately\nMicrosoft's recent selloff has coincided with reports that OpenAI's annualized revenue stood at around $50 billion in November, little changed from two months earlier and nearly 20% below its internal fourth-quarter outlook, The Wall Street Journal reported. OpenAI is a major customer of Microsoft's Azure cloud platform, making its growth trajectory relevant to Microsoft's cloud business.\nOn December 6, Stifel analyst Brad Reback estimated that the slowdown could reduce Azure's December-quarter growth by about $500 million, or as much as two percentage points of its growth in the December quarter.\nHowever, Microsoft's latest results showed Azure revenue rising 48% year over year in the September quarter, while Microsoft Cloud revenue increased 30% to $63.9 billion. The company also reported a 73% increase in commercial remaining performance obligations to $677 billion, reflecting contracted future revenue across its commercial business.\nOn Monday, Microsoft faced two separate service disruptions. An Azure Storage outage affecting infrastructure across multiple regions disrupted IndiGo's reservation and check-in systems in India. IndiGo canceled 287 flights and delayed another 812, affecting more than 51,000 passengers, according to Reuters. Microsoft said it had restored the affected Azure services and was monitoring the remaining impact.",
+    "text_blocks": [
+      "JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown — Here’s Why The Analyst Is Bullish",
+      "-",
+      "The analyst believes the potential challenges are \"much more muted than investors currently anticipate.\"",
+      "-",
+      "On Monday, Microsoft faced separate Azure service disruptions, while a reported IIS-related hacking campaign targeted nearly 80 U.S. government agencies, including NASA, the Department of Energy and the U.S. Patent and Trademark Office.",
+      "-",
+      "OpenAI's annualized revenue was around $50 billion in November, nearly 20% below its internal fourth-quarter outlook, raising questions about the growth outlook for a major customer of Microsoft's Azure cloud platform, The Wall Street Journal reported.",
+      "JPMorgan on Tuesday added Microsoft (MSFT) to its Analyst Focus List as a growth strategy pick, viewing the stock's recent selloff as an attractive entry point amid concerns about a potential slowdown at a frontier model lab and the impact on Azure growth.",
+      "According to The Fly, the analyst said the challenges are \"much more muted than investors currently anticipate.\" JPMorgan maintained its 'Overweight' rating on Microsoft with a $625 price target.",
+      "MSFT shares traded 1.5% higher in premarket trading at the time of writing, following four consecutive sessions of declines.",
+      "What's Happening With MSFT Stock Lately",
+      "Microsoft's recent selloff has coincided with reports that OpenAI's annualized revenue stood at around $50 billion in November, little changed from two months earlier and nearly 20% below its internal fourth-quarter outlook, The Wall Street Journal reported. OpenAI is a major customer of Microsoft's Azure cloud platform, making its growth trajectory relevant to Microsoft's cloud business.",
+      "On December 6, Stifel analyst Brad Reback estimated that the slowdown could reduce Azure's December-quarter growth by about $500 million, or as much as two percentage points of its growth in the December quarter.",
+      "However, Microsoft's latest results showed Azure revenue rising 48% year over year in the September quarter, while Microsoft Cloud revenue increased 30% to $63.9 billion. The company also reported a 73% increase in commercial remaining performance obligations to $677 billion, reflecting contracted future revenue across its commercial business.",
+      "On Monday, Microsoft faced two separate service disruptions. An Azure Storage outage affecting infrastructure across multiple regions disrupted IndiGo's reservation and check-in systems in India. IndiGo canceled 287 flights and delayed another 812, affecting more than 51,000 passengers, according to Reuters. Microsoft said it had restored the affected Azure services and was monitoring the remaining impact."
+    ],
+    "html": null
+  }
+}

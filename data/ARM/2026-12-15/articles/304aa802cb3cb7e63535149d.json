@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ARM",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html",
+    "fetched_at": "2026-12-15T07:00:44.551666-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- SoftBank Group Corp. (TYO:9984) and its majority-owned chip designer Arm Holdings ADR (NASDAQ:ARM) drew market scrutiny following cautious reports published by Hunterbrook Media and its affiliate publication The Bear Cave. The short-biased investigations allege that SoftBank has bolstered Arm's financial profile through related-party agreements while obscuring the full extent of its own debt load amid a multi-billion-dollar artificial intelligence investment push.\nIn its report, Hunterbrook Media, whose investment arm Hunterbrook Capital disclosed a short position in Arm alongside a long position in comparable securities, alleged that SoftBank pays Arm an annualized $800 million for chip design and licensing. Hunterbrook noted that Arm's annual sales to SoftBank-controlled entities climbed from roughly $4 million to $700 million over two years, accounting for 14% of Arm's total revenue and 61% of its revenue growth in the prior fiscal year. The publication further contended that SoftBank absorbs substantial engineering expenses at wholly owned chip subsidiaries Graphcore and Ampere, while Arm retains the intellectual property generated from its SoftBank-funded contracts.\nHunterbrook argued that these arrangements carry significant balance-sheet implications because SoftBank holds an 86% stake in Arm and relies on the chipmaker's equity valuation, roughly 34 times sales and 200 times trailing net profit as of December 2, for borrowing capacity. According to the report, SoftBank has borrowed $25 billion against its Arm shares, with five out of every six shares pledged to lenders, to help finance more than $80 billion in AI-related investments over the past two years. The investigation also pointed to governance overlaps, noting that Arm Chief Executive Rene Haas sits on SoftBank's board, became the conglomerate's vice chairman this week, and oversees the unit managing Graphcore and Ampere, whose employees receive phantom shares linked to Arm's stock price.\nMeanwhile, The Bear Cave's companion report contended that SoftBank faces heightened financial strain following delayed initial public offerings for two core holdings, OpenAI and data center developer SB Energy. While SoftBank reported an adjusted loan-to-value (LTV) ratio of 15.9% as of September 30, The Bear Cave calculated that adjusting for Arm's share price decline and a subsequent $10 billion capital outlay to OpenAI brings the figure closer to 23%, and to 29.5% when adding back $32 billion in margin loans against Arm and SoftBank Corp. shares. The Bear Cave further estimated that excluding an unused credit facility and the OpenAI transfer reduces SoftBank's $31.6 billion reported cash position to roughly $18.3 billion against $45 billion in loans maturing by September 2028.",
+    "text_blocks": [
+      "Investing.com -- SoftBank Group Corp. (TYO:9984) and its majority-owned chip designer Arm Holdings ADR (NASDAQ:ARM) drew market scrutiny following cautious reports published by Hunterbrook Media and its affiliate publication The Bear Cave. The short-biased investigations allege that SoftBank has bolstered Arm's financial profile through related-party agreements while obscuring the full extent of its own debt load amid a multi-billion-dollar artificial intelligence investment push.",
+      "In its report, Hunterbrook Media, whose investment arm Hunterbrook Capital disclosed a short position in Arm alongside a long position in comparable securities, alleged that SoftBank pays Arm an annualized $800 million for chip design and licensing. Hunterbrook noted that Arm's annual sales to SoftBank-controlled entities climbed from roughly $4 million to $700 million over two years, accounting for 14% of Arm's total revenue and 61% of its revenue growth in the prior fiscal year. The publication further contended that SoftBank absorbs substantial engineering expenses at wholly owned chip subsidiaries Graphcore and Ampere, while Arm retains the intellectual property generated from its SoftBank-funded contracts.",
+      "Hunterbrook argued that these arrangements carry significant balance-sheet implications because SoftBank holds an 86% stake in Arm and relies on the chipmaker's equity valuation, roughly 34 times sales and 200 times trailing net profit as of December 2, for borrowing capacity. According to the report, SoftBank has borrowed $25 billion against its Arm shares, with five out of every six shares pledged to lenders, to help finance more than $80 billion in AI-related investments over the past two years. The investigation also pointed to governance overlaps, noting that Arm Chief Executive Rene Haas sits on SoftBank's board, became the conglomerate's vice chairman this week, and oversees the unit managing Graphcore and Ampere, whose employees receive phantom shares linked to Arm's stock price.",
+      "Meanwhile, The Bear Cave's companion report contended that SoftBank faces heightened financial strain following delayed initial public offerings for two core holdings, OpenAI and data center developer SB Energy. While SoftBank reported an adjusted loan-to-value (LTV) ratio of 15.9% as of September 30, The Bear Cave calculated that adjusting for Arm's share price decline and a subsequent $10 billion capital outlay to OpenAI brings the figure closer to 23%, and to 29.5% when adding back $32 billion in margin loans against Arm and SoftBank Corp. shares. The Bear Cave further estimated that excluding an unused credit facility and the OpenAI transfer reduces SoftBank's $31.6 billion reported cash position to roughly $18.3 billion against $45 billion in loans maturing by September 2028."
+    ],
+    "html": null
+  }
+}

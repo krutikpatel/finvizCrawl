@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "source": {
+    "name": "article",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november/card/tech-stocks-are-having-a-moment-on-tuesday-thanks-to-oracle-56V7a4YBbkMxMIDkiBKn?mod=mw_FV",
+    "fetched_at": "2026-12-15T07:00:12.226799-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": false,
+    "error": {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november/card/tech-stocks-are-having-a-moment-on-tuesday-thanks-to-oracle-56V7a4YBbkMxMIDkiBKn?mod=mw_FV",
+      "context": {
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november/card/tech-stocks-are-having-a-moment-on-tuesday-thanks-to-oracle-56V7a4YBbkMxMIDkiBKn?mod=mw_FV"
+      }
+    }
+  },
+  "metadata": {
+    "title": null,
+    "byline": null,
+    "published_at": null,
+    "site_name": null,
+    "language": null
+  },
+  "content": {
+    "text": null,
+    "text_blocks": null,
+    "html": null
+  }
+}

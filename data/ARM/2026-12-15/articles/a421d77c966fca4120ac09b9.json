@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ARM",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/chip-stocks-falling-again-today-134100455.html",
+    "fetched_at": "2026-12-15T07:00:44.560026-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Chip stocks are falling again today: 2 reasons why shares are down",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "As of this writing, nearly every major chip stock is seeing notable declines in premarket trading, and there are two main reasons why: Jensen Huang and OpenAI. Here's what you need to know.\nWhat's happening?\nCurrently, nearly every major chipmaker and chip-adjacent company that trades on U.S. markets is seeing steady declines in premarket trading. As of the time of this writing, that includes:\nAdvanced Micro Devices, Inc. (Nasdaq: AMD): down 5.5%\nArm Holdings plc (Nasdaq: ARM): down 8.4%\nBroadcom Inc. (Nasdaq: AVGO): down 3.6%\nIntel Corporation (Nasdaq: INTC): down 4.9%\nMicron Technology, Inc. (Nasdaq: MU): down 4.2%\nNVIDIA Corporation (Nasdaq: NVDA): down 4.2%\nQUALCOMM Incorporated (Nasdaq: QCOM): down 3.4%\nTaiwan Semiconductor Manufacturing Company Limited (NYSE: TSM): down 3.7%\nFutures on the tech-heavy Nasdaq, where most of those stocks trade, are also down a notable 1.75%. Most other big-name tech companies are also seeing a decline, including:\nAlphabet Inc. (Nasdaq: GOOG): down 0.7%\nAmazon.com, Inc. (Nasdaq: AMZN): down 0.7%\nAnthropic, PBC (Nasdaq: ANT): down 2.6%\nMeta Platforms, Inc. (Nasdaq: META): down 0.4%\nMicrosoft Corporation (Nasdaq: MSFT): down 2.4%\nSpace Exploration Technologies Corp. (Nasdaq: SPCX): down 2.6%\nThe latest declines follow a relatively bad month for the Nasdaq and tech stocks overall.\nIn November, those stocks were hit hard as fears over AI capital expenditures and the Jensen Huang scandal sent investors fleeing from the highly volatile tech sector.\nBut if premarket trading is any indication, that volatility has not abated, and there are two likely reasons chip stocks in particular are falling today—and helping drag tech and the Nasdaq down with it.\nNvidia CEO Jensen Huang's testimony went horribly\nYesterday, Nvidia CEO Jensen Huang appeared before the U.S. Senate Committee on Banking, Housing, and Urban Affairs to answer questions about his affair, and whether Nvidia's AI chips restricted under export controls may have made their way to China.\nThe aim of the hearing, for Huang at least, was to quell concerns to the point that lawmakers felt no further investigation was necessary.\nThat did not happen.\nInstead of going even remotely well for Huang, the embattled CEO's testimony was nothing short of a disaster. (CNN called it \"surreal\" and a \"train wreck\" and said the hearing \"left one of America's most powerful tech chiefs branded a liar and lampooned for barely believable naivete.\")\nAt the closed-door hearing, Huang reportedly said that he only recently realized the geopolitical implications Nvidia's chips held, an answer—one of many—that seemingly no member of the committee found credible.\n\"I don't believe a word that you say,\" Republican Senator Pete Ricketts told Huang.\nIf Huang's testimony was supposed to put the export-control part of his scandal to bed, it did the opposite.\nNow lawmakers on Capitol Hill seem even more emboldened to get to the bottom of things, which means more investigations, more hearings, more scrutiny of, and potentially more rules and regulations for the semiconductor sector—all bad news for the companies operating in it.\nOpenAI reportedly misses revenue targets\nAnd then there is OpenAI, arguably the second most important company in the chip space after Nvidia.\nWhile the ChatGPT maker does not make chips, the company is a massive buyer of them—and any signs that OpenAI's financials aren't living up to expectations can have serious knock-on effects for companies supplying the chips its technology needs.\nUnfortunately, last night, Wall Street got just such a sign.\nThe Wall Street Journalreported that OpenAI was \"falling behind internal targets it set for fourth-quarter revenue.\"\nThe AI company had reportedly ended November with about $50 billion in annualized revenue.\nThe problem is that's the amount of annualized revenue the company had two months earlier, before it released its latest GPT-6.2. It was also reportedly 20% lower than what the company was expecting.\nFast Company reached out to OpenAI about the report.\nStalling revenue would not be good for OpenAI, as it currently has around three-quarters of a trillion dollars in compute commitments through 2030.\nIf the company is not generating the revenue it expects—and that it will need—it won't be able to pay for the entirety of those commitments, which would greatly hurt the bottom-line expectations of many chipmakers.\nIf there is one silver lining to the report, however, it's that OpenAI also currently has a reported $130 billion in cash, which would allow it to cover any revenue shortfalls in the near term.\nStill, the WSJ's report, combined with Huang's testimony only seeming to make things worse for the semiconductor industry, is one of the largest drivers behind today's decline in semiconductor stocks.",
+    "text_blocks": [
+      "As of this writing, nearly every major chip stock is seeing notable declines in premarket trading, and there are two main reasons why: Jensen Huang and OpenAI. Here's what you need to know.",
+      "What's happening?",
+      "Currently, nearly every major chipmaker and chip-adjacent company that trades on U.S. markets is seeing steady declines in premarket trading. As of the time of this writing, that includes:",
+      "Advanced Micro Devices, Inc. (Nasdaq: AMD): down 5.5%",
+      "Arm Holdings plc (Nasdaq: ARM): down 8.4%",
+      "Broadcom Inc. (Nasdaq: AVGO): down 3.6%",
+      "Intel Corporation (Nasdaq: INTC): down 4.9%",
+      "Micron Technology, Inc. (Nasdaq: MU): down 4.2%",
+      "NVIDIA Corporation (Nasdaq: NVDA): down 4.2%",
+      "QUALCOMM Incorporated (Nasdaq: QCOM): down 3.4%",
+      "Taiwan Semiconductor Manufacturing Company Limited (NYSE: TSM): down 3.7%",
+      "Futures on the tech-heavy Nasdaq, where most of those stocks trade, are also down a notable 1.75%. Most other big-name tech companies are also seeing a decline, including:",
+      "Alphabet Inc. (Nasdaq: GOOG): down 0.7%",
+      "Amazon.com, Inc. (Nasdaq: AMZN): down 0.7%",
+      "Anthropic, PBC (Nasdaq: ANT): down 2.6%",
+      "Meta Platforms, Inc. (Nasdaq: META): down 0.4%",
+      "Microsoft Corporation (Nasdaq: MSFT): down 2.4%",
+      "Space Exploration Technologies Corp. (Nasdaq: SPCX): down 2.6%",
+      "The latest declines follow a relatively bad month for the Nasdaq and tech stocks overall.",
+      "In November, those stocks were hit hard as fears over AI capital expenditures and the Jensen Huang scandal sent investors fleeing from the highly volatile tech sector.",
+      "But if premarket trading is any indication, that volatility has not abated, and there are two likely reasons chip stocks in particular are falling today—and helping drag tech and the Nasdaq down with it.",
+      "Nvidia CEO Jensen Huang's testimony went horribly",
+      "Yesterday, Nvidia CEO Jensen Huang appeared before the U.S. Senate Committee on Banking, Housing, and Urban Affairs to answer questions about his affair, and whether Nvidia's AI chips restricted under export controls may have made their way to China.",
+      "The aim of the hearing, for Huang at least, was to quell concerns to the point that lawmakers felt no further investigation was necessary.",
+      "That did not happen.",
+      "Instead of going even remotely well for Huang, the embattled CEO's testimony was nothing short of a disaster. (CNN called it \"surreal\" and a \"train wreck\" and said the hearing \"left one of America's most powerful tech chiefs branded a liar and lampooned for barely believable naivete.\")",
+      "At the closed-door hearing, Huang reportedly said that he only recently realized the geopolitical implications Nvidia's chips held, an answer—one of many—that seemingly no member of the committee found credible.",
+      "\"I don't believe a word that you say,\" Republican Senator Pete Ricketts told Huang.",
+      "If Huang's testimony was supposed to put the export-control part of his scandal to bed, it did the opposite.",
+      "Now lawmakers on Capitol Hill seem even more emboldened to get to the bottom of things, which means more investigations, more hearings, more scrutiny of, and potentially more rules and regulations for the semiconductor sector—all bad news for the companies operating in it.",
+      "OpenAI reportedly misses revenue targets",
+      "And then there is OpenAI, arguably the second most important company in the chip space after Nvidia.",
+      "While the ChatGPT maker does not make chips, the company is a massive buyer of them—and any signs that OpenAI's financials aren't living up to expectations can have serious knock-on effects for companies supplying the chips its technology needs.",
+      "Unfortunately, last night, Wall Street got just such a sign.",
+      "The Wall Street Journalreported that OpenAI was \"falling behind internal targets it set for fourth-quarter revenue.\"",
+      "The AI company had reportedly ended November with about $50 billion in annualized revenue.",
+      "The problem is that's the amount of annualized revenue the company had two months earlier, before it released its latest GPT-6.2. It was also reportedly 20% lower than what the company was expecting.",
+      "Fast Company reached out to OpenAI about the report.",
+      "Stalling revenue would not be good for OpenAI, as it currently has around three-quarters of a trillion dollars in compute commitments through 2030.",
+      "If the company is not generating the revenue it expects—and that it will need—it won't be able to pay for the entirety of those commitments, which would greatly hurt the bottom-line expectations of many chipmakers.",
+      "If there is one silver lining to the report, however, it's that OpenAI also currently has a reported $130 billion in cash, which would allow it to cover any revenue shortfalls in the near term.",
+      "Still, the WSJ's report, combined with Huang's testimony only seeming to make things worse for the semiconductor industry, is one of the largest drivers behind today's decline in semiconductor stocks."
+    ],
+    "html": null
+  }
+}
