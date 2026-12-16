@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/amazon-expands-30-minute-delivery-090751590.html",
+    "fetched_at": "2026-12-16T07:00:41.484841-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Amazon expands 30-minute delivery service to 300 US locations",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Amazon has extended its rapid-delivery service to more than 300 cities and towns across 18 US states, offering customer drop-offs within 30 minutes.\nThe expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.\nThe footprint also covers smaller municipalities such as Round Rock in Texas, Gilbert in Arizona, Wayzata in Minnesota, and Chelsea in Michigan.\nCustomers in eligible areas can order items through the Amazon mobile application or website, including fresh groceries, household essentials, consumer electronics, beauty products, toys, gifts, and wine and spirits where permitted by law.\nDeliveries are dispatched from a network of compact facilities situated near residential areas and workplaces to reduce transit distances.\nAmazon Now operates alongside the firm's existing expedited logistics options, which comprise one-hour, three-hour, same-day, and Prime Air drone services.\nThe service was initially launched last year in India and the UAE, where micro-fulfilment centres facilitate 20-minute delivery turnarounds.\nAmazon transportation vice president Beryl Tomay said: \"The holidays are full of last-minute moments, and Amazon Now is built for exactly that. Whether it's a gift exchange at the office, a missing dinner ingredient, batteries for a new toy – or just about anything else on the list – customers can get it delivered in minutes so they can spend less time running errands and more time enjoying the season.\"\nIn August, the business announced plans to widen its Prime Air drone delivery coverage to nearly 500 US locations by the end of this year.\nRecently, Amazon broadened its same-day fresh grocery delivery to more than 3,000 US cities and towns, introducing faster speeds and additional delivery windows.\n\"Amazon expands 30-minute delivery service to 300 US locations\" was originally created and published by Retail Insight Network, a GlobalData owned brand.",
+    "text_blocks": [
+      "Amazon has extended its rapid-delivery service to more than 300 cities and towns across 18 US states, offering customer drop-offs within 30 minutes.",
+      "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
+      "The footprint also covers smaller municipalities such as Round Rock in Texas, Gilbert in Arizona, Wayzata in Minnesota, and Chelsea in Michigan.",
+      "Customers in eligible areas can order items through the Amazon mobile application or website, including fresh groceries, household essentials, consumer electronics, beauty products, toys, gifts, and wine and spirits where permitted by law.",
+      "Deliveries are dispatched from a network of compact facilities situated near residential areas and workplaces to reduce transit distances.",
+      "Amazon Now operates alongside the firm's existing expedited logistics options, which comprise one-hour, three-hour, same-day, and Prime Air drone services.",
+      "The service was initially launched last year in India and the UAE, where micro-fulfilment centres facilitate 20-minute delivery turnarounds.",
+      "Amazon transportation vice president Beryl Tomay said: \"The holidays are full of last-minute moments, and Amazon Now is built for exactly that. Whether it's a gift exchange at the office, a missing dinner ingredient, batteries for a new toy – or just about anything else on the list – customers can get it delivered in minutes so they can spend less time running errands and more time enjoying the season.\"",
+      "In August, the business announced plans to widen its Prime Air drone delivery coverage to nearly 500 US locations by the end of this year.",
+      "Recently, Amazon broadened its same-day fresh grocery delivery to more than 3,000 US cities and towns, introducing faster speeds and additional delivery windows.",
+      "\"Amazon expands 30-minute delivery service to 300 US locations\" was originally created and published by Retail Insight Network, a GlobalData owned brand."
+    ],
+    "html": null
+  }
+}

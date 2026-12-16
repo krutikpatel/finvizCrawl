@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
+    "fetched_at": "2026-12-16T07:00:31.850189-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "The next big opportunity in AI hardware may have less to do with processing information than with moving it.\nAmazon (AMZN) is spending billions of dollars on specialized laser chips from European semiconductor maker STMicroelectronics (STM), under a multiyear agreement announced Wednesday. The deal underscores a growing area of AI infrastructure spending beyond the graphics processing units, or GPUs, that have made Nvidia (NVDA) the world's most valuable chip designer.\nAs tech companies build increasingly large clusters of AI processors, getting those chips to communicate quickly and efficiently is becoming a challenge in its own right. Even the most powerful and expensive GPUs are only so useful if they're sitting idle waiting for data.\nLaser chips generate the light used to transmit information through fiber-optic connections. Optical connections can carry more data over longer distances than copper while consuming less power — an increasingly important consideration as AI data centers face electricity constraints. Demand for lasers could grow further as chipmakers integrate optics into networking chip packages, an emerging technology known as co-packaged optics.\nAmazon isn't alone in spending billions to secure access to the technology.\nIn March, Nvidia announced investments of $2 billion each in optical technology companies Lumentum (LITE) and Coherent (COHR), along with multibillion-dollar purchase commitments. The investments are intended in part to help the companies expand their manufacturing capacity.\nThe spending boom extends beyond semiconductors to the infrastructure that carries the light they generate. In January, Meta (META) signed a deal worth up to $6 billion with Corning (GLW) for fiber-optic cables and related technology. In May, Nvidia announced its own partnership with Corning, under which the glassmaker will increase its US optical connectivity manufacturing capacity tenfold.\nOther potential beneficiaries of the shift toward optical networking include Broadcom (AVGO) and Marvell Technology (MRVL), which develop chips and technologies for high-speed data center connectivity.\nAs part of Wednesday's deal, Amazon received warrants to purchase up to 13.6 million STMicroelectronics shares. Combined with warrants from an earlier agreement in February, Amazon could acquire up to 38.4 million shares, equivalent to more than 4% of the chipmaker's outstanding shares.\nFor investors looking for the next beneficiaries of the AI infrastructure boom, it's worth paying attention not just to the chips that do the computing but also to the technology that connects them.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+    "text_blocks": [
+      "The next big opportunity in AI hardware may have less to do with processing information than with moving it.",
+      "Amazon (AMZN) is spending billions of dollars on specialized laser chips from European semiconductor maker STMicroelectronics (STM), under a multiyear agreement announced Wednesday. The deal underscores a growing area of AI infrastructure spending beyond the graphics processing units, or GPUs, that have made Nvidia (NVDA) the world's most valuable chip designer.",
+      "As tech companies build increasingly large clusters of AI processors, getting those chips to communicate quickly and efficiently is becoming a challenge in its own right. Even the most powerful and expensive GPUs are only so useful if they're sitting idle waiting for data.",
+      "Laser chips generate the light used to transmit information through fiber-optic connections. Optical connections can carry more data over longer distances than copper while consuming less power — an increasingly important consideration as AI data centers face electricity constraints. Demand for lasers could grow further as chipmakers integrate optics into networking chip packages, an emerging technology known as co-packaged optics.",
+      "Amazon isn't alone in spending billions to secure access to the technology.",
+      "In March, Nvidia announced investments of $2 billion each in optical technology companies Lumentum (LITE) and Coherent (COHR), along with multibillion-dollar purchase commitments. The investments are intended in part to help the companies expand their manufacturing capacity.",
+      "The spending boom extends beyond semiconductors to the infrastructure that carries the light they generate. In January, Meta (META) signed a deal worth up to $6 billion with Corning (GLW) for fiber-optic cables and related technology. In May, Nvidia announced its own partnership with Corning, under which the glassmaker will increase its US optical connectivity manufacturing capacity tenfold.",
+      "Other potential beneficiaries of the shift toward optical networking include Broadcom (AVGO) and Marvell Technology (MRVL), which develop chips and technologies for high-speed data center connectivity.",
+      "As part of Wednesday's deal, Amazon received warrants to purchase up to 13.6 million STMicroelectronics shares. Combined with warrants from an earlier agreement in February, Amazon could acquire up to 38.4 million shares, equivalent to more than 4% of the chipmaker's outstanding shares.",
+      "For investors looking for the next beneficiaries of the AI infrastructure boom, it's worth paying attention not just to the chips that do the computing but also to the technology that connects them.",
+      "Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal."
+    ],
+    "html": null
+  }
+}

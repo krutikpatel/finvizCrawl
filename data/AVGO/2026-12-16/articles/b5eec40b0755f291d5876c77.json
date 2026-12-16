@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+    "fetched_at": "2026-12-16T07:00:31.656131-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Semiconductor stocks jumped on Wednesday amid optimism that the US may be open to expanding access to its chips to China following a dinner between President Trump and Chinese leader Xi Jinping.\nThe move higher comes after Chinese state media reported that both sides \"agreed to cooperate in the chip sector to achieve mutual benefit\" following a private dinner at the G20 summit. Beijing offered few details, however, leaving unclear what types of semiconductors were involved or what the cooperation would entail.\nThe White House did not yet release its own account of the discussion. The reported willingness to cooperate comes as Congress pushes to tighten restrictions on China's access to advanced chips and semiconductor manufacturing equipment.\nChipmaker AMD (AMD) gained 5% on Wednesday. Meanwhile, Broadcom stock (AVGO) gained more than 4%. Nvidia (NVDA) stock gained more than 3%, rebounding from its lowest close since May 2025.\nNvidia continues to be in focus this week as investors watch testimony from Commerce Secretary Howard Lutnick on Thursday centered around the administration's approach to US export controls.\nUS chipmaker Intel (INTC) also traded up 5% on Wednesday. Micron Technology (MU) jumped more than 6% ahead of the memory maker's quarterly results due Thursday. Shares of rival SK Hynix (SKHY) gained more than 5%.\nMeanwhile, shares of storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all rallied.\nThe AI trade has been volatile in recent weeks amid mounting investor concerns about financing the infrastructure build-out. The Federal Reserve hiked rates last week, and policymakers signaled at least two more rate increases next year, further spooking investors about a rising cost of capital.",
+    "text_blocks": [
+      "Semiconductor stocks jumped on Wednesday amid optimism that the US may be open to expanding access to its chips to China following a dinner between President Trump and Chinese leader Xi Jinping.",
+      "The move higher comes after Chinese state media reported that both sides \"agreed to cooperate in the chip sector to achieve mutual benefit\" following a private dinner at the G20 summit. Beijing offered few details, however, leaving unclear what types of semiconductors were involved or what the cooperation would entail.",
+      "The White House did not yet release its own account of the discussion. The reported willingness to cooperate comes as Congress pushes to tighten restrictions on China's access to advanced chips and semiconductor manufacturing equipment.",
+      "Chipmaker AMD (AMD) gained 5% on Wednesday. Meanwhile, Broadcom stock (AVGO) gained more than 4%. Nvidia (NVDA) stock gained more than 3%, rebounding from its lowest close since May 2025.",
+      "Nvidia continues to be in focus this week as investors watch testimony from Commerce Secretary Howard Lutnick on Thursday centered around the administration's approach to US export controls.",
+      "US chipmaker Intel (INTC) also traded up 5% on Wednesday. Micron Technology (MU) jumped more than 6% ahead of the memory maker's quarterly results due Thursday. Shares of rival SK Hynix (SKHY) gained more than 5%.",
+      "Meanwhile, shares of storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all rallied.",
+      "The AI trade has been volatile in recent weeks amid mounting investor concerns about financing the infrastructure build-out. The Federal Reserve hiked rates last week, and policymakers signaled at least two more rate increases next year, further spooking investors about a rising cost of capital."
+    ],
+    "html": null
+  }
+}

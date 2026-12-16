@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html",
+    "fetched_at": "2026-12-16T07:00:03.665068-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Provable, the SoftBank and a16z-backed company behind the Aleo blockchain, has added tokenized U.S. stocks to its Shield confidential trading platform, starting with Nvidia, Investing.com has learned.\nThe move lets users hold and trade the stocks without revealing their positions. The tokens are xStocks, issued by Bcked, a Kraken company, and are being brought over from the Solana blockchain, with each token backed one-for-one by the underlying share.\nProvable said other household names, including Tesla and Apple, will follow.\nOn public blockchains, every trade leaves a permanent record of who holds what, which others can use to track portfolios or trade against them.\nWith Shield, balances, positions and counterparties are said to be encrypted by default, while prices and trade sizes remain publicly verifiable. The company adds that each trade also creates an encrypted compliance record that auditors and regulators can access where there is a legitimate need.\nxStocks has passed $25 billion in transaction volume and covers more than 100 stocks and ETFs. Shield already supports private trading of stablecoins, including Circle's USDCx and Paxos's Global Dollar.\nSince its founding in 2019, Provable has raised more than $200 million from investors including SoftBank Vision Fund 2, a16z and Coinbase Ventures.\nxStocks are not available to U.S. traders.\nOriginal Article\nExclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks\nMizuho starts AppLovin, Trade Desk coverage: Which stock is better positioned?",
+    "text_blocks": [
+      "Investing.com -- Provable, the SoftBank and a16z-backed company behind the Aleo blockchain, has added tokenized U.S. stocks to its Shield confidential trading platform, starting with Nvidia, Investing.com has learned.",
+      "The move lets users hold and trade the stocks without revealing their positions. The tokens are xStocks, issued by Bcked, a Kraken company, and are being brought over from the Solana blockchain, with each token backed one-for-one by the underlying share.",
+      "Provable said other household names, including Tesla and Apple, will follow.",
+      "On public blockchains, every trade leaves a permanent record of who holds what, which others can use to track portfolios or trade against them.",
+      "With Shield, balances, positions and counterparties are said to be encrypted by default, while prices and trade sizes remain publicly verifiable. The company adds that each trade also creates an encrypted compliance record that auditors and regulators can access where there is a legitimate need.",
+      "xStocks has passed $25 billion in transaction volume and covers more than 100 stocks and ETFs. Shield already supports private trading of stablecoins, including Circle's USDCx and Paxos's Global Dollar.",
+      "Since its founding in 2019, Provable has raised more than $200 million from investors including SoftBank Vision Fund 2, a16z and Coinbase Ventures.",
+      "xStocks are not available to U.S. traders.",
+      "Original Article",
+      "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
+      "Mizuho starts AppLovin, Trade Desk coverage: Which stock is better positioned?"
+    ],
+    "html": null
+  }
+}

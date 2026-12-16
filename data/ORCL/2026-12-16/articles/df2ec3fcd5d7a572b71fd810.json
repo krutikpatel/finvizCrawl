@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-shares-jump-8-susquehanna-143617499.html",
+    "fetched_at": "2026-12-16T07:00:21.673068-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Cerebras Systems (NASDAQ: CBRS) shares rose 8% after Susquehanna initiated coverage with a Positive rating and a $150 price target, offering a welcome boost for investors in the AI chipmaker, whose shares remain well below their $185 IPO price.\nThe price target represents approximately 38% upside from Tuesday's closing price of $108.97.\nAnalyst Christopher Rolland said Cerebras is well positioned to benefit from growing demand for low-latency AI inference, pointing to its differentiated wafer-scale architecture and ability to accelerate token generation.\n\"We believe Cerebras is well positioned to benefit from growing demand for low-latency AI inference,\" Rolland wrote, adding that faster token generation is a key advantage for emerging agentic AI applications.\nRolland also highlighted the company's expanding customer base beyond OpenAI, pointing to three hyperscaler wins over the past six months involving Amazon Web Services, Oracle and Microsoft.\nPartnerships with AMD and Nvidia could further expand Cerebras' opportunity in disaggregated inference, an approach in which different components of AI workloads are handled by different computing systems.\nManagement expects revenue to more than triple in 2027 as new data center capacity comes online, Rolland noted. His $150 price target values the company at approximately 9 times estimated 2027 enterprise value to sales.\nThe analyst acknowledged growing competition and significant capital requirements but believes Cerebras is well positioned to capitalize on the expansion of AI inference workloads.\nOriginal Article\nCerebras shares jump 8% as Susquehanna sees 38% upside\nIt's Anthropic's stock market. We're just living in it.\n5 stocks poised to gain from data center post-quantum cryptography upgrades",
+    "text_blocks": [
+      "Investing.com -- Cerebras Systems (NASDAQ: CBRS) shares rose 8% after Susquehanna initiated coverage with a Positive rating and a $150 price target, offering a welcome boost for investors in the AI chipmaker, whose shares remain well below their $185 IPO price.",
+      "The price target represents approximately 38% upside from Tuesday's closing price of $108.97.",
+      "Analyst Christopher Rolland said Cerebras is well positioned to benefit from growing demand for low-latency AI inference, pointing to its differentiated wafer-scale architecture and ability to accelerate token generation.",
+      "\"We believe Cerebras is well positioned to benefit from growing demand for low-latency AI inference,\" Rolland wrote, adding that faster token generation is a key advantage for emerging agentic AI applications.",
+      "Rolland also highlighted the company's expanding customer base beyond OpenAI, pointing to three hyperscaler wins over the past six months involving Amazon Web Services, Oracle and Microsoft.",
+      "Partnerships with AMD and Nvidia could further expand Cerebras' opportunity in disaggregated inference, an approach in which different components of AI workloads are handled by different computing systems.",
+      "Management expects revenue to more than triple in 2027 as new data center capacity comes online, Rolland noted. His $150 price target values the company at approximately 9 times estimated 2027 enterprise value to sales.",
+      "The analyst acknowledged growing competition and significant capital requirements but believes Cerebras is well positioned to capitalize on the expansion of AI inference workloads.",
+      "Original Article",
+      "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+      "It's Anthropic's stock market. We're just living in it.",
+      "5 stocks poised to gain from data center post-quantum cryptography upgrades"
+    ],
+    "html": null
+  }
+}

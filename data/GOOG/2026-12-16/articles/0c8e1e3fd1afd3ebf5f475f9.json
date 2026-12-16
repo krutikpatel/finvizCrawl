@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "source": {
+    "name": "article",
+    "url": "https://qz.com/how-google-s-gemini-went-from-bard-to-a-free-agent-in-a-timeline-since-2023",
+    "fetched_at": "2026-12-16T07:00:24.231520-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": false,
+    "error": {
+      "type": "http_error",
+      "message": "403 Client Error: Forbidden for url: https://qz.com/how-google-s-gemini-went-from-bard-to-a-free-agent-in-a-timeline-since-2023",
+      "context": {
+        "url": "https://qz.com/how-google-s-gemini-went-from-bard-to-a-free-agent-in-a-timeline-since-2023"
+      }
+    }
+  },
+  "metadata": {
+    "title": null,
+    "byline": null,
+    "published_at": null,
+    "site_name": null,
+    "language": null
+  },
+  "content": {
+    "text": null,
+    "text_blocks": null,
+    "html": null
+  }
+}

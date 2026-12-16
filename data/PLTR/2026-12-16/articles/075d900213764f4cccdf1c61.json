@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PLTR",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-095938156.html",
+    "fetched_at": "2026-12-16T07:00:34.863724-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nNvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models.\nNvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a Sept. 28 call, Politico reported on Thursday.\nRepresentatives from Meta Platforms Inc. (NASDAQ:META), Amazon.com Inc. (NASDAQ:AMZN), Palantir Technologies Inc. (NASDAQ:PLTR), SpaceXSI of Space Exploration Technologies Corp. (NASDAQ:SPCX) and Advanced Micro Devices Inc. (NASDAQ:AMD) participated, among other companies.\nRecords obtained by Politico show the group discussed possible action by Congress, state governments and the Trump administration targeting open-weight AI systems.\n\"I do not think we are done with attempts to undercut open models,\" Andrews said. \"There are companies with too much money on the line for this to just go away easily.\"\nThe lobbyists focused particularly on proposed AI kill switches, which they feared could become indirect bans on models unable to guarantee those controls, as per the report. Participants also discussed recruiting congressional allies, commissioning research disputing misuse concerns and creating \"tiger teams\" focused on policymakers in California, New York and Europe.\nAlphabet Inc. (NASDAQ:GOOGL) (NASDAQ:GOOG) Google and OpenAI were absent from the invitation list, despite signing a July letter that supported open-weight models, as per the publication.\nNvidia, Microsoft, Meta, AMD, Palantir, SpaceX, OpenAI and Google did not immediately respond to Benzinga's request for comments.\nOpen Weight AI Debate Reaches Congress\nThe latest lobbying effort followed a July letter signed by Nvidia, Meta and Microsoft alongside 22 other companies. That letter argued U.S. leadership would depend on maintaining an open AI ecosystem rather than concentrating advanced technology among a small number of providers. International Business Machines Corporation (NASDAQ:IBM) and Dell Technologies Inc. (NASDAQ:DELL) also signed.\nOn Wednesday, Reps. Josh Gottheimer (D-N.J.) and John Moolenaar (R-Mich.) introduced the TRACE Act, requiring platforms such as Hugging Face and GitHub to register users uploading or downloading powerful AI models and hacking tools developed by foreign adversaries, including China. Separately, a bipartisan SAFE AI Act draft proposes federal safety requirements for powerful frontier AI models, including mandatory evaluations and restrictions on releasing model weights when specified safety risks or regulatory deficiencies are identified.",
+    "text_blocks": [
+      "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models.",
+      "Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a Sept. 28 call, Politico reported on Thursday.",
+      "Representatives from Meta Platforms Inc. (NASDAQ:META), Amazon.com Inc. (NASDAQ:AMZN), Palantir Technologies Inc. (NASDAQ:PLTR), SpaceXSI of Space Exploration Technologies Corp. (NASDAQ:SPCX) and Advanced Micro Devices Inc. (NASDAQ:AMD) participated, among other companies.",
+      "Records obtained by Politico show the group discussed possible action by Congress, state governments and the Trump administration targeting open-weight AI systems.",
+      "\"I do not think we are done with attempts to undercut open models,\" Andrews said. \"There are companies with too much money on the line for this to just go away easily.\"",
+      "The lobbyists focused particularly on proposed AI kill switches, which they feared could become indirect bans on models unable to guarantee those controls, as per the report. Participants also discussed recruiting congressional allies, commissioning research disputing misuse concerns and creating \"tiger teams\" focused on policymakers in California, New York and Europe.",
+      "Alphabet Inc. (NASDAQ:GOOGL) (NASDAQ:GOOG) Google and OpenAI were absent from the invitation list, despite signing a July letter that supported open-weight models, as per the publication.",
+      "Nvidia, Microsoft, Meta, AMD, Palantir, SpaceX, OpenAI and Google did not immediately respond to Benzinga's request for comments.",
+      "Open Weight AI Debate Reaches Congress",
+      "The latest lobbying effort followed a July letter signed by Nvidia, Meta and Microsoft alongside 22 other companies. That letter argued U.S. leadership would depend on maintaining an open AI ecosystem rather than concentrating advanced technology among a small number of providers. International Business Machines Corporation (NASDAQ:IBM) and Dell Technologies Inc. (NASDAQ:DELL) also signed.",
+      "On Wednesday, Reps. Josh Gottheimer (D-N.J.) and John Moolenaar (R-Mich.) introduced the TRACE Act, requiring platforms such as Hugging Face and GitHub to register users uploading or downloading powerful AI models and hacking tools developed by foreign adversaries, including China. Separately, a bipartisan SAFE AI Act draft proposes federal safety requirements for powerful frontier AI models, including mandatory evaluations and restrictions on releasing model weights when specified safety risks or regulatory deficiencies are identified."
+    ],
+    "html": null
+  }
+}

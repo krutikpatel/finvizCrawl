@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PLTR",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/palantir-zeta-add-tealium-data-101624048.html",
+    "fetched_at": "2026-12-16T07:00:34.867331-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Palantir and Zeta add Tealium data to expanded partnership",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Zeta Global and Palantir Technologies have expanded their strategic partnership to include Tealium, allowing eligible customers to connect Tealium's first-party customer data infrastructure with Palantir's Foundry platform.\nThe companies said customers could choose to use the new capabilities to support workflows involving employees and AI agents.\nThe arrangement is intended to combine Tealium's live customer data with Zeta's proprietary intelligence and Palantir's planned post-training capabilities.\nTealium's platform collects real-time, first-party information about how customers browse, buy and engage with businesses.\nWith customer permission, that data can be connected to a Foundry environment and structured through Palantir's Ontology, according to the companies.\nThe planned post-training capabilities would allow eligible customers to fine-tune open-weight AI models using their own first-party data.\nEach customer would own the resulting post-trained model, which could be updated using its data over time.\nPalantir Technologies co-founder and CEO Alex Karp said: \"Palantir and Zeta built our partnership on a shared belief that organisations must keep their data sovereign when using AI.\n\"Zeta's acquisition of Tealium makes that partnership stronger. Enterprises can now expand sovereignty beyond data and into the models that use it to drive decisions.\"\nThe companies said Tealium's data infrastructure could support Foundry deployments and additional enterprise applications, including models trained on customer data.\nPalantir's enterprise presence is also expected to provide Zeta with opportunities to deploy Tealium connectors, sovereign post-trained models and Zeta Business Intelligence.\nTealium will continue to operate as an open, interoperable platform and support customers' existing technology and data governance choices.\nZeta Global co-founder, chairman and CEO David Steinberg said: \"Tealium opens a new dimension in our partnership with Palantir.\n\"Providing customers the capability to connect Tealium with Foundry creates an opportunity to extend the power of Palantir's operational intelligence into customer-facing decisions while maintaining customer data sovereignty.\n\"This partnership should allow us to accelerate Tealium's growth and give Zeta another avenue to bring our proprietary intelligence to some of the world's largest enterprises.\"\nIn September 2026, Palantir selected Nebius as its preferred sovereign AI infrastructure partner, giving eligible customers access to Nebius's cloud and inference services once the integration is complete.\n\"Palantir and Zeta add Tealium data to expanded partnership\" was originally created and published by Verdict, a GlobalData owned brand.",
+    "text_blocks": [
+      "Zeta Global and Palantir Technologies have expanded their strategic partnership to include Tealium, allowing eligible customers to connect Tealium's first-party customer data infrastructure with Palantir's Foundry platform.",
+      "The companies said customers could choose to use the new capabilities to support workflows involving employees and AI agents.",
+      "The arrangement is intended to combine Tealium's live customer data with Zeta's proprietary intelligence and Palantir's planned post-training capabilities.",
+      "Tealium's platform collects real-time, first-party information about how customers browse, buy and engage with businesses.",
+      "With customer permission, that data can be connected to a Foundry environment and structured through Palantir's Ontology, according to the companies.",
+      "The planned post-training capabilities would allow eligible customers to fine-tune open-weight AI models using their own first-party data.",
+      "Each customer would own the resulting post-trained model, which could be updated using its data over time.",
+      "Palantir Technologies co-founder and CEO Alex Karp said: \"Palantir and Zeta built our partnership on a shared belief that organisations must keep their data sovereign when using AI.",
+      "\"Zeta's acquisition of Tealium makes that partnership stronger. Enterprises can now expand sovereignty beyond data and into the models that use it to drive decisions.\"",
+      "The companies said Tealium's data infrastructure could support Foundry deployments and additional enterprise applications, including models trained on customer data.",
+      "Palantir's enterprise presence is also expected to provide Zeta with opportunities to deploy Tealium connectors, sovereign post-trained models and Zeta Business Intelligence.",
+      "Tealium will continue to operate as an open, interoperable platform and support customers' existing technology and data governance choices.",
+      "Zeta Global co-founder, chairman and CEO David Steinberg said: \"Tealium opens a new dimension in our partnership with Palantir.",
+      "\"Providing customers the capability to connect Tealium with Foundry creates an opportunity to extend the power of Palantir's operational intelligence into customer-facing decisions while maintaining customer data sovereignty.",
+      "\"This partnership should allow us to accelerate Tealium's growth and give Zeta another avenue to bring our proprietary intelligence to some of the world's largest enterprises.\"",
+      "In September 2026, Palantir selected Nebius as its preferred sovereign AI infrastructure partner, giving eligible customers access to Nebius's cloud and inference services once the integration is complete.",
+      "\"Palantir and Zeta add Tealium data to expanded partnership\" was originally created and published by Verdict, a GlobalData owned brand."
+    ],
+    "html": null
+  }
+}

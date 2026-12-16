@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+    "fetched_at": "2026-12-16T07:00:09.686519-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "By Purvi Agarwal and Anjana Jayakrishnan Nair\nDec 16 (Reuters) - The S&P 500 and the Nasdaq were on course to open higher on Wednesday as AI-linked stocks recovered after declines in the previous session, while markets assessed November retail sales data.\nMost tech stocks were off to a good start on Tuesday after cloud provider Oracle's stronger-than-expected revenue forecast. Wall Street closed lower, however, with the rally losing steam.\nSemiconductors regained some ground on Wednesday. Nvidia rose 1.7%, Intel was up 4.3% and Micron Technology gained 4.5%.\nHyperscalers Meta and Microsoft edged up 1.6% and 0.3%, respectively, while AI frontier lab Anthropic rose 3.6%, on track for its fourth consecutive session of gains.\nAmid broader AI financing concerns, Nvidia on Tuesday lost half of the gains it had logged since its record high close in October, while the Dow recorded its fifth straight decline and closed down year to date for the first time in 2026.\nAccording to Saverio Papagno, portfolio manager of the North Square Growth Opportunities ETF, while the macroeconomic environment was important, \"real monetization of AI — evidence around agents being used by corporates and consumers, and being good enough to generate revenues\" was driving AI optimism.\n\"The moment the Fed's hiking cycle is over, that's going to be another piece of the puzzle falling into place,\" Papagno said.\nFears about AI funding and returns were back last week after Nvidia-backed Nscale said it was pausing construction at a data center meant to supply compute to Anthropic, citing a financing crunch.\nNvidia's own troubles did not help. The chip giant has faced scrutiny over its export controls since revelations surfaced about CEO Jensen Huang's relationships, including with Alice Huang, a Megaspeed executive suspected of ties with Chinese intelligence.\nHuang admitted to multiple affairs with other foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters.\nAt 08:40 a.m. ET, Dow E-minis fell 49 points, or 0.1%, S&P 500 E-minis rose 31.5 points, or 0.46%, and Nasdaq 100 E-minis gained 297.5 points, or 1.16%.\nUS retail sales were unchanged in November, in line with expectations, as lower gasoline prices weighed on receipts at service stations, offsetting strong gains elsewhere.\nFears about borrowing costs lingered after data on Tuesday showed producer inflation fell in November but remained elevated, reinforcing expectations of further rate hikes from the US Federal Reserve following last week's consumer inflation data.",
+    "text_blocks": [
+      "By Purvi Agarwal and Anjana Jayakrishnan Nair",
+      "Dec 16 (Reuters) - The S&P 500 and the Nasdaq were on course to open higher on Wednesday as AI-linked stocks recovered after declines in the previous session, while markets assessed November retail sales data.",
+      "Most tech stocks were off to a good start on Tuesday after cloud provider Oracle's stronger-than-expected revenue forecast. Wall Street closed lower, however, with the rally losing steam.",
+      "Semiconductors regained some ground on Wednesday. Nvidia rose 1.7%, Intel was up 4.3% and Micron Technology gained 4.5%.",
+      "Hyperscalers Meta and Microsoft edged up 1.6% and 0.3%, respectively, while AI frontier lab Anthropic rose 3.6%, on track for its fourth consecutive session of gains.",
+      "Amid broader AI financing concerns, Nvidia on Tuesday lost half of the gains it had logged since its record high close in October, while the Dow recorded its fifth straight decline and closed down year to date for the first time in 2026.",
+      "According to Saverio Papagno, portfolio manager of the North Square Growth Opportunities ETF, while the macroeconomic environment was important, \"real monetization of AI — evidence around agents being used by corporates and consumers, and being good enough to generate revenues\" was driving AI optimism.",
+      "\"The moment the Fed's hiking cycle is over, that's going to be another piece of the puzzle falling into place,\" Papagno said.",
+      "Fears about AI funding and returns were back last week after Nvidia-backed Nscale said it was pausing construction at a data center meant to supply compute to Anthropic, citing a financing crunch.",
+      "Nvidia's own troubles did not help. The chip giant has faced scrutiny over its export controls since revelations surfaced about CEO Jensen Huang's relationships, including with Alice Huang, a Megaspeed executive suspected of ties with Chinese intelligence.",
+      "Huang admitted to multiple affairs with other foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters.",
+      "At 08:40 a.m. ET, Dow E-minis fell 49 points, or 0.1%, S&P 500 E-minis rose 31.5 points, or 0.46%, and Nasdaq 100 E-minis gained 297.5 points, or 1.16%.",
+      "US retail sales were unchanged in November, in line with expectations, as lower gasoline prices weighed on receipts at service stations, offsetting strong gains elsewhere.",
+      "Fears about borrowing costs lingered after data on Tuesday showed producer inflation fell in November but remained elevated, reinforcing expectations of further rate hikes from the US Federal Reserve following last week's consumer inflation data."
+    ],
+    "html": null
+  }
+}

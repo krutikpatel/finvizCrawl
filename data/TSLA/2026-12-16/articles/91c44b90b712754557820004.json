@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/options/articles/us-traders-now-bet-apple-114558011.html",
+    "fetched_at": "2026-12-16T07:00:03.735692-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "US traders can now trade perpetual futures on 57 US-listed stocks and ETFs on Coinbase Derivatives, its regulated US exchange, Coinbase said in a blog post dated Tuesday, Dec. 15. The contracts give leveraged long or short exposure to names such as Apple, Tesla, Nvidia and Microsoft, and to two of the biggest index funds, SPY and QQQ.\nPerpetual futures, or perps, are futures contracts with no expiration date. Coinbase had offered its single-stock perps only outside the US since March.\n\"I think you're gonna have stock perps also approved,\" Lorenzo Valente, director of research for digital assets at ARK Invest, said on Unchained in October. \"So Coinbase, Robinhood, you know, the Backpacks of the world, they're all gonna compete there.\"\nGet Unchained's crypto news in your inbox with the free Unchained Daily newsletter.\nHow They Work\nThe contracts run 24/5. A perp \"relies on a funding rate to keep the contract price close to the stock price,\" the post said.\nUS traders reach the market through futures commission merchants (FCMs), the brokers that hold futures accounts. The post did not give leverage limits or fees.\nThe Legal Challenge\nThe Capital Markets Alliance Association, a trade group of financial firms, sued the Commodity Futures Trading Commission (CFTC) in New York federal court on Nov. 3 over the agency's approval of single-stock perps from Coinbase Derivatives, Kalshi and Bitnomial, arguing the contracts are security-based swaps that fall under the Securities and Exchange Commission (SEC). The court found the group \"is likely to succeed on the merits of its claim that the CFTC lacks statutory authority\" to approve stock perps, according to a client memo from law firm Cleary Gottlieb, but refused on Nov. 3 to halt trading.\nU.S. District Judge Lorna Schofield held a Dec. 1 hearing on the group's bid for a preliminary injunction that would block the contracts from trading while the case proceeds, and no decision had come at last check of the docket.\nCoinbase is one of six firms that urged the judge to keep the contracts trading.\nRelated Listen: Why ICE Wants to Run Hyperliquid-Based Perps in the US",
+    "text_blocks": [
+      "US traders can now trade perpetual futures on 57 US-listed stocks and ETFs on Coinbase Derivatives, its regulated US exchange, Coinbase said in a blog post dated Tuesday, Dec. 15. The contracts give leveraged long or short exposure to names such as Apple, Tesla, Nvidia and Microsoft, and to two of the biggest index funds, SPY and QQQ.",
+      "Perpetual futures, or perps, are futures contracts with no expiration date. Coinbase had offered its single-stock perps only outside the US since March.",
+      "\"I think you're gonna have stock perps also approved,\" Lorenzo Valente, director of research for digital assets at ARK Invest, said on Unchained in October. \"So Coinbase, Robinhood, you know, the Backpacks of the world, they're all gonna compete there.\"",
+      "Get Unchained's crypto news in your inbox with the free Unchained Daily newsletter.",
+      "How They Work",
+      "The contracts run 24/5. A perp \"relies on a funding rate to keep the contract price close to the stock price,\" the post said.",
+      "US traders reach the market through futures commission merchants (FCMs), the brokers that hold futures accounts. The post did not give leverage limits or fees.",
+      "The Legal Challenge",
+      "The Capital Markets Alliance Association, a trade group of financial firms, sued the Commodity Futures Trading Commission (CFTC) in New York federal court on Nov. 3 over the agency's approval of single-stock perps from Coinbase Derivatives, Kalshi and Bitnomial, arguing the contracts are security-based swaps that fall under the Securities and Exchange Commission (SEC). The court found the group \"is likely to succeed on the merits of its claim that the CFTC lacks statutory authority\" to approve stock perps, according to a client memo from law firm Cleary Gottlieb, but refused on Nov. 3 to halt trading.",
+      "U.S. District Judge Lorna Schofield held a Dec. 1 hearing on the group's bid for a preliminary injunction that would block the contracts from trading while the case proceeds, and no decision had come at last check of the docket.",
+      "Coinbase is one of six firms that urged the judge to keep the contracts trading.",
+      "Related Listen: Why ICE Wants to Run Hyperliquid-Based Perps in the US"
+    ],
+    "html": null
+  }
+}

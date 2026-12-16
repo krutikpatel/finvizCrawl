@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/eu-approves-tesla-self-driving-110657806.html",
+    "fetched_at": "2026-12-16T07:00:03.648996-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "EU approves Tesla’s self-driving system",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "EU member states have voted to approve 'Tesla Assisted Driving' (what is also known as Full Self-Driving or FSD).\nTesla said on X that rollout will begin once the European Commission publishes its approval and that the software is 'ready to go'.\nThe decisive vote from EU member states took place in the Technical Committee for Motor Vehicles (TCMV).\nPrior to the vote, the Tesla system was available in several European countries that went through an approval proces of their own. In April, the Netherlands became the first country to approve the system, setting the stage for other countries to follow.\nThe move to EU-wide approval will allow Tesla to earn more revenue from the TAD subscription product across the bloc.\nGermany's Federal Transport Minister Steffen Bilger, said: \"The decision is an important step for the future of mobility in Europe. It demonstrates that we can combine innovation and safety and bring technological progress to the road. The foundation for this is the German compromise. Among other things, it provides for a clear limit on the adjustable speed tolerance and a clear designation as a driver assistance system. We are enabling the use of modern driver assistance systems with high safety standards. This means greater driving comfort and, at the same time, greater safety for all road users.\"\nTesla has now changed the name of its ADAS in Europe after criticism from Germany's transportation ministry (the BMV). It will now be called Tesla Assisted Driving (TAD) in Europe. The BMV said the original name, Full Self-Driving (Supervised), was misleading. However, that name is still in use in the US.\nTAD name a 'vital distinction'\nYousif Al-Ani, Principal ADAS Engineer at Thatcham Research, a safety systems specialist, said Tesla's European approval is a significant milestone, and welcomed the rename of Tesla's ADAS for Europe.\nHe said: \"We welcome its decision to rename the system Tesla Assisted Driving. It's a vital distinction: assisted driving is not self-driving. The driver remains responsible, however capable the technology may appear to be.\n\"This is important because the more convincing these systems become, the easier it is for drivers to over-rely on them.\"\nHowever, he also voiced some concerns about speed limit compliance.\n\"We also have concerns about speed compliance. Our UK testing found that new Tesla vehicles correctly recognised speed limits in approximately 82% of events, highlighting the need for greater reliability to support this fundamental assisted driving function.",
+    "text_blocks": [
+      "EU member states have voted to approve 'Tesla Assisted Driving' (what is also known as Full Self-Driving or FSD).",
+      "Tesla said on X that rollout will begin once the European Commission publishes its approval and that the software is 'ready to go'.",
+      "The decisive vote from EU member states took place in the Technical Committee for Motor Vehicles (TCMV).",
+      "Prior to the vote, the Tesla system was available in several European countries that went through an approval proces of their own. In April, the Netherlands became the first country to approve the system, setting the stage for other countries to follow.",
+      "The move to EU-wide approval will allow Tesla to earn more revenue from the TAD subscription product across the bloc.",
+      "Germany's Federal Transport Minister Steffen Bilger, said: \"The decision is an important step for the future of mobility in Europe. It demonstrates that we can combine innovation and safety and bring technological progress to the road. The foundation for this is the German compromise. Among other things, it provides for a clear limit on the adjustable speed tolerance and a clear designation as a driver assistance system. We are enabling the use of modern driver assistance systems with high safety standards. This means greater driving comfort and, at the same time, greater safety for all road users.\"",
+      "Tesla has now changed the name of its ADAS in Europe after criticism from Germany's transportation ministry (the BMV). It will now be called Tesla Assisted Driving (TAD) in Europe. The BMV said the original name, Full Self-Driving (Supervised), was misleading. However, that name is still in use in the US.",
+      "TAD name a 'vital distinction'",
+      "Yousif Al-Ani, Principal ADAS Engineer at Thatcham Research, a safety systems specialist, said Tesla's European approval is a significant milestone, and welcomed the rename of Tesla's ADAS for Europe.",
+      "He said: \"We welcome its decision to rename the system Tesla Assisted Driving. It's a vital distinction: assisted driving is not self-driving. The driver remains responsible, however capable the technology may appear to be.",
+      "\"This is important because the more convincing these systems become, the easier it is for drivers to over-rely on them.\"",
+      "However, he also voiced some concerns about speed limit compliance.",
+      "\"We also have concerns about speed compliance. Our UK testing found that new Tesla vehicles correctly recognised speed limits in approximately 82% of events, highlighting the need for greater reliability to support this fundamental assisted driving function."
+    ],
+    "html": null
+  }
+}
