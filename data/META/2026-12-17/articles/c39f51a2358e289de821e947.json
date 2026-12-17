@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html",
+    "fetched_at": "2026-12-17T07:00:10.594431-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "SpaceX (SPCX) CEO Elon Musk disputed a Reuters report Wednesday night that the company is developing a custom AI chip with Broadcom (AVGO).\n\"Not true,\" Musk wrote on X in response to a post summarizing the report, without elaborating. Reuters cited two people briefed on early-stage plans for a chip that would run in SpaceX's data centers on Earth and be made outside Terafab.\nSpaceX said in its IPO filing that it plans to design and manufacture chips for its orbital data centers through Terafab, a joint project with Tesla (TSLA) that would also make chips for Tesla's robots and vehicles. Intel (INTC) joined the project in April.\nThe disputed report came the same day Broadcom disclosed how much of its business depends on a handful of buyers. Its five biggest end customers accounted for about 50% of net revenue in fiscal year 2026, up from 40% a year earlier, according to its annual filing. The filing covers sales across Broadcom's businesses and doesn't name those customers.\nGoogle, Anthropic, Meta, and OpenAI all have publicly disclosed AI chip or computing deals with Broadcom. The fifth customer remains a mystery. Analysts at Susquehanna and JPMorgan have pointed to SpaceX's xAI as the likeliest candidate, but Broadcom has yet to name the customer, and Musk's post calls that theory into question.\nBroadcom CEO Hock Tan disclosed a $1 billion custom-chip order from an unnamed customer in December 2025. The buyer's identity remains undisclosed. \"It's the fifth customer, and it's a real customer, and it will grow,\" Tan said at the time. \"They are on their multiyear journey to their own XPUs.\"\nBroadcom did not immediately respond to Yahoo Finance questions about the SpaceX chip report and whether SpaceX is one of its top-five biggest customers. Both stocks are up around 2% in premarket trading.\nBroadcom raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. The higher forecast raises the stakes if even one of its biggest AI customers delays an order or cuts spending.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+    "text_blocks": [
+      "SpaceX (SPCX) CEO Elon Musk disputed a Reuters report Wednesday night that the company is developing a custom AI chip with Broadcom (AVGO).",
+      "\"Not true,\" Musk wrote on X in response to a post summarizing the report, without elaborating. Reuters cited two people briefed on early-stage plans for a chip that would run in SpaceX's data centers on Earth and be made outside Terafab.",
+      "SpaceX said in its IPO filing that it plans to design and manufacture chips for its orbital data centers through Terafab, a joint project with Tesla (TSLA) that would also make chips for Tesla's robots and vehicles. Intel (INTC) joined the project in April.",
+      "The disputed report came the same day Broadcom disclosed how much of its business depends on a handful of buyers. Its five biggest end customers accounted for about 50% of net revenue in fiscal year 2026, up from 40% a year earlier, according to its annual filing. The filing covers sales across Broadcom's businesses and doesn't name those customers.",
+      "Google, Anthropic, Meta, and OpenAI all have publicly disclosed AI chip or computing deals with Broadcom. The fifth customer remains a mystery. Analysts at Susquehanna and JPMorgan have pointed to SpaceX's xAI as the likeliest candidate, but Broadcom has yet to name the customer, and Musk's post calls that theory into question.",
+      "Broadcom CEO Hock Tan disclosed a $1 billion custom-chip order from an unnamed customer in December 2025. The buyer's identity remains undisclosed. \"It's the fifth customer, and it's a real customer, and it will grow,\" Tan said at the time. \"They are on their multiyear journey to their own XPUs.\"",
+      "Broadcom did not immediately respond to Yahoo Finance questions about the SpaceX chip report and whether SpaceX is one of its top-five biggest customers. Both stocks are up around 2% in premarket trading.",
+      "Broadcom raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. The higher forecast raises the stakes if even one of its biggest AI customers delays an order or cuts spending.",
+      "Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal."
+    ],
+    "html": null
+  }
+}

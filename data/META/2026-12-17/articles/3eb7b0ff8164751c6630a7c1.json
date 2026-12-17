@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/googles-new-agent-may-cannibalize-its-business-but-it-has-a-good-reason-not-to-care-110000263.html",
+    "fetched_at": "2026-12-17T07:00:10.497470-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Google's new agent may cannibalize its business. But it has a good reason not to care.",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Google (GOOG) is launching a new Gemini personal agent, placing it in direct competition with Meta (META) and OpenAI (OPAI.PVT), and giving its users another way to tackle tasks online by offloading some of the responsibility to a machine.\nIn classic Google fashion, Gemini Agent is another tool among a suite of the company's productivity offerings. It will be able to connect to other Google apps, including Calendar, Gmail, and Drive, and will have the capacity to sort through email, research products on the Web, and place calls for users.\nGemini Agent's broader importance is what it means for the transition away from Google's legacy search product.\nSince the release of Google's AI Mode and AI overviews, analysts and investors have questioned whether the search giant's substantial efforts to reorient itself around AI would cannibalize the business that made it into a tech giant in the first place.\nGoogle executives insist that its AI services have huge potential and enhance the user experience. And that, even in a new paradigm where AI-powered conversations and agent takeovers supplant the traditional search engine, Google's core advertising business will thrive.\nMany analysts, including Bank of America, agree.\n\"While there is risk agentic usage will cannibalize high value search activity, over time we would expect monetization of agentic interactions to surpass search,\" wrote BofA analyst Justin Post in a note published earlier this week.\n\"Near-term, pressure on search revenues from increasing AI Mode and Gemini Agentic usage is a risk for the stock, but Google has a proven ability to effectively manage usage and revenue transitions.\"\nIn other words, Google knows what it's doing when it's walking on the knife's edge of technological transition.\nKey to its ability to adapt is the company's massive user base, which it can steer to its newer AI offerings. Google has a staggering 2 billion Gmail users, 2 billion map users, and 500 million calendar users. And its AI assistant and suite of models already claim 1 billion monthly app users. Post says the numbers help differentiate Google from other agent makers because it has richer sources of personal data and ways to connect to users that are already built into day-to-day routines.\nInstead of having to sync your wallet, calendar, email, and maps to an external agent, Gemini agent connects natively. That's a home field advantage. That Google already has a lot of its users' personal context, Post said, will also boost user retention. And from an advertising perspective, an integrated agent will generate richer signals about what its users want and what they might desire, helping to inform what targeted advertising to serve them.",
+    "text_blocks": [
+      "Google (GOOG) is launching a new Gemini personal agent, placing it in direct competition with Meta (META) and OpenAI (OPAI.PVT), and giving its users another way to tackle tasks online by offloading some of the responsibility to a machine.",
+      "In classic Google fashion, Gemini Agent is another tool among a suite of the company's productivity offerings. It will be able to connect to other Google apps, including Calendar, Gmail, and Drive, and will have the capacity to sort through email, research products on the Web, and place calls for users.",
+      "Gemini Agent's broader importance is what it means for the transition away from Google's legacy search product.",
+      "Since the release of Google's AI Mode and AI overviews, analysts and investors have questioned whether the search giant's substantial efforts to reorient itself around AI would cannibalize the business that made it into a tech giant in the first place.",
+      "Google executives insist that its AI services have huge potential and enhance the user experience. And that, even in a new paradigm where AI-powered conversations and agent takeovers supplant the traditional search engine, Google's core advertising business will thrive.",
+      "Many analysts, including Bank of America, agree.",
+      "\"While there is risk agentic usage will cannibalize high value search activity, over time we would expect monetization of agentic interactions to surpass search,\" wrote BofA analyst Justin Post in a note published earlier this week.",
+      "\"Near-term, pressure on search revenues from increasing AI Mode and Gemini Agentic usage is a risk for the stock, but Google has a proven ability to effectively manage usage and revenue transitions.\"",
+      "In other words, Google knows what it's doing when it's walking on the knife's edge of technological transition.",
+      "Key to its ability to adapt is the company's massive user base, which it can steer to its newer AI offerings. Google has a staggering 2 billion Gmail users, 2 billion map users, and 500 million calendar users. And its AI assistant and suite of models already claim 1 billion monthly app users. Post says the numbers help differentiate Google from other agent makers because it has richer sources of personal data and ways to connect to users that are already built into day-to-day routines.",
+      "Instead of having to sync your wallet, calendar, email, and maps to an external agent, Gemini agent connects natively. That's a home field advantage. That Google already has a lot of its users' personal context, Post said, will also boost user retention. And from an advertising perspective, an integrated agent will generate richer signals about what its users want and what they might desire, helping to inform what targeted advertising to serve them."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://qz.com/palo-alto-networks-ai-attacks-incident-response-121426",
+    "fetched_at": "2026-12-17T07:00:50.972328-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": false,
+    "error": {
+      "type": "http_error",
+      "message": "403 Client Error: Forbidden for url: https://qz.com/palo-alto-networks-ai-attacks-incident-response-121426",
+      "context": {
+        "url": "https://qz.com/palo-alto-networks-ai-attacks-incident-response-121426"
+      }
+    }
+  },
+  "metadata": {
+    "title": null,
+    "byline": null,
+    "published_at": null,
+    "site_name": null,
+    "language": null
+  },
+  "content": {
+    "text": null,
+    "text_blocks": null,
+    "html": null
+  }
+}

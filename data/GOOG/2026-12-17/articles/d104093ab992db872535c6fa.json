@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-could-turn-gemini-shopping-172500485.html",
+    "fetched_at": "2026-12-17T07:00:27.238523-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Alphabet could turn Gemini into a shopping engine, Bank of America says",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Alphabet Inc (NASDAQ:GOOG) could turn Gemini into a more effective revenue generator than traditional search by using its AI agent to connect product recommendations with purchases, according to Bank of America, although the shift risks putting pressure on search revenue in the near term.\nThe bank warned that Google's AI agent risks displacing valuable searches and said rising use of both the agent and AI Mode could hurt Alphabet shares if search revenue comes under pressure.\nOver time, though, the bank expects Alphabet to earn money more effectively from interactions with Google's agent than from traditional searches.\nPart of the agent's advantage, in the bank's view, comes from links to Gmail, Calendar, Maps and Google Pay, which give Gemini access to inboxes, plans, favorite places and saved payment details\nBringing those interactions together in Gemini should give Google a clearer picture of consumer preferences, budgets and purchase timing, potentially making ads more relevant, the bank said.\nBeyond advertising, the bank expects price tracking to help Google retain product and travel research, while the agent can already make purchases through Google Pay in the US.\nGoogle's merchant relationships, Google Pay integration and wider adoption of its Universal Commerce Protocol should help Google complete transactions, according to the bank, which expects Alphabet to earn fees on purchases handled through the agent.\nThe bank maintained its \"buy\" rating, citing Google's experience managing shifts in usage and revenue and an established audience of more than 1 billion monthly Gemini app users.",
+    "text_blocks": [
+      "Alphabet Inc (NASDAQ:GOOG) could turn Gemini into a more effective revenue generator than traditional search by using its AI agent to connect product recommendations with purchases, according to Bank of America, although the shift risks putting pressure on search revenue in the near term.",
+      "The bank warned that Google's AI agent risks displacing valuable searches and said rising use of both the agent and AI Mode could hurt Alphabet shares if search revenue comes under pressure.",
+      "Over time, though, the bank expects Alphabet to earn money more effectively from interactions with Google's agent than from traditional searches.",
+      "Part of the agent's advantage, in the bank's view, comes from links to Gmail, Calendar, Maps and Google Pay, which give Gemini access to inboxes, plans, favorite places and saved payment details",
+      "Bringing those interactions together in Gemini should give Google a clearer picture of consumer preferences, budgets and purchase timing, potentially making ads more relevant, the bank said.",
+      "Beyond advertising, the bank expects price tracking to help Google retain product and travel research, while the agent can already make purchases through Google Pay in the US.",
+      "Google's merchant relationships, Google Pay integration and wider adoption of its Universal Commerce Protocol should help Google complete transactions, according to the bank, which expects Alphabet to earn fees on purchases handled through the agent.",
+      "The bank maintained its \"buy\" rating, citing Google's experience managing shifts in usage and revenue and an established audience of more than 1 billion monthly Gemini app users."
+    ],
+    "html": null
+  }
+}

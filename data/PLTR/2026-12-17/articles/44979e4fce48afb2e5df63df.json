@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PLTR",
+  "source": {
+    "name": "article",
+    "url": "https://www.marketwatch.com/data-news/trimble-inc-stock-outperforms-competitors-on-strong-trading-day-60f1d64c-50788e2f31e1?mod=mw_FV",
+    "fetched_at": "2026-12-17T07:00:37.299786-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": false,
+    "error": {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/data-news/trimble-inc-stock-outperforms-competitors-on-strong-trading-day-60f1d64c-50788e2f31e1?mod=mw_FV",
+      "context": {
+        "url": "https://www.marketwatch.com/data-news/trimble-inc-stock-outperforms-competitors-on-strong-trading-day-60f1d64c-50788e2f31e1?mod=mw_FV"
+      }
+    }
+  },
+  "metadata": {
+    "title": null,
+    "byline": null,
+    "published_at": null,
+    "site_name": null,
+    "language": null
+  },
+  "content": {
+    "text": null,
+    "text_blocks": null,
+    "html": null
+  }
+}

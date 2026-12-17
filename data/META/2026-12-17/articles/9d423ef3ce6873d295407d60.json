@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
+    "fetched_at": "2026-12-17T07:00:10.543155-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing. That growing concentration leaves Broadcom with less room for a setback as it counts on five companies to drive its AI growth.\nAs Broadcom noted, \"The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.\"\nBroadcom stock rose 1% before the bell on Thursday.\nThat dependence matters as Broadcom raises its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. Some of its biggest AI customers are expected to deploy substantially more of its chips in fiscal 2028. That's also when Bank of America sees a risk that growth in AI infrastructure spending could slow. The bank cut its price target to $425 from $460, even as it projected that Broadcom's AI chip and networking sales would rise 36% to about $170 billion that year.\nOn Broadcom's earnings call last week, CEO Hock Tan said the company shipped custom AI chips in volume to three customers in fiscal 2026. It's now working with five of the biggest US AI companies — Anthropic (ANT), OpenAI, Google (GOOG), Meta (META), and potentially SpaceX (SPCX) — on custom chips for deployment in 2029 and beyond.\nHere's a look at what we know about those deals:\n-\nSpaceX's xAI. Reuters reported today that SpaceX is developing a chip with Broadcom. Analysts at Susquehanna and JPMorgan have pointed to xAI as the likely fifth company. Tan disclosed a $1 billion custom-chip order from an unnamed customer in December 2025. The buyer's identity remains undisclosed. \"It's the fifth customer, and it's a real customer, and it will grow,\" Tan said at the time. \"They are on their multiyear journey to their own XPUs.\"\n-\nAnthropic. Broadcom said in an April 6 filing that Anthropic would get access to about 3.5 GW of Google TPU capacity through Broadcom starting in 2027 and that its usage would depend on its commercial success. On the Sept. 9 earnings call, Tan said he expected Anthropic to deploy 5 GW in 2027 and saw a path to another 10 GW in 2028. On Dec. 9, Tan identified Anthropic as one of two customers whose computing commitments Broadcom partially backstops. \"We expect them to be independent of the crutches we are providing as they grow bigger and bigger,\" he said.\n-\nOpenAI. Tan said on the June 3 earnings call that Broadcom had 1.3 GW under contract for 2027, part of a 10 GW deployment target by the end of 2029. The companies unveiled Jalapeño, OpenAI's first custom inference chip, later in June. In September, Tan said he saw a path to more than 5 GW in 2028 across Jalapeño and its successor.\n-\nGoogle. In April, Broadcom disclosed a long-term deal to develop and supply Google's TPUs along with a separate agreement to supply networking and other components through as late as 2031. In September, Tan said he expected Broadcom to supply tens of billions of dollars' worth of TPUs to Google annually over several years.\n-\nMeta. The companies expanded their partnership in April to develop several generations of Meta's custom chips for running AI models and powering recommendations. Tan said in June that Broadcom had received an initial 1 GW order for chips and networking gear, with deliveries set to begin in the second half of 2027. In September, he said he saw a path to 3 GW through 2028.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+    "text_blocks": [
+      "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing. That growing concentration leaves Broadcom with less room for a setback as it counts on five companies to drive its AI growth.",
+      "As Broadcom noted, \"The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.\"",
+      "Broadcom stock rose 1% before the bell on Thursday.",
+      "That dependence matters as Broadcom raises its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. Some of its biggest AI customers are expected to deploy substantially more of its chips in fiscal 2028. That's also when Bank of America sees a risk that growth in AI infrastructure spending could slow. The bank cut its price target to $425 from $460, even as it projected that Broadcom's AI chip and networking sales would rise 36% to about $170 billion that year.",
+      "On Broadcom's earnings call last week, CEO Hock Tan said the company shipped custom AI chips in volume to three customers in fiscal 2026. It's now working with five of the biggest US AI companies — Anthropic (ANT), OpenAI, Google (GOOG), Meta (META), and potentially SpaceX (SPCX) — on custom chips for deployment in 2029 and beyond.",
+      "Here's a look at what we know about those deals:",
+      "-",
+      "SpaceX's xAI. Reuters reported today that SpaceX is developing a chip with Broadcom. Analysts at Susquehanna and JPMorgan have pointed to xAI as the likely fifth company. Tan disclosed a $1 billion custom-chip order from an unnamed customer in December 2025. The buyer's identity remains undisclosed. \"It's the fifth customer, and it's a real customer, and it will grow,\" Tan said at the time. \"They are on their multiyear journey to their own XPUs.\"",
+      "-",
+      "Anthropic. Broadcom said in an April 6 filing that Anthropic would get access to about 3.5 GW of Google TPU capacity through Broadcom starting in 2027 and that its usage would depend on its commercial success. On the Sept. 9 earnings call, Tan said he expected Anthropic to deploy 5 GW in 2027 and saw a path to another 10 GW in 2028. On Dec. 9, Tan identified Anthropic as one of two customers whose computing commitments Broadcom partially backstops. \"We expect them to be independent of the crutches we are providing as they grow bigger and bigger,\" he said.",
+      "-",
+      "OpenAI. Tan said on the June 3 earnings call that Broadcom had 1.3 GW under contract for 2027, part of a 10 GW deployment target by the end of 2029. The companies unveiled Jalapeño, OpenAI's first custom inference chip, later in June. In September, Tan said he saw a path to more than 5 GW in 2028 across Jalapeño and its successor.",
+      "-",
+      "Google. In April, Broadcom disclosed a long-term deal to develop and supply Google's TPUs along with a separate agreement to supply networking and other components through as late as 2031. In September, Tan said he expected Broadcom to supply tens of billions of dollars' worth of TPUs to Google annually over several years.",
+      "-",
+      "Meta. The companies expanded their partnership in April to develop several generations of Meta's custom chips for running AI models and powering recommendations. Tan said in June that Broadcom had received an initial 1 GW order for chips and networking gear, with deliveries set to begin in the second half of 2027. In September, he said he saw a path to 3 GW through 2028.",
+      "Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html",
+    "fetched_at": "2026-12-17T07:00:24.102365-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "The bond market saw the AI sell-off coming: Over the summer, while stocks kept setting records, lenders quietly started charging more to finance data centers — from top-rated bundles of data center leases to the junk bonds that pay for new ones.\nStocks \"caught down\" later. The S&P 500 (^GSPC) has fallen more than 10% since its Oct. 6 record. Nvidia (NVDA) lost half its value in just 49 trading days through Tuesday, its second-fastest halving ever. CoreWeave (CRWV) has lost about half its value since the end of September and is down an eye-watering 75% from its June 2025 peak.\nEarly Thursday, Nvidia was building on its Wednesday rally as Commerce Secretary Howard Lutnick testified to the Senate Banking Committee on US export controls and alleged chip smuggling to China. CoreWeave was rallying as well, up over 20% from its Monday low.\nData centers cracked first\nData center borrowing costs are rising faster than the rest of the bond market's, Apollo chief economist Torsten Sløk pointed out last week. Even the safest AAA-rated bundles of data center leases pay about 40% more in extra yield than they did in June, his charts show. On a BofA basket of data center junk bonds, the spread — the extra yield over safe government Treasurys — has more than doubled.\n(Disclosure: Yahoo is a portfolio company of funds managed by affiliates of Apollo Global Management.)\nAI's biggest spenders came next. For years, tech giants like Oracle (ORCL) borrowed more cheaply than the typical investment-grade company — one with a solid credit rating. Now they pay more.\nThe red ink is spreading beyond tech\nSince the end of September, every corner of the investment-grade market is paying more to borrow, from banks to energy producers to utilities.\nJunk bonds, debt from riskier companies, now yield the most in three years. Treasury yields have fallen over the same stretch, so lenders are charging more for the risk itself.\nThe Fed has noticed. \"Spreads on the lowest-rated corporate bonds have increased rather considerably,\" Fed Chairman Kevin Warsh said after last week's rate hike. BofA's Michael Hartnett warned this week that Fed hikes and wider tech spreads threaten an \"AI credit event\" until the biggest spenders cut back.\nA warning signal from two bond ETFs\nStock investors can track it with two popular bond funds. Divide the price of the iShares 7-10 Year Treasury Bond ETF (IEF) by the iShares 5-10 Year Investment Grade Corporate Bond ETF (IGIB). When the line rises, safe Treasurys are beating corporate bonds.",
+    "text_blocks": [
+      "The bond market saw the AI sell-off coming: Over the summer, while stocks kept setting records, lenders quietly started charging more to finance data centers — from top-rated bundles of data center leases to the junk bonds that pay for new ones.",
+      "Stocks \"caught down\" later. The S&P 500 (^GSPC) has fallen more than 10% since its Oct. 6 record. Nvidia (NVDA) lost half its value in just 49 trading days through Tuesday, its second-fastest halving ever. CoreWeave (CRWV) has lost about half its value since the end of September and is down an eye-watering 75% from its June 2025 peak.",
+      "Early Thursday, Nvidia was building on its Wednesday rally as Commerce Secretary Howard Lutnick testified to the Senate Banking Committee on US export controls and alleged chip smuggling to China. CoreWeave was rallying as well, up over 20% from its Monday low.",
+      "Data centers cracked first",
+      "Data center borrowing costs are rising faster than the rest of the bond market's, Apollo chief economist Torsten Sløk pointed out last week. Even the safest AAA-rated bundles of data center leases pay about 40% more in extra yield than they did in June, his charts show. On a BofA basket of data center junk bonds, the spread — the extra yield over safe government Treasurys — has more than doubled.",
+      "(Disclosure: Yahoo is a portfolio company of funds managed by affiliates of Apollo Global Management.)",
+      "AI's biggest spenders came next. For years, tech giants like Oracle (ORCL) borrowed more cheaply than the typical investment-grade company — one with a solid credit rating. Now they pay more.",
+      "The red ink is spreading beyond tech",
+      "Since the end of September, every corner of the investment-grade market is paying more to borrow, from banks to energy producers to utilities.",
+      "Junk bonds, debt from riskier companies, now yield the most in three years. Treasury yields have fallen over the same stretch, so lenders are charging more for the risk itself.",
+      "The Fed has noticed. \"Spreads on the lowest-rated corporate bonds have increased rather considerably,\" Fed Chairman Kevin Warsh said after last week's rate hike. BofA's Michael Hartnett warned this week that Fed hikes and wider tech spreads threaten an \"AI credit event\" until the biggest spenders cut back.",
+      "A warning signal from two bond ETFs",
+      "Stock investors can track it with two popular bond funds. Divide the price of the iShares 7-10 Year Treasury Bond ETF (IEF) by the iShares 5-10 Year Investment Grade Corporate Bond ETF (IGIB). When the line rises, safe Treasurys are beating corporate bonds."
+    ],
+    "html": null
+  }
+}

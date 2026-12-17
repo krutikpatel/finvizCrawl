@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "run_date": "2026-12-17",
+  "started_at": "2026-12-17T07:00:11.536713-08:00",
+  "finished_at": "2026-12-17T07:00:13.977359-08:00",
+  "timezone": "America/Los_Angeles",
+  "config": {
+    "project": {
+      "name": "finzwiz",
+      "schema_version": "1.0"
+    },
+    "output": {
+      "data_dir": "data",
+      "pretty_json": true
+    },
+    "dedup": {
+      "retention_days": 15,
+      "seen_urls_filename": "seen_urls.jsonl",
+      "compact_on_write": false
+    },
+    "scraping": {
+      "backend": "http",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+      "timeout_seconds": 30,
+      "retries": 2,
+      "delay_seconds": 1.0,
+      "max_concurrency": 5,
+      "playwright": {
+        "headless": true
+      }
+    },
+    "articles": {
+      "include_raw_html": false,
+      "max_text_chars": 0,
+      "max_articles_per_ticker": 5
+    },
+    "sentiment": {
+      "model": "gpt-5.6-terra",
+      "max_articles_per_batch": 20,
+      "log_filename": "sentiment_log.jsonl",
+      "summary_filename": "sentiment_summary.json"
+    }
+  },
+  "artifacts": {
+    "finviz_quote": "data/MU/2026-12-17/finviz_quote.json",
+    "finviz_news": "data/MU/2026-12-17/finviz_news.json",
+    "articles_dir": "data/MU/2026-12-17/articles",
+    "dedup_file": "data/MU/seen_urls.jsonl",
+    "run_manifest": "data/MU/2026-12-17/run_manifest.json"
+  },
+  "stats": {
+    "news_links_total": 100,
+    "news_links_new": 90,
+    "news_links_skipped_recent": 4,
+    "news_links_retry_failed": 6,
+    "articles_fetched_ok": 2,
+    "articles_failed": 3
+  },
+  "errors": [
+    {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/tech-jumps-leading-s-p-500-sectors-as-chip-stocks-rally-BUVoITvkKL6Kf8qHFiMS?mod=mw_FV",
+      "context": {
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/tech-jumps-leading-s-p-500-sectors-as-chip-stocks-rally-BUVoITvkKL6Kf8qHFiMS?mod=mw_FV"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.barrons.com/articles/wolfspeed-stock-price-micron-technology-chips-c3df44dc?mod=bar_FV",
+      "context": {
+        "url": "https://www.barrons.com/articles/wolfspeed-stock-price-micron-technology-chips-c3df44dc?mod=bar_FV"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=wsj_FV",
+      "context": {
+        "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=wsj_FV"
+      }
+    }
+  ]
+}
