@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ai-picks-3-stocks-buy-145036809.html",
+    "fetched_at": "2026-12-24T07:00:31.135842-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "AI picks 3 stocks to buy for 2027 and not touch for the rest of the year",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Here are three names from a screen of large US companies. The screen required market cap above $100B, positive Fair Value upside, beta below 1.3 and 5-year revenue CAGR above 8%. No one can promise \"don't touch it\" through 2027, but these three combine durable growth, strong balance sheets and different risk drivers. Screener values are snapshots and may lag live prices.\nMicrosoft (MSFT): Trading at $460.21 as of Dec 23 close (Market Cap: $3.42T) || P/E 24x || Fair Value upside 20.1% || Revenue CAGR (5y) 14.6% || Beta 1.06\nAlphabet A (GOOGL): Trading at $289.42 (Market Cap: $3.54T) || P/E 15.1x || Fair Value upside 11.5% || Analyst target upside 35.4% || Revenue CAGR (5y) 17.2% || Financial health: Great\nStryker (SYK): Trading at $295.44 (Market Cap: $112.47B) || P/E 31.3x || Fair Value upside 14.1% || Analyst target upside 15% || Revenue CAGR (5y) 11.8% || Beta 0.73\nWhy These Three\nMicrosoft: the compounder. Revenue has grown about 14.6% a year for five years. Beta of 1.06 means it moves roughly in line with the market, not more. At 24x earnings, the price is moderate for that growth rate. Analysts see 38.1% upside to their targets, well above the 20.1% from Fair Value. The gap suggests the Street is more optimistic than the valuation model.\nAlphabet: cheap growth. Alphabet has the fastest revenue growth of the three (17.2% CAGR) and the cheapest multiple (15.1x). It also has a \"Great\" financial health label. The risk is its beta of 1.2, so it is the most volatile of the group. Regulatory and competitive pressure in search and AI could also weigh on that low multiple.\nStryker: the defensive anchor. Medical devices tend to hold up in downturns, because aging populations keep driving procedure volumes. Its beta of 0.73 is the lowest of the three. The trade-off is a pricier 31.3x P/E, so it leaves less room for disappointment. Fair Value and analyst upside are both about 14–15%, so the two views agree.\nWhere This Could Go Wrong\n-\nValuation: Stryker's premium multiple needs steady execution.\n-\nConcentration: Two of the three are mega-cap tech, so a sector de-rating would hit both.\n-\nHorizon: Two years is long enough for AI capex cycles and regulation to change the picture. A yearly check-in beats never looking.",
+    "text_blocks": [
+      "Investing.com -- Here are three names from a screen of large US companies. The screen required market cap above $100B, positive Fair Value upside, beta below 1.3 and 5-year revenue CAGR above 8%. No one can promise \"don't touch it\" through 2027, but these three combine durable growth, strong balance sheets and different risk drivers. Screener values are snapshots and may lag live prices.",
+      "Microsoft (MSFT): Trading at $460.21 as of Dec 23 close (Market Cap: $3.42T) || P/E 24x || Fair Value upside 20.1% || Revenue CAGR (5y) 14.6% || Beta 1.06",
+      "Alphabet A (GOOGL): Trading at $289.42 (Market Cap: $3.54T) || P/E 15.1x || Fair Value upside 11.5% || Analyst target upside 35.4% || Revenue CAGR (5y) 17.2% || Financial health: Great",
+      "Stryker (SYK): Trading at $295.44 (Market Cap: $112.47B) || P/E 31.3x || Fair Value upside 14.1% || Analyst target upside 15% || Revenue CAGR (5y) 11.8% || Beta 0.73",
+      "Why These Three",
+      "Microsoft: the compounder. Revenue has grown about 14.6% a year for five years. Beta of 1.06 means it moves roughly in line with the market, not more. At 24x earnings, the price is moderate for that growth rate. Analysts see 38.1% upside to their targets, well above the 20.1% from Fair Value. The gap suggests the Street is more optimistic than the valuation model.",
+      "Alphabet: cheap growth. Alphabet has the fastest revenue growth of the three (17.2% CAGR) and the cheapest multiple (15.1x). It also has a \"Great\" financial health label. The risk is its beta of 1.2, so it is the most volatile of the group. Regulatory and competitive pressure in search and AI could also weigh on that low multiple.",
+      "Stryker: the defensive anchor. Medical devices tend to hold up in downturns, because aging populations keep driving procedure volumes. Its beta of 0.73 is the lowest of the three. The trade-off is a pricier 31.3x P/E, so it leaves less room for disappointment. Fair Value and analyst upside are both about 14–15%, so the two views agree.",
+      "Where This Could Go Wrong",
+      "-",
+      "Valuation: Stryker's premium multiple needs steady execution.",
+      "-",
+      "Concentration: Two of the three are mega-cap tech, so a sector de-rating would hit both.",
+      "-",
+      "Horizon: Two years is long enough for AI capex cycles and regulation to change the picture. A yearly check-in beats never looking."
+    ],
+    "html": null
+  }
+}

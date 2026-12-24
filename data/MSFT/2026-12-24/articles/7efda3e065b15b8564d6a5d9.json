@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-microsoft-backed-chip-ceo-190011646.html",
+    "fetched_at": "2026-12-24T07:00:31.110417-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nThe U.S. is \"hamstringing\" itself in the AI race with China by worrying about chip sales to Beijing while resisting the data centers it needs, Neurophos CEO Patrick Bowen told Benzinga on Monday.\n\"Everyone's extremely alarmed about selling chips to China,\" Bowen said. \"And at the same time, we don't want to build more data centers, which is exactly what we need in order to make sure we're ahead of them.\"\nNeurophos is developing AI chips that use light rather than electricity for their core calculations, and its investors include Microsoft Corp.'s (NASDAQ:MSFT) venture fund, M12.\nWashington's alarm was on show Monday afternoon, when the House voted 331–0 to tighten controls on advanced chip exports and sent the bill to President Donald Trump.\nWhere Will the Power Come From?\nBuilding more data centers takes electricity, and the country's largest power grid may not have enough. On Tuesday, PJM Interconnection failed to line up all the supply it wants for 2029–30, and its independent watchdog called for a halt to new data center connections.\nNew York already has a temporary data center moratorium, and Gov. Kathy Hochul has until the end of Wednesday to act on a bill that would make it stricter.\nKalshi traders see a 72% chance that at least one state will pass a moratorium into law before Jan. 1. New York's would count if Hochul signs the bill as written.\nKalshi and Benzinga have an existing data collaboration agreement.\nChina's Models Trail by Months\nCounterpoint Research analyst Brady Wang previously told Benzinga that China's AI chips trail Nvidia Corp. (NASDAQ:NVDA) by roughly two years. He put the gap between the countries' leading AI models at just two to four months.\nWith a lead that narrow, how quickly U.S. developers can put their own chips to work may matter as much as which chips Washington keeps out of China.\nWhat Bowen Is Building\nWhen someone asks an AI to summarize a 100-page report, Bowen explained, it does two jobs. First it reads the report, a step called prefill, and then it writes the summary, called decode. The chips doing the writing spend much of their time sitting idle, waiting for data to arrive. The chips doing the reading run flat out, so they use most of a data center's electricity.\nBowen is working on the reading. His chip turns electricity into light once and reuses that light for a thousand calculations, he said. He estimates it would do the reading about 35 times as energy-efficiently as Nvidia's Blackwell, based on lab tests of some parts and other suppliers' published specifications.",
+    "text_blocks": [
+      "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "The U.S. is \"hamstringing\" itself in the AI race with China by worrying about chip sales to Beijing while resisting the data centers it needs, Neurophos CEO Patrick Bowen told Benzinga on Monday.",
+      "\"Everyone's extremely alarmed about selling chips to China,\" Bowen said. \"And at the same time, we don't want to build more data centers, which is exactly what we need in order to make sure we're ahead of them.\"",
+      "Neurophos is developing AI chips that use light rather than electricity for their core calculations, and its investors include Microsoft Corp.'s (NASDAQ:MSFT) venture fund, M12.",
+      "Washington's alarm was on show Monday afternoon, when the House voted 331–0 to tighten controls on advanced chip exports and sent the bill to President Donald Trump.",
+      "Where Will the Power Come From?",
+      "Building more data centers takes electricity, and the country's largest power grid may not have enough. On Tuesday, PJM Interconnection failed to line up all the supply it wants for 2029–30, and its independent watchdog called for a halt to new data center connections.",
+      "New York already has a temporary data center moratorium, and Gov. Kathy Hochul has until the end of Wednesday to act on a bill that would make it stricter.",
+      "Kalshi traders see a 72% chance that at least one state will pass a moratorium into law before Jan. 1. New York's would count if Hochul signs the bill as written.",
+      "Kalshi and Benzinga have an existing data collaboration agreement.",
+      "China's Models Trail by Months",
+      "Counterpoint Research analyst Brady Wang previously told Benzinga that China's AI chips trail Nvidia Corp. (NASDAQ:NVDA) by roughly two years. He put the gap between the countries' leading AI models at just two to four months.",
+      "With a lead that narrow, how quickly U.S. developers can put their own chips to work may matter as much as which chips Washington keeps out of China.",
+      "What Bowen Is Building",
+      "When someone asks an AI to summarize a 100-page report, Bowen explained, it does two jobs. First it reads the report, a step called prefill, and then it writes the summary, called decode. The chips doing the writing spend much of their time sitting idle, waiting for data to arrive. The chips doing the reading run flat out, so they use most of a data center's electricity.",
+      "Bowen is working on the reading. His chip turns electricity into light once and reuses that light for a thousand calculations, he said. He estimates it would do the reading about 35 times as energy-efficiently as Nvidia's Blackwell, based on lab tests of some parts and other suppliers' published specifications."
+    ],
+    "html": null
+  }
+}

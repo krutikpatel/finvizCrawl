@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trendforce-cuts-ai-server-growth-133010052.html",
+    "fetched_at": "2026-12-24T07:00:25.650479-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "TrendForce Cuts AI Server Growth Forecast, Warns of Risks to Oracle",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nTrendForce cut its forecast for AI server shipments on Wednesday, warning that cloud providers such as Oracle (NYSE:ORCL) could face headwinds as Washington tightens restrictions on Chinese customers.\nThe research firm now expects shipments to grow 28–29% in 2027, down from the nearly 36% it forecast in October. It sees growth slowing to around 8% in 2028.\nOracle already has to refund $13.3 billion to customers after a November rule limited the computing power Chinese companies can rent from data centers overseas.\nThe company says it has found enough new business to replace the lost contracts, but Washington is now preparing to extend those limits to data centers inside the U.S.\nOracle's $13.3 Billion China Problem\nOracle disclosed the refunds last week. Its contracted revenue backlog fell from $664 billion to $638 billion during the quarter after it removed the affected contracts.\nEven before November's rule took effect, Oracle had scrapped a $7 billion cloud computing deal with Tencent, the Financial Times reported. The newspaper has also described Oracle as a major supplier to TikTok owner ByteDance in Malaysia.\nOracle CFO Hilary Maxson said on Dec. 14 that the company had replaced the value of the lost contracts and expected no further material adjustments to its backlog under the existing rules.\nWashington's Next Move\nThree days later, Commerce Secretary Howard Lutnick told senators that restrictions covering Chinese access to U.S.-based data centers were coming within weeks.\nHis department submitted the draft rule for White House review on Dec. 16. Congress also passed legislation tightening export controls on Monday, which President Donald Trump has yet to sign.\nOracle hasn't disclosed how much computing power it rents to Chinese customers inside the U.S. Even if other customers want that capacity, TrendForce warned that reallocating it could delay projects in the second half of 2027.\nIt also pointed to component shortages and policy uncertainty since the midterms, when voters backed limits on data centers in nearly every local contest.\nWall Street's Oracle Worries\nThe refund matters because Oracle is relying on customers paying in advance to help fund its AI expansion plan. The $13.3 billion is equivalent to roughly a third of the $40 billion in prepayments it is counting on. Oracle reported negative free cash flow of $24.4 billion last quarter.\nTrendForce said earlier this month that it expects Oracle to cut spending plans more than its major rivals because of its reliance on debt and share sales. Oracle has since reaffirmed its spending guidance.",
+    "text_blocks": [
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "TrendForce cut its forecast for AI server shipments on Wednesday, warning that cloud providers such as Oracle (NYSE:ORCL) could face headwinds as Washington tightens restrictions on Chinese customers.",
+      "The research firm now expects shipments to grow 28–29% in 2027, down from the nearly 36% it forecast in October. It sees growth slowing to around 8% in 2028.",
+      "Oracle already has to refund $13.3 billion to customers after a November rule limited the computing power Chinese companies can rent from data centers overseas.",
+      "The company says it has found enough new business to replace the lost contracts, but Washington is now preparing to extend those limits to data centers inside the U.S.",
+      "Oracle's $13.3 Billion China Problem",
+      "Oracle disclosed the refunds last week. Its contracted revenue backlog fell from $664 billion to $638 billion during the quarter after it removed the affected contracts.",
+      "Even before November's rule took effect, Oracle had scrapped a $7 billion cloud computing deal with Tencent, the Financial Times reported. The newspaper has also described Oracle as a major supplier to TikTok owner ByteDance in Malaysia.",
+      "Oracle CFO Hilary Maxson said on Dec. 14 that the company had replaced the value of the lost contracts and expected no further material adjustments to its backlog under the existing rules.",
+      "Washington's Next Move",
+      "Three days later, Commerce Secretary Howard Lutnick told senators that restrictions covering Chinese access to U.S.-based data centers were coming within weeks.",
+      "His department submitted the draft rule for White House review on Dec. 16. Congress also passed legislation tightening export controls on Monday, which President Donald Trump has yet to sign.",
+      "Oracle hasn't disclosed how much computing power it rents to Chinese customers inside the U.S. Even if other customers want that capacity, TrendForce warned that reallocating it could delay projects in the second half of 2027.",
+      "It also pointed to component shortages and policy uncertainty since the midterms, when voters backed limits on data centers in nearly every local contest.",
+      "Wall Street's Oracle Worries",
+      "The refund matters because Oracle is relying on customers paying in advance to help fund its AI expansion plan. The $13.3 billion is equivalent to roughly a third of the $40 billion in prepayments it is counting on. Oracle reported negative free cash flow of $24.4 billion last quarter.",
+      "TrendForce said earlier this month that it expects Oracle to cut spending plans more than its major rivals because of its reliance on debt and share sales. Oracle has since reaffirmed its spending guidance."
+    ],
+    "html": null
+  }
+}

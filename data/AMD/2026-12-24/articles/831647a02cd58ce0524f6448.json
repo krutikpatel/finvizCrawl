@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/congress-passed-bill-meant-tighten-110501795.html",
+    "fetched_at": "2026-12-24T07:00:44.919482-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks Are Feeling It.",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "The House unanimously approved a bill meant to strengthen technology export controls, sending chip stocks tumbling Tuesday.\nThe Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, passed the House 331-0. The bill previously had passed in the Senate.\n\"Tonight marks the American people sending a clear message to the world: America will win the most important technology race of our lifetimes,\" said House Foreign Affairs Chairman Brian Mast. \"We will not let China steal, smuggle, or access our most advanced technology that great American companies make better than anywhere else.\"\nThe legislation seeks to keep America's most advanced AI chips, like NVIDIA's Blackwell. The bill would codify strict security conditions and congressional review of NVIDIA H200-class AI chips for arms-embargoed countries.\nNvidia's stock price tumbled 5.09 percent by midday while AMD was down 7.5 percent. Also down were Intel (6.22 percent), Qualcomm (3.7 percent), and Micron (4 percent).\nThe new measures also would put some burden on U.S. allies, demanding that they also implement tighter controls within 150 days.\nDutch semiconductor equipment company ASML saw its stock fall by 5 percent. Other Dutch semiconductor stocks apparently impacted included ASM International which fell 4.6 percent and BE Semiconductor, which was down 4.95 percent.\n\"Overall we remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives,\" the company said in a statement.\n\"We are equally concerned that the Act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies,\" ASML stated.\nGerman politician and EU parliament member Bernd Lange said the U.S. legislation went too far.\n\"With the MATCH Act, the US is crossing a red line. The US Congress is creating a legal basis for extraterritorial intervention: Washington wants to influence the conditions under which European companies can trade with third countries. This is unacceptable!,\" he stated.\n\"We share many of the US security concerns. But there is a world of difference between jointly coordinating export controls and imposing them unilaterally. Europe already has a strict export control regime. We must retain control over our own decisions,\" Lange stated.\nStocks mentioned: NVDA, ASML, AMD, INTC, QCOM, MU, ASM, BESI",
+    "text_blocks": [
+      "The House unanimously approved a bill meant to strengthen technology export controls, sending chip stocks tumbling Tuesday.",
+      "The Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, passed the House 331-0. The bill previously had passed in the Senate.",
+      "\"Tonight marks the American people sending a clear message to the world: America will win the most important technology race of our lifetimes,\" said House Foreign Affairs Chairman Brian Mast. \"We will not let China steal, smuggle, or access our most advanced technology that great American companies make better than anywhere else.\"",
+      "The legislation seeks to keep America's most advanced AI chips, like NVIDIA's Blackwell. The bill would codify strict security conditions and congressional review of NVIDIA H200-class AI chips for arms-embargoed countries.",
+      "Nvidia's stock price tumbled 5.09 percent by midday while AMD was down 7.5 percent. Also down were Intel (6.22 percent), Qualcomm (3.7 percent), and Micron (4 percent).",
+      "The new measures also would put some burden on U.S. allies, demanding that they also implement tighter controls within 150 days.",
+      "Dutch semiconductor equipment company ASML saw its stock fall by 5 percent. Other Dutch semiconductor stocks apparently impacted included ASM International which fell 4.6 percent and BE Semiconductor, which was down 4.95 percent.",
+      "\"Overall we remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives,\" the company said in a statement.",
+      "\"We are equally concerned that the Act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies,\" ASML stated.",
+      "German politician and EU parliament member Bernd Lange said the U.S. legislation went too far.",
+      "\"With the MATCH Act, the US is crossing a red line. The US Congress is creating a legal basis for extraterritorial intervention: Washington wants to influence the conditions under which European companies can trade with third countries. This is unacceptable!,\" he stated.",
+      "\"We share many of the US security concerns. But there is a world of difference between jointly coordinating export controls and imposing them unilaterally. Europe already has a strict export control regime. We must retain control over our own decisions,\" Lange stated.",
+      "Stocks mentioned: NVDA, ASML, AMD, INTC, QCOM, MU, ASM, BESI"
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ARM",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
+    "fetched_at": "2026-12-24T07:00:50.800822-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’\n-\nKindig said the server CPU market has undergone a drastic reassessment, with estimates climbing from $60 billion to approximately $220 billion by 2030 in just eight months.\n-\nNvidia first identified a $200 billion opportunity with its standalone Vera CPUs.\n-\nAMD subsequently raised its forecast to more than $200 billion, with its estimates putting the potential market at approximately $220 billion.\nNvidia Corp. (NVDA), Advanced Micro Devices Inc. (AMD) and Arm Holdings plc (ARM) are positioning themselves for a massive expansion in the server CPU market, with industry estimates now pointing to a $200 billion-plus opportunity by 2030, according to IO Fund's Beth Kindig.\nKindig believes investors may be overlooking a major shift in AI infrastructure as the industry moves beyond traditional chatbot workloads toward autonomous AI agents.\nNvidia shares rose nearly 3% in Friday's regular session and edged up by another 0.4% during the after-hours session.\nServer CPU Market Forecasts Surge Toward $220 Billion\nKindig said the server CPU market has undergone a drastic reassessment, with estimates climbing from $60 billion to approximately $220 billion by 2030 in just eight months.\nNvidia first identified a $200 billion opportunity with its standalone Vera CPUs. AMD subsequently raised its forecast to more than $200 billion, with its estimates putting the potential market at approximately $220 billion.\nArm has also echoed a similarly optimistic outlook, with the company's management suggesting the $200 billion estimate could even be conservative.\n\"We have actually raised the TAM on this three times in the last nine months because we've seen that much growth in the overall CPU demand, which we now believe will grow at approximately 50% CAGR,\" said AMD CEO Lisa Su at the OCP Global Summit in October.\nKindig argued that the rapid upward revisions point to a fundamental change in AI infrastructure demand, rather than a slowdown in the broader AI trade.\n\"Lately, Wall Street is panicking as the AI trade is a few months out from its favorite catalyst arriving (Nvidia's next GPU generation), and growth rates for AI accelerators are expected to moderate over time,\" Kindig said.\nAgentic AI Could Turn CPUs Into AI Infrastructure's Next Bottleneck\nThe analyst believes that the ongoing shift toward agentic AI is central to the growing demand for server CPUs. While traditional chatbots respond to individual prompts, AI agents can independently execute hundreds of concurrent tasks, coordinate workflows and interact with external tools.",
+    "text_blocks": [
+      "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+      "-",
+      "Kindig said the server CPU market has undergone a drastic reassessment, with estimates climbing from $60 billion to approximately $220 billion by 2030 in just eight months.",
+      "-",
+      "Nvidia first identified a $200 billion opportunity with its standalone Vera CPUs.",
+      "-",
+      "AMD subsequently raised its forecast to more than $200 billion, with its estimates putting the potential market at approximately $220 billion.",
+      "Nvidia Corp. (NVDA), Advanced Micro Devices Inc. (AMD) and Arm Holdings plc (ARM) are positioning themselves for a massive expansion in the server CPU market, with industry estimates now pointing to a $200 billion-plus opportunity by 2030, according to IO Fund's Beth Kindig.",
+      "Kindig believes investors may be overlooking a major shift in AI infrastructure as the industry moves beyond traditional chatbot workloads toward autonomous AI agents.",
+      "Nvidia shares rose nearly 3% in Friday's regular session and edged up by another 0.4% during the after-hours session.",
+      "Server CPU Market Forecasts Surge Toward $220 Billion",
+      "Kindig said the server CPU market has undergone a drastic reassessment, with estimates climbing from $60 billion to approximately $220 billion by 2030 in just eight months.",
+      "Nvidia first identified a $200 billion opportunity with its standalone Vera CPUs. AMD subsequently raised its forecast to more than $200 billion, with its estimates putting the potential market at approximately $220 billion.",
+      "Arm has also echoed a similarly optimistic outlook, with the company's management suggesting the $200 billion estimate could even be conservative.",
+      "\"We have actually raised the TAM on this three times in the last nine months because we've seen that much growth in the overall CPU demand, which we now believe will grow at approximately 50% CAGR,\" said AMD CEO Lisa Su at the OCP Global Summit in October.",
+      "Kindig argued that the rapid upward revisions point to a fundamental change in AI infrastructure demand, rather than a slowdown in the broader AI trade.",
+      "\"Lately, Wall Street is panicking as the AI trade is a few months out from its favorite catalyst arriving (Nvidia's next GPU generation), and growth rates for AI accelerators are expected to moderate over time,\" Kindig said.",
+      "Agentic AI Could Turn CPUs Into AI Infrastructure's Next Bottleneck",
+      "The analyst believes that the ongoing shift toward agentic AI is central to the growing demand for server CPUs. While traditional chatbots respond to individual prompts, AI agents can independently execute hundreds of concurrent tasks, coordinate workflows and interact with external tools."
+    ],
+    "html": null
+  }
+}

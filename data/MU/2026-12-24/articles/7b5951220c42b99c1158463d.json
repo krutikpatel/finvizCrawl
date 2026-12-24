@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html",
+    "fetched_at": "2026-12-24T07:00:16.551920-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Shares of Wolfspeed Inc (NYSE:WOLF) rose around 1% in after-hours trading on Wednesday after a regulatory filing confirmed that Micron Technology Inc (NASDAQ:MU) has formally taken a 9.6% equity stake in the Durham, North Carolina-based semiconductor maker. According to a Schedule 13G filed with the Securities and Exchange Commission, Micron now beneficially owns 5,721,299 shares of Wolfspeed common stock issued on December 18, 2026, granting the memory chipmaker sole voting and dispositive power over the block.\nBeyond the reported common stock, the filing discloses that Micron holds pre-funded warrants to purchase an additional 2,883,398 shares. Those warrants are excluded from the 9.6% ownership tally due to a 9.99% beneficial ownership cap and regulatory approval conditions that prevent immediate exercise within 60 days. Notably, the filing was submitted under passive investment rules, certifying that Micron did not acquire the shares with the intent to change or influence control of Wolfspeed.\nThe confirmation formalizes the equity component of a broader $600 million strategic collaboration announced by the two companies earlier this month, which initially sent Wolfspeed shares surging over 25%. Under that multi-year agreement, Micron committed to a $200 million equity investment priced at a 20% premium, alongside a joint development pact and real estate leases at Wolfspeed's Mohawk Valley Fab in Marcy, New York.\nFor Wolfspeed, the influx of capital serves as a meaningful balance-sheet catalyst following a period of elevated leverage. Management intends to deploy the $600 million in gross proceeds toward the voluntary repayment of its remaining first-lien debt, a move expected to reduce its annual interest burden by $100 million.\nOperationally, the partnership aligns Wolfspeed's crystal-to-chip materials expertise with growing demand for energy-efficient infrastructure in artificial intelligence data centers. The companies plan to jointly develop 300mm silicon carbide (SiC) solutions to address thermal challenges in advanced packaging, while also collaborating on U.S.-based gallium nitride (GaN) power semiconductor development.",
+    "text_blocks": [
+      "Investing.com -- Shares of Wolfspeed Inc (NYSE:WOLF) rose around 1% in after-hours trading on Wednesday after a regulatory filing confirmed that Micron Technology Inc (NASDAQ:MU) has formally taken a 9.6% equity stake in the Durham, North Carolina-based semiconductor maker. According to a Schedule 13G filed with the Securities and Exchange Commission, Micron now beneficially owns 5,721,299 shares of Wolfspeed common stock issued on December 18, 2026, granting the memory chipmaker sole voting and dispositive power over the block.",
+      "Beyond the reported common stock, the filing discloses that Micron holds pre-funded warrants to purchase an additional 2,883,398 shares. Those warrants are excluded from the 9.6% ownership tally due to a 9.99% beneficial ownership cap and regulatory approval conditions that prevent immediate exercise within 60 days. Notably, the filing was submitted under passive investment rules, certifying that Micron did not acquire the shares with the intent to change or influence control of Wolfspeed.",
+      "The confirmation formalizes the equity component of a broader $600 million strategic collaboration announced by the two companies earlier this month, which initially sent Wolfspeed shares surging over 25%. Under that multi-year agreement, Micron committed to a $200 million equity investment priced at a 20% premium, alongside a joint development pact and real estate leases at Wolfspeed's Mohawk Valley Fab in Marcy, New York.",
+      "For Wolfspeed, the influx of capital serves as a meaningful balance-sheet catalyst following a period of elevated leverage. Management intends to deploy the $600 million in gross proceeds toward the voluntary repayment of its remaining first-lien debt, a move expected to reduce its annual interest burden by $100 million.",
+      "Operationally, the partnership aligns Wolfspeed's crystal-to-chip materials expertise with growing demand for energy-efficient infrastructure in artificial intelligence data centers. The companies plan to jointly develop 300mm silicon carbide (SiC) solutions to address thermal challenges in advanced packaging, while also collaborating on U.S.-based gallium nitride (GaN) power semiconductor development."
+    ],
+    "html": null
+  }
+}

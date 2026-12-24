@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/dutch-court-bans-meta-smart-140654495.html",
+    "fetched_at": "2026-12-24T07:00:13.893892-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Dutch court bans Meta smart glasses sales over privacy and AI data concerns",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Meta Platforms Inc (NASDAQ:META) has been ordered to halt sales of its smart glasses in the Netherlands immediately after a Dutch court ruled that the devices enable unlawful, unnoticed recording and violate European data-protection laws. The preliminary relief ruling from the Amsterdam District Court also bars the social media giant from processing or using recordings of Dutch residents to train its artificial intelligence models.\nAgainst that backdrop, the decision introduces a tangible compliance risk, carrying a penalty of €100,000 ($106,940) per day starting Jan. 18, 2027, up to a maximum of €10 million, should Meta fail to comply. The company pushed back swiftly, stating it \"fundamentally disagrees with the ruling\" and plans to appeal, adding that the court's findings reflect \"an incorrect assessment of how our products and privacy protections work.\"\nThe legal challenge stemmed from summary proceedings brought by privacy foundations Offlimits and Firewall alongside the Dutch Consumers' Association, targeting devices capable of filming, capturing photos, and interacting with Meta AI. In siding with the plaintiffs, the judge underscored that the glasses' discreet design and an insufficiently effective LED recording indicator \"lower the threshold for unnoticed recording,\" citing media reports of hundreds of women secretly filmed and shared in a Telegram group exceeding 30,000 members.\nBeyond the hardware's physical design, the ruling sharpens regulatory scrutiny over how consumer technology firms source data for AI development under the General Data Protection Regulation (GDPR). The court concluded that Meta failed to demonstrate a lawful basis or consistent consent for processing footage uploaded to Instagram and Facebook, as well as data tied to the glasses' AI assistant.\nNotably, the court drew a clear line between the technology platform and its hardware manufacturing partner, dismissing parallel claims against eyewear maker EssilorLuxottica SA on the grounds that plaintiffs had insufficiently substantiated their case. That distinction appears to leave responsibility for privacy safeguards and downstream data handling squarely on Meta, even as individual users remain liable for unlawful conduct.",
+    "text_blocks": [
+      "Investing.com -- Meta Platforms Inc (NASDAQ:META) has been ordered to halt sales of its smart glasses in the Netherlands immediately after a Dutch court ruled that the devices enable unlawful, unnoticed recording and violate European data-protection laws. The preliminary relief ruling from the Amsterdam District Court also bars the social media giant from processing or using recordings of Dutch residents to train its artificial intelligence models.",
+      "Against that backdrop, the decision introduces a tangible compliance risk, carrying a penalty of €100,000 ($106,940) per day starting Jan. 18, 2027, up to a maximum of €10 million, should Meta fail to comply. The company pushed back swiftly, stating it \"fundamentally disagrees with the ruling\" and plans to appeal, adding that the court's findings reflect \"an incorrect assessment of how our products and privacy protections work.\"",
+      "The legal challenge stemmed from summary proceedings brought by privacy foundations Offlimits and Firewall alongside the Dutch Consumers' Association, targeting devices capable of filming, capturing photos, and interacting with Meta AI. In siding with the plaintiffs, the judge underscored that the glasses' discreet design and an insufficiently effective LED recording indicator \"lower the threshold for unnoticed recording,\" citing media reports of hundreds of women secretly filmed and shared in a Telegram group exceeding 30,000 members.",
+      "Beyond the hardware's physical design, the ruling sharpens regulatory scrutiny over how consumer technology firms source data for AI development under the General Data Protection Regulation (GDPR). The court concluded that Meta failed to demonstrate a lawful basis or consistent consent for processing footage uploaded to Instagram and Facebook, as well as data tied to the glasses' AI assistant.",
+      "Notably, the court drew a clear line between the technology platform and its hardware manufacturing partner, dismissing parallel claims against eyewear maker EssilorLuxottica SA on the grounds that plaintiffs had insufficiently substantiated their case. That distinction appears to leave responsibility for privacy safeguards and downstream data handling squarely on Meta, even as individual users remain liable for unlawful conduct."
+    ],
+    "html": null
+  }
+}

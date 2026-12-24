@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AAPL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-tipped-become-first-6-115800506.html",
+    "fetched_at": "2026-12-24T07:00:11.052062-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Apple tipped to become first $6 trillion company by late August",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Apple Inc (NASDAQ:AAPL, XETRA:APC) is on course to become the first company worth $6 trillion, reaching the mark in late August next year if it keeps growing at its recent pace.\nThe iPhone maker was valued at $5.21 trillion on 30 November, not far short of Germany's expected economic output of $5.47 trillion this year.\nTradingPlatforms, a broker comparison site, took the world's 30 largest companies and projected their values forward using average annual growth over the past three years.\nApple has grown by an average of 21% a year on that measure, which puts it at $6 trillion on 27 August.\nIt overtook Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) as the world's most valuable company on 30 October, helped by demand for its foldable iPhone and its decision to spend far less than rivals on artificial intelligence.\nNvidia's lost ground\nNvidia, whose chips power most AI systems, is projected to follow on 19 November, based on average growth of 68% a year.\nNvidia lost $1.16 trillion in value after chief executive Jensen Huang resigned on 12 November, and won back most of it when he was reinstated 11 days later.\nThe shares have since fallen again, leaving the company worth about $3.2 trillion on 7 December.\nFrom there, the same growth rate would not take it to $6 trillion until early 2028.\nAlphabet, Google's parent, is next in line in January 2029, followed by the chipmakers Broadcom, Micron, SK Hynix and TSMC by August that year.\nThe next $1 trillion companies\nFifteen companies are already worth more than $1 trillion, and the report expects five more to join them in 2027.\nSamsung is due first, in January, followed by Micron in April and SK Hynix in June, with AMD and JPMorgan Chase also on the list.\nJPMorgan would be the first bank to reach $1 trillion.\nMicron has been the fastest riser over the past year, up 256% to $734 billion on demand for the memory chips used in AI.\nWhy the dates could slip\nThe projections assume that growth rates hold, which is a big assumption after three years of an AI boom.\nThey would make Micron worth $8.3 trillion by late 2029.\nThe method also flatters volatile companies, because it takes a simple average of each year's growth.\nA company that doubles in value and then halves has gone nowhere, yet its average growth would be 25% a year.\nSpaceX, Anthropic (NASDAQ:ANT) and the Chinese chipmaker CXMT rank among the 30 largest but were left out of the forecasts because they only listed this year.\nBigger than their home economies\nTwo companies are worth more than the annual output of their home countries: TSMC, at 80% above Taiwan's, and Saudi Aramco, at 28% above Saudi Arabia's.\nAramco is the only one of the 30 to have shrunk, by an average of 6.5% a year.",
+    "text_blocks": [
+      "Apple Inc (NASDAQ:AAPL, XETRA:APC) is on course to become the first company worth $6 trillion, reaching the mark in late August next year if it keeps growing at its recent pace.",
+      "The iPhone maker was valued at $5.21 trillion on 30 November, not far short of Germany's expected economic output of $5.47 trillion this year.",
+      "TradingPlatforms, a broker comparison site, took the world's 30 largest companies and projected their values forward using average annual growth over the past three years.",
+      "Apple has grown by an average of 21% a year on that measure, which puts it at $6 trillion on 27 August.",
+      "It overtook Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) as the world's most valuable company on 30 October, helped by demand for its foldable iPhone and its decision to spend far less than rivals on artificial intelligence.",
+      "Nvidia's lost ground",
+      "Nvidia, whose chips power most AI systems, is projected to follow on 19 November, based on average growth of 68% a year.",
+      "Nvidia lost $1.16 trillion in value after chief executive Jensen Huang resigned on 12 November, and won back most of it when he was reinstated 11 days later.",
+      "The shares have since fallen again, leaving the company worth about $3.2 trillion on 7 December.",
+      "From there, the same growth rate would not take it to $6 trillion until early 2028.",
+      "Alphabet, Google's parent, is next in line in January 2029, followed by the chipmakers Broadcom, Micron, SK Hynix and TSMC by August that year.",
+      "The next $1 trillion companies",
+      "Fifteen companies are already worth more than $1 trillion, and the report expects five more to join them in 2027.",
+      "Samsung is due first, in January, followed by Micron in April and SK Hynix in June, with AMD and JPMorgan Chase also on the list.",
+      "JPMorgan would be the first bank to reach $1 trillion.",
+      "Micron has been the fastest riser over the past year, up 256% to $734 billion on demand for the memory chips used in AI.",
+      "Why the dates could slip",
+      "The projections assume that growth rates hold, which is a big assumption after three years of an AI boom.",
+      "They would make Micron worth $8.3 trillion by late 2029.",
+      "The method also flatters volatile companies, because it takes a simple average of each year's growth.",
+      "A company that doubles in value and then halves has gone nowhere, yet its average growth would be 25% a year.",
+      "SpaceX, Anthropic (NASDAQ:ANT) and the Chinese chipmaker CXMT rank among the 30 largest but were left out of the forecasts because they only listed this year.",
+      "Bigger than their home economies",
+      "Two companies are worth more than the annual output of their home countries: TSMC, at 80% above Taiwan's, and Saudi Aramco, at 28% above Saudi Arabia's.",
+      "Aramco is the only one of the 30 to have shrunk, by an average of 6.5% a year."
+    ],
+    "html": null
+  }
+}

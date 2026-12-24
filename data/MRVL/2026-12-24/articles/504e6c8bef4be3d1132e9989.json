@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MRVL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+    "fetched_at": "2026-12-24T07:00:53.927540-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Google, Amazon, Nvidia — the companies other companies talked about the most this year",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "You can tell a lot about a company from what other companies say about it — and how often its name comes up. Those mentions offer a rough measure of a company's cultural relevance, business relationships, and influence on the broader economy.\nThis year, Google's name came up the most. Executives at 119 other S&P 500 companies mentioned Google (GOOG) — and, to a lesser extent, Alphabet — on earnings calls, according to a Yahoo Finance tally of AlphaSense data. Amazon (AMZN), including mentions of AWS, was close behind at 116. Nvidia (NVDA), OpenAI, and Meta (META) followed.\nGoogle was the big mover, jumping from 94 mentions by other companies in 2025, while Amazon stayed about the same. Chipmaker Marvell Technology (MRVL) discussed its deal to develop custom chips for Google, and utility Xcel Energy (XEL) talked about its deal to power a Google data center. Target (TGT) talked about how shoppers could browse and buy Target products directly in Google Search and the Gemini app.\nThe ranking doubles as a guide to who's doing business with whom in AI. Nvidia sells chips to cloud providers, which rent computing power to AI labs. The cloud providers also sell access to those labs' models. Anthropic, which came in sixth with 74 companies, has cloud deals with Google, Amazon, and Microsoft.\nThen there's AI's circular financing debate.\nSometimes the company sending the cloud bill is also writing the investment check. In February, OpenAI agreed to spend an additional $100 billion on AWS over eight years as part of a deal that included an investment from Amazon. In April, Amazon announced up to $25 billion in new investment in Anthropic, which has committed to spending at least $110 billion on AWS through April 2036.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+    "text_blocks": [
+      "You can tell a lot about a company from what other companies say about it — and how often its name comes up. Those mentions offer a rough measure of a company's cultural relevance, business relationships, and influence on the broader economy.",
+      "This year, Google's name came up the most. Executives at 119 other S&P 500 companies mentioned Google (GOOG) — and, to a lesser extent, Alphabet — on earnings calls, according to a Yahoo Finance tally of AlphaSense data. Amazon (AMZN), including mentions of AWS, was close behind at 116. Nvidia (NVDA), OpenAI, and Meta (META) followed.",
+      "Google was the big mover, jumping from 94 mentions by other companies in 2025, while Amazon stayed about the same. Chipmaker Marvell Technology (MRVL) discussed its deal to develop custom chips for Google, and utility Xcel Energy (XEL) talked about its deal to power a Google data center. Target (TGT) talked about how shoppers could browse and buy Target products directly in Google Search and the Gemini app.",
+      "The ranking doubles as a guide to who's doing business with whom in AI. Nvidia sells chips to cloud providers, which rent computing power to AI labs. The cloud providers also sell access to those labs' models. Anthropic, which came in sixth with 74 companies, has cloud deals with Google, Amazon, and Microsoft.",
+      "Then there's AI's circular financing debate.",
+      "Sometimes the company sending the cloud bill is also writing the investment check. In February, OpenAI agreed to spend an additional $100 billion on AWS over eight years as part of a deal that included an investment from Amazon. In April, Amazon announced up to $25 billion in new investment in Anthropic, which has committed to spending at least $110 billion on AWS through April 2036.",
+      "Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal."
+    ],
+    "html": null
+  }
+}

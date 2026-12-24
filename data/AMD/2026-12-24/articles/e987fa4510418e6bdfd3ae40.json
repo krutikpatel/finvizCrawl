@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/asml-reportedly-lobbying-congress-soften-183951572.html",
+    "fetched_at": "2026-12-24T07:00:44.802518-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nASML makes lithography machines that manufacture semiconductors, with Nvidia, Apple, Google and AMD as top clients.\n-\nThe House passed the Export Controls Modernization Act on Monday after the Senate unanimously approved the package, which now sits with President Donald Trump for approval.\n-\nMizuho Securities analyst Jordan Klein said the 150-day negotiating window is ASML's best opening to win case-by-case approvals.\nASML Holding NV (ASML) is reportedly preparing to lobby U.S. lawmakers to reshape how the MATCH Act, a sweeping AI chip export package, is enforced, after Congress passed the legislation earlier this week that now sits with President Trump for final approval.\nBoth chambers of Congress unanimously approved the chip-control package in the wake of controversy surrounding Nvidia CEO Jensen Huang, whose alleged affair with a suspected Chinese spy drew public scrutiny last month.\nAccording to a CNBC report, ASML wants to amend the implementation rules of the MATCH Act to safeguard equipment already operating in China.\nSpecifically, ASML is lobbying for permission to keep servicing its gear, which can cost as much as $100 million per unit, and to pursue individual export licenses rather than face an outright sales ban.\nAn ASML spokesperson told CNBC some members of Congress were sympathetic to the company's concerns, but packaging the measure with Nvidia-related curbs made voting against it politically difficult.\nASML stock eased 0.3% in midday trade on Wednesday, its third consecutive session of losses.\nRisks Loom Over China Footprint\nUnder its current text, the MATCH Act would block ASML from shipping certain lower-tier lithography systems to China and curtail maintenance on installed units. If President Donald Trump signs the legislation, a 150-day window would open for Washington, the Netherlands and Japan to align on enforcement. ASML intends to use that period to argue for carve-outs on servicing.\nHowever, Trump said the bill could harm the U.S. chips industry if it becomes law, in an interview with The Wall Street Journal on Tuesday.\nMizuho Securities analyst Jordan Klein called that negotiating window ASML's best opening to win case-by-case approvals. While extreme ultraviolet (EUV) systems, which can top $400 million and are used by chipmakers including Nvidia (NVDA), Advanced Micro Devices (AMD), Apple (AAPL) and Google (GOOG, GOOGL), are already barred from China, ASML's deep ultraviolet (DUV) immersion tools have remained largely accessible.",
+    "text_blocks": [
+      "-",
+      "ASML makes lithography machines that manufacture semiconductors, with Nvidia, Apple, Google and AMD as top clients.",
+      "-",
+      "The House passed the Export Controls Modernization Act on Monday after the Senate unanimously approved the package, which now sits with President Donald Trump for approval.",
+      "-",
+      "Mizuho Securities analyst Jordan Klein said the 150-day negotiating window is ASML's best opening to win case-by-case approvals.",
+      "ASML Holding NV (ASML) is reportedly preparing to lobby U.S. lawmakers to reshape how the MATCH Act, a sweeping AI chip export package, is enforced, after Congress passed the legislation earlier this week that now sits with President Trump for final approval.",
+      "Both chambers of Congress unanimously approved the chip-control package in the wake of controversy surrounding Nvidia CEO Jensen Huang, whose alleged affair with a suspected Chinese spy drew public scrutiny last month.",
+      "According to a CNBC report, ASML wants to amend the implementation rules of the MATCH Act to safeguard equipment already operating in China.",
+      "Specifically, ASML is lobbying for permission to keep servicing its gear, which can cost as much as $100 million per unit, and to pursue individual export licenses rather than face an outright sales ban.",
+      "An ASML spokesperson told CNBC some members of Congress were sympathetic to the company's concerns, but packaging the measure with Nvidia-related curbs made voting against it politically difficult.",
+      "ASML stock eased 0.3% in midday trade on Wednesday, its third consecutive session of losses.",
+      "Risks Loom Over China Footprint",
+      "Under its current text, the MATCH Act would block ASML from shipping certain lower-tier lithography systems to China and curtail maintenance on installed units. If President Donald Trump signs the legislation, a 150-day window would open for Washington, the Netherlands and Japan to align on enforcement. ASML intends to use that period to argue for carve-outs on servicing.",
+      "However, Trump said the bill could harm the U.S. chips industry if it becomes law, in an interview with The Wall Street Journal on Tuesday.",
+      "Mizuho Securities analyst Jordan Klein called that negotiating window ASML's best opening to win case-by-case approvals. While extreme ultraviolet (EUV) systems, which can top $400 million and are used by chipmakers including Nvidia (NVDA), Advanced Micro Devices (AMD), Apple (AAPL) and Google (GOOG, GOOGL), are already barred from China, ASML's deep ultraviolet (DUV) immersion tools have remained largely accessible."
+    ],
+    "html": null
+  }
+}
