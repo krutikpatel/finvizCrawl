@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+    "fetched_at": "2026-12-25T07:00:44.368616-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "By Courtney Rozen\nDec 24 (Reuters) - US President Donald Trump said he will approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of US export controls prompted by the scandal at AI chip leader Nvidia.\nThe bill gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies.\nIt is expected to heighten tensions between Washington and Beijing. Its commercial impacts extend beyond Nvidia, potentially hurting sales at companies including Advanced Micro Devices, Broadcom and ASML.\nHere are more details about the bill.\nGROWING CONGRESSIONAL AUTHORITY OVER CHIP EXPORTS\nUS law gives the Commerce Department broad authority to block or allow advanced chip exports without congressional input.\nThe bill would give Congress a larger role in reviewing changes to export rules. The measure is significant for Nvidia as it could make it harder for future administrations to loosen restrictions on sales of its advanced chips to China.\nNvidia's revenue from chip sales to Chinese data centers is near zero, according to an August company statement.\nTRACKING ADVANCED CHIPS\nThe bill will require chipmakers to track the location of advanced AI processors and notify the government if they suspect chips have reached prohibited users.\nIt seeks to address a recurring problem of advanced chips legally sold abroad but later diverted to China.\nThe measure could create new compliance costs for Nvidia and competitor Advanced Micro Devices. Nvidia said on November 30 it would require certain cloud infrastructure providers outside the US to use its anti-smuggling technology to track the location of advanced AI chips.\nPRESSURING US ALLIES\nThe bill will pressure US allies to restrict sales and maintenance of advanced chipmaking equipment destined for China.\nAllies such as the Netherlands and Japan are home to ASML and Tokyo Electron, which make tools used to manufacture semiconductors.\nThis part of the bill would not directly restrict Nvidia's chip sales. Supporters argue it could make it more difficult for China to develop its own advanced AI chips to compete with Nvidia in the long term.\nThe bill will \"make sure that China is not able to basically reproduce the equivalent of the US industry domestically and out-compete us there,\" said Chris MacKenzie of Americans for Responsible Innovation, an advocacy group that supports the legislation.\nCOPYING US TECHNOLOGY\nThe legislation directs the US government to consider punishing foreign companies that it deems have copied US AI labs' intellectual property without permission through a technique known as distillation.\nDistillation is the process of training smaller AI models using output from larger, more expensive ones as part of an effort to lower the costs of training a new AI tool. The US government has in the past accused Chinese companies, including DeepSeek, Moonshot AI and Alibaba , of unauthorized distillation of American AI models from Anthropic, OpenAI and Alphabet's Google.\n(Reporting by Courtney Rozen in Washington; Additional reporting by AJ Vincens in Detroit; Editing by Alistair Bell)",
+    "text_blocks": [
+      "By Courtney Rozen",
+      "Dec 24 (Reuters) - US President Donald Trump said he will approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of US export controls prompted by the scandal at AI chip leader Nvidia.",
+      "The bill gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies.",
+      "It is expected to heighten tensions between Washington and Beijing. Its commercial impacts extend beyond Nvidia, potentially hurting sales at companies including Advanced Micro Devices, Broadcom and ASML.",
+      "Here are more details about the bill.",
+      "GROWING CONGRESSIONAL AUTHORITY OVER CHIP EXPORTS",
+      "US law gives the Commerce Department broad authority to block or allow advanced chip exports without congressional input.",
+      "The bill would give Congress a larger role in reviewing changes to export rules. The measure is significant for Nvidia as it could make it harder for future administrations to loosen restrictions on sales of its advanced chips to China.",
+      "Nvidia's revenue from chip sales to Chinese data centers is near zero, according to an August company statement.",
+      "TRACKING ADVANCED CHIPS",
+      "The bill will require chipmakers to track the location of advanced AI processors and notify the government if they suspect chips have reached prohibited users.",
+      "It seeks to address a recurring problem of advanced chips legally sold abroad but later diverted to China.",
+      "The measure could create new compliance costs for Nvidia and competitor Advanced Micro Devices. Nvidia said on November 30 it would require certain cloud infrastructure providers outside the US to use its anti-smuggling technology to track the location of advanced AI chips.",
+      "PRESSURING US ALLIES",
+      "The bill will pressure US allies to restrict sales and maintenance of advanced chipmaking equipment destined for China.",
+      "Allies such as the Netherlands and Japan are home to ASML and Tokyo Electron, which make tools used to manufacture semiconductors.",
+      "This part of the bill would not directly restrict Nvidia's chip sales. Supporters argue it could make it more difficult for China to develop its own advanced AI chips to compete with Nvidia in the long term.",
+      "The bill will \"make sure that China is not able to basically reproduce the equivalent of the US industry domestically and out-compete us there,\" said Chris MacKenzie of Americans for Responsible Innovation, an advocacy group that supports the legislation.",
+      "COPYING US TECHNOLOGY",
+      "The legislation directs the US government to consider punishing foreign companies that it deems have copied US AI labs' intellectual property without permission through a technique known as distillation.",
+      "Distillation is the process of training smaller AI models using output from larger, more expensive ones as part of an effort to lower the costs of training a new AI tool. The US government has in the past accused Chinese companies, including DeepSeek, Moonshot AI and Alibaba , of unauthorized distillation of American AI models from Anthropic, OpenAI and Alphabet's Google.",
+      "(Reporting by Courtney Rozen in Washington; Additional reporting by AJ Vincens in Detroit; Editing by Alistair Bell)"
+    ],
+    "html": null
+  }
+}

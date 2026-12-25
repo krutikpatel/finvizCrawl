@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-181210897.html",
+    "fetched_at": "2026-12-25T07:00:47.939323-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. The idea is that the company patches the flaw before it could otherwise be exploited by a malicious attacker.\nThe purchase is aimed at bolstering Palo Alto's efforts to defend against increasingly AI-driven cyberattacks, which have risen in recent months thanks to the release and proliferation of open source hacking tools. Palo Alto, which provides cybersecurity products and technologies for large companies, said it plans to integrate Terra's software into its suite of products.\nPalo Alto CEO Nikesh Arora said Terra will \"help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.\"",
+    "text_blocks": [
+      "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.",
+      "Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. The idea is that the company patches the flaw before it could otherwise be exploited by a malicious attacker.",
+      "The purchase is aimed at bolstering Palo Alto's efforts to defend against increasingly AI-driven cyberattacks, which have risen in recent months thanks to the release and proliferation of open source hacking tools. Palo Alto, which provides cybersecurity products and technologies for large companies, said it plans to integrate Terra's software into its suite of products.",
+      "Palo Alto CEO Nikesh Arora said Terra will \"help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.\""
+    ],
+    "html": null
+  }
+}

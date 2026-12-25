@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "META",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tops-list-ceos-143401615.html",
+    "fetched_at": "2026-12-25T07:00:13.138084-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Apple could lose more than $202 billion in market value if CEO John Ternus suddenly stepped down, according to a new study that examined how much the world's biggest companies depend on their leaders.\nYet Ternus ranks only fourth overall on the list. Elon Musk, whose financial stake in SpaceX and voting power give him substantial control over the company, tops the ranking, followed by Meta Platforms CEO Mark Zuckerberg and Anthropic CEO Dario Amodei.\nThe research, conducted by Digitain, examined 100 of the world's largest companies, ranking 99 chief executives based on estimated financial losses from an unexpected departure, the value of their shareholdings and their voting power.\nMusk topped the ranking with a score of 100. His estimated 37.67% stake in SpaceX was valued at $653.83 billion, while he controlled more than 80% of the company's voting rights, according to the study.\nAn unexpected departure by Musk could put an estimated $73.74 billion of SpaceX's market value at risk. That figure does not include Tesla, where the researchers calculated an additional $58.1 billion in potential losses. Together, the two separate estimates amount to nearly $132 billion in potential losses.\nZuckerberg ranked second with a score of 91.1. The Meta co-founder held an estimated $192.07 billion stake in the company and controlled 60.8% of its voting rights. His sudden departure could put nearly $61 billion in market value at risk, the study estimated.\nAmodei, meanwhile, presents a different kind of risk. Anthropic recorded the largest projected percentage decline in the ranking, at 7.36%, translating into an estimated $86.49 billion in potential losses. The model applied an additional risk adjustment to Anthropic because of its relatively short operating history and recent stock market debut.\nApple's Ternus, who succeeded Tim Cook in September, held a stake valued at approximately $20 million, according to the research. Despite his comparatively small ownership position, Apple's enormous market capitalization meant that even a modeled 4.06% decline would erase more than $202 billion.\nMicrosoft CEO Satya Nadella ranked fifth, with an estimated $146.23 billion at risk, followed by Alphabet CEO Sundar Pichai at $131.9 billion.\nOne of the more surprising findings was the position of Nvidia CEO Jensen Huang, who ranked 85th despite holding an estimated $109.29 billion stake in the chipmaker.\nAMD CEO Lisa Su ranked considerably higher at 14th, with an estimated $28.55 billion in market value at risk.",
+    "text_blocks": [
+      "Apple could lose more than $202 billion in market value if CEO John Ternus suddenly stepped down, according to a new study that examined how much the world's biggest companies depend on their leaders.",
+      "Yet Ternus ranks only fourth overall on the list. Elon Musk, whose financial stake in SpaceX and voting power give him substantial control over the company, tops the ranking, followed by Meta Platforms CEO Mark Zuckerberg and Anthropic CEO Dario Amodei.",
+      "The research, conducted by Digitain, examined 100 of the world's largest companies, ranking 99 chief executives based on estimated financial losses from an unexpected departure, the value of their shareholdings and their voting power.",
+      "Musk topped the ranking with a score of 100. His estimated 37.67% stake in SpaceX was valued at $653.83 billion, while he controlled more than 80% of the company's voting rights, according to the study.",
+      "An unexpected departure by Musk could put an estimated $73.74 billion of SpaceX's market value at risk. That figure does not include Tesla, where the researchers calculated an additional $58.1 billion in potential losses. Together, the two separate estimates amount to nearly $132 billion in potential losses.",
+      "Zuckerberg ranked second with a score of 91.1. The Meta co-founder held an estimated $192.07 billion stake in the company and controlled 60.8% of its voting rights. His sudden departure could put nearly $61 billion in market value at risk, the study estimated.",
+      "Amodei, meanwhile, presents a different kind of risk. Anthropic recorded the largest projected percentage decline in the ranking, at 7.36%, translating into an estimated $86.49 billion in potential losses. The model applied an additional risk adjustment to Anthropic because of its relatively short operating history and recent stock market debut.",
+      "Apple's Ternus, who succeeded Tim Cook in September, held a stake valued at approximately $20 million, according to the research. Despite his comparatively small ownership position, Apple's enormous market capitalization meant that even a modeled 4.06% decline would erase more than $202 billion.",
+      "Microsoft CEO Satya Nadella ranked fifth, with an estimated $146.23 billion at risk, followed by Alphabet CEO Sundar Pichai at $131.9 billion.",
+      "One of the more surprising findings was the position of Nvidia CEO Jensen Huang, who ranked 85th despite holding an estimated $109.29 billion stake in the chipmaker.",
+      "AMD CEO Lisa Su ranked considerably higher at 14th, with an estimated $28.55 billion in market value at risk."
+    ],
+    "html": null
+  }
+}
