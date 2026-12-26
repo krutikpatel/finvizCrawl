@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/wipro-ai-metrics-distinguishing-activity-143417044.html",
+    "fetched_at": "2026-12-26T07:00:26.169464-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Wipro’s AI Metrics: Distinguishing Activity from Outcome",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "For enterprise operators and IT buyers, the challenge of evaluating AI deployment lies in separating raw activity metrics from tangible business outcomes. A Microsoft's Wipro profile provides a high-scale case study in this distinction. While the figures highlight significant adoption, they also underscore the need to categorize data points carefully rather than conflate broad usage with specific agent-driven return on investment.\nThe data presented by Wipro covers three distinct categories: broad Copilot usage, agent inventory and workflow-specific performance outcomes. Wipro reports over 95% monthly active Microsoft 365 Copilot usage, characterized by 7.5 million prompts each month and 23 actions per user per week. These figures describe platform activity. The reported 250,000-plus FTE days saved every quarter are attributed by Wipro to broad Copilot usage, not specifically to the reported deployment of agents.\nThat distinction limits what the quarterly savings figure can establish. The profile gives no baseline, denominator or calculation method for the FTE-days claim, and it cites no independent audit. It is a company-reported measure of Copilot-related time saved, not an audited agent-specific return figure. An outside reader therefore cannot use it to calculate the financial return of Wipro's individual agent investments.\nThe agent numbers describe a separate part of the picture. Wipro reports more than 29,000 end-user-developed agents and over 60 enterprise-grade agentic solutions in use across functions. The profile distinguishes the first group as agents developed by individuals and used in a personal capacity at work, while enterprise agents help a larger function or organization. The figures tell readers that both kinds of tools are present; they do not say how much work each group handles or what return either produces.\nOne outcome is tied to a named workflow. Wipro reports that its appraisal agent reduced performance-review effort by nearly 70% through evidence-based goal tracking. That is more specific than a prompt count or an inventory total, but the source presents it as a result for the appraisal process. It does not connect that percentage to the other 60-plus enterprise-grade solutions or the thousands of end-user-developed agents.\nFor buyers, these categories answer different questions. Monthly active use, prompt volume and actions per user describe activity. Counts of end-user-developed agents and enterprise-grade solutions describe inventory. The appraisal figure describes one reported workflow result. None can be substituted for another: a large inventory does not show the outcome of each tool, and broad Copilot activity does not identify which agents contributed to a time-saved estimate.",
+    "text_blocks": [
+      "For enterprise operators and IT buyers, the challenge of evaluating AI deployment lies in separating raw activity metrics from tangible business outcomes. A Microsoft's Wipro profile provides a high-scale case study in this distinction. While the figures highlight significant adoption, they also underscore the need to categorize data points carefully rather than conflate broad usage with specific agent-driven return on investment.",
+      "The data presented by Wipro covers three distinct categories: broad Copilot usage, agent inventory and workflow-specific performance outcomes. Wipro reports over 95% monthly active Microsoft 365 Copilot usage, characterized by 7.5 million prompts each month and 23 actions per user per week. These figures describe platform activity. The reported 250,000-plus FTE days saved every quarter are attributed by Wipro to broad Copilot usage, not specifically to the reported deployment of agents.",
+      "That distinction limits what the quarterly savings figure can establish. The profile gives no baseline, denominator or calculation method for the FTE-days claim, and it cites no independent audit. It is a company-reported measure of Copilot-related time saved, not an audited agent-specific return figure. An outside reader therefore cannot use it to calculate the financial return of Wipro's individual agent investments.",
+      "The agent numbers describe a separate part of the picture. Wipro reports more than 29,000 end-user-developed agents and over 60 enterprise-grade agentic solutions in use across functions. The profile distinguishes the first group as agents developed by individuals and used in a personal capacity at work, while enterprise agents help a larger function or organization. The figures tell readers that both kinds of tools are present; they do not say how much work each group handles or what return either produces.",
+      "One outcome is tied to a named workflow. Wipro reports that its appraisal agent reduced performance-review effort by nearly 70% through evidence-based goal tracking. That is more specific than a prompt count or an inventory total, but the source presents it as a result for the appraisal process. It does not connect that percentage to the other 60-plus enterprise-grade solutions or the thousands of end-user-developed agents.",
+      "For buyers, these categories answer different questions. Monthly active use, prompt volume and actions per user describe activity. Counts of end-user-developed agents and enterprise-grade solutions describe inventory. The appraisal figure describes one reported workflow result. None can be substituted for another: a large inventory does not show the outcome of each tool, and broad Copilot activity does not identify which agents contributed to a time-saved estimate."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MRVL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424166.html",
+    "fetched_at": "2026-12-26T07:00:50.348686-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve session, with a boost from megacap stocks and an extension of the US-China trade truce.\nThe US and China agreed to extend their trade truce by six months, although the threat of renewed friction persisted as Beijing weighed retaliation against new US legislation restricting China's access to advanced artificial intelligence chips.\nThe Dow Jones Industrial Average rose 432.69 points, or 0.9%, to 50,539.15.\nThe S&P 500 climbed 0.7%, and the Nasdaq gained 0.6%\nMeta Platforms and Alphabet both closed up about 1%.\nGains in megacap stocks helped steady investor nerves despite continued volatility in semiconductors.\nAI chipmakers were mostly mixed with Nvidia rising 0.7% and Marvell Technology down 2.4%.\nAnthropic extended gains, hitting a post-debut high in early trade. The AI company raised $81.3 billion in November in the largest stock-market listing on record.\nTrading volumes were subdued, with US stock markets closing early on Thursday and remaining shut on Friday for Christmas.\nMeanwhile, the CBOE volatility index, Wall Street's fear gauge, briefly fell fell to its lowest in more than two months.\nInvestors were watching whether there would be a year-end \"Santa Claus rally,\" when the S&P 500 typically rises during the final five trading days of December and the first two sessions of January, according to the Stock Trader's Almanac.\nPeter Andersen, founder of Andersen Capital Management, said the US-China trade truce could support the rally, although investors remained uncertain about whether President Donald Trump would sign legislation restricting chip exports to China.\nSome analysts remained cautiously optimistic.\n\"Corporate America proved in 2025 that it adapts, so the extension and any chip-related retaliation are more likely to bring volatility than to change the market's direction,\" said David Wagner, head of equity at Aptus Capital Advisors.\nAs of Thursday's close, the S&P 500 had advanced over 8% for this year as gains in energy, consumer and healthcare sectors buoyed the benchmark gauge even as volatility surrounding the AI trade kept broader market sentiment fragile.\nConcerns over high interest rates remain a potential headwind as data released on Wednesday pointed to sticky inflation and a robust economy.\nMarkets are largely pricing in a quarter-point rate hike when the Federal Reserve meets in January, CME's FedWatch Tool showed.",
+    "text_blocks": [
+      "Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve session, with a boost from megacap stocks and an extension of the US-China trade truce.",
+      "The US and China agreed to extend their trade truce by six months, although the threat of renewed friction persisted as Beijing weighed retaliation against new US legislation restricting China's access to advanced artificial intelligence chips.",
+      "The Dow Jones Industrial Average rose 432.69 points, or 0.9%, to 50,539.15.",
+      "The S&P 500 climbed 0.7%, and the Nasdaq gained 0.6%",
+      "Meta Platforms and Alphabet both closed up about 1%.",
+      "Gains in megacap stocks helped steady investor nerves despite continued volatility in semiconductors.",
+      "AI chipmakers were mostly mixed with Nvidia rising 0.7% and Marvell Technology down 2.4%.",
+      "Anthropic extended gains, hitting a post-debut high in early trade. The AI company raised $81.3 billion in November in the largest stock-market listing on record.",
+      "Trading volumes were subdued, with US stock markets closing early on Thursday and remaining shut on Friday for Christmas.",
+      "Meanwhile, the CBOE volatility index, Wall Street's fear gauge, briefly fell fell to its lowest in more than two months.",
+      "Investors were watching whether there would be a year-end \"Santa Claus rally,\" when the S&P 500 typically rises during the final five trading days of December and the first two sessions of January, according to the Stock Trader's Almanac.",
+      "Peter Andersen, founder of Andersen Capital Management, said the US-China trade truce could support the rally, although investors remained uncertain about whether President Donald Trump would sign legislation restricting chip exports to China.",
+      "Some analysts remained cautiously optimistic.",
+      "\"Corporate America proved in 2025 that it adapts, so the extension and any chip-related retaliation are more likely to bring volatility than to change the market's direction,\" said David Wagner, head of equity at Aptus Capital Advisors.",
+      "As of Thursday's close, the S&P 500 had advanced over 8% for this year as gains in energy, consumer and healthcare sectors buoyed the benchmark gauge even as volatility surrounding the AI trade kept broader market sentiment fragile.",
+      "Concerns over high interest rates remain a potential headwind as data released on Wednesday pointed to sticky inflation and a robust economy.",
+      "Markets are largely pricing in a quarter-point rate hike when the Federal Reserve meets in January, CME's FedWatch Tool showed."
+    ],
+    "html": null
+  }
+}

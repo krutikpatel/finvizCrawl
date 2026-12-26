@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+    "fetched_at": "2026-12-26T07:00:42.202840-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Trump signals skepticism on chip export bill in WSJ interview",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.\nMajor semiconductor equities rebounded modestly in after-hours trading following the comments, paring steep losses recorded during the regular session after the House voted 331-0 on Monday to pass the Export Controls Modernization Act of 2026. Shares of NVIDIA Corporation (NASDAQ:NVDA) rose 1% after hours following a 4.6% drop, while Advanced Micro Devices Inc (NASDAQ:AMD) added 0.9% after falling 5.8%, ASML Holding NV (AS:ASML) gained 0.6% after slipping 4.2%, and Taiwan Semiconductor Manufacturing (NYSE:TSM) edged up 0.5% after a 3% decline.\nThe White House has not yet formalized a position on the legislation, which cleared the Senate unanimously on Sunday before arriving on the president's desk. While declining to commit to a signature or veto, telling reporters \"We'll see.\" Trump highlighted his relationship with Chinese President Xi Jinping, citing a three-hour dinner at the close of the G-20 summit as evidence that bilateral ties remain strong.\nThe rare bipartisan consensus underscores growing congressional scrutiny over technology oversight and has been widely viewed as a rebuke to the administration's approach to AI chip exports. Should Trump elect to veto the package, lawmakers could move to override the decision with a two-thirds supermajority when they return to Washington in January, ahead of the new congressional session.\nAt the center of the legislative trio is the AI Overwatch Act, which bars Nvidia and AMD from selling Blackwell-caliber processors to entities in China and other countries of concern for at least 18 months, while imposing a 15-day congressional review on older-generation chips like Nvidia's H200. Meanwhile, the Chip Security Act directs the Commerce Department to mandate tracking mechanisms on overseas data-center processors within a year—a requirement Nvidia has preemptively addressed through its Fleet Intelligence software and plans to retain ownership of hardware deployed to international cloud partners.",
+    "text_blocks": [
+      "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
+      "Major semiconductor equities rebounded modestly in after-hours trading following the comments, paring steep losses recorded during the regular session after the House voted 331-0 on Monday to pass the Export Controls Modernization Act of 2026. Shares of NVIDIA Corporation (NASDAQ:NVDA) rose 1% after hours following a 4.6% drop, while Advanced Micro Devices Inc (NASDAQ:AMD) added 0.9% after falling 5.8%, ASML Holding NV (AS:ASML) gained 0.6% after slipping 4.2%, and Taiwan Semiconductor Manufacturing (NYSE:TSM) edged up 0.5% after a 3% decline.",
+      "The White House has not yet formalized a position on the legislation, which cleared the Senate unanimously on Sunday before arriving on the president's desk. While declining to commit to a signature or veto, telling reporters \"We'll see.\" Trump highlighted his relationship with Chinese President Xi Jinping, citing a three-hour dinner at the close of the G-20 summit as evidence that bilateral ties remain strong.",
+      "The rare bipartisan consensus underscores growing congressional scrutiny over technology oversight and has been widely viewed as a rebuke to the administration's approach to AI chip exports. Should Trump elect to veto the package, lawmakers could move to override the decision with a two-thirds supermajority when they return to Washington in January, ahead of the new congressional session.",
+      "At the center of the legislative trio is the AI Overwatch Act, which bars Nvidia and AMD from selling Blackwell-caliber processors to entities in China and other countries of concern for at least 18 months, while imposing a 15-day congressional review on older-generation chips like Nvidia's H200. Meanwhile, the Chip Security Act directs the Commerce Department to mandate tracking mechanisms on overseas data-center processors within a year—a requirement Nvidia has preemptively addressed through its Fleet Intelligence software and plans to retain ownership of hardware deployed to international cloud partners."
+    ],
+    "html": null
+  }
+}

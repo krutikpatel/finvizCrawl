@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/perplexity-seeks-appeal-battle-amazon-161959464.html",
+    "fetched_at": "2026-12-26T07:00:39.011200-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Perplexity Seeks Appeal In Battle With Amazon",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Perplexity has asked a federal judge to authorize an appeal of her decision allowing Amazon to proceed with claims that Perplexity violated federal and California anti-hacking lawsby shopping for users.\nU.S. District Court Judge Maxine Chesney ruled last month that Amazon could attempt to prove that Perplexity's Comet iOS browser for the iPhone and iPadaccessed Amazon's servers without its authorization, in violation of the Computer Fraud and Abuse Act (CFAA), a federal anti-hacking law.\nThat statute, introduced soon afterthe 1983 movie \"WarGames\" came out, generally prohibits companies from intentionally accessing other businesses' web servers without authorization.\nPerplexity is now arguing toChesney that the Ninth Circuit Court of Appeals should decide how the decades-old law applies to Perplexity's shopping agent.\nPerplexity writes that prior Ninth Circuit rulings\"do not explain how to apply the CFAA to the benign set of facts here -- an Amazon customer using an inanimate tool, the Assistant, to access the information in her own Amazon.com account.\"\nThe dispute between the companies dates to November 2025, when Amazon alleged that Comet shopped for users and made purchases on their behalf despite Amazon's attempt to implementtechnological blocks, and a cease-and-desist demand.\nIn March, Chesney issued -- but immediately stayed -- an injunction that would have bannedPerplexity's shopping agent from Amazon.com. She said at the time that Amazon \"provided strong evidence that Perplexity, through its Comet browser, accesses with the Amazon user's permission butwithout authorization by Amazon, the user's password-protected account.\"\nPerplexity appealed to the Ninth Circuit, which lifted the injunction. Circuit Judge Milan Smithsaid in a written ruling that the injunction \"would impair consumer choice and needlessly limit development of anascent technology.\"\nHe added that Comet didn't \"access\" Amazon's site, writing: \"It is the user who 'accesses' Amazon's computers, with the help of the Assistant tocarry out specific acts on Amazon.com.\"\nAmazon subsequently alleged in an amended complaint that Perplexity connected directly to Amazon's servers when consumers used Comet'siOS browser. (Perplexity launched that browser in March, but disabled the feature at the heart of Amazon's federal claim in May.)\nPerplexity countered that the NinthCircuit's reasoning should also apply to the Comet browser for iOS.\nChesney rejected Perplexity's argument last month, writing that even though Comet's iOS browser --like its desktop browser -- only acted in response to users' prompts, the underlying technology of the iOS browser involves direct connections between Perplexity and Amazon.\n\"It is Perplexity's servers -- not the user's iPhone or iPad -- that are the direct point of contact with Amazon's servers,\" Chesney wrote.\nPerplexity argues in its new motion that an appellate court should decide the legal significance of the underlying technology.\n\"Whether one server connects'directly' or 'indirectly' to another does not answer the questions of whether the act causing any such connection was 'intentional' and, if so, to whom the intent is properly attributed,\" Perplexitywrites.\nChesney is expected to hold a hearing in the matter on January 22.",
+    "text_blocks": [
+      "Perplexity has asked a federal judge to authorize an appeal of her decision allowing Amazon to proceed with claims that Perplexity violated federal and California anti-hacking lawsby shopping for users.",
+      "U.S. District Court Judge Maxine Chesney ruled last month that Amazon could attempt to prove that Perplexity's Comet iOS browser for the iPhone and iPadaccessed Amazon's servers without its authorization, in violation of the Computer Fraud and Abuse Act (CFAA), a federal anti-hacking law.",
+      "That statute, introduced soon afterthe 1983 movie \"WarGames\" came out, generally prohibits companies from intentionally accessing other businesses' web servers without authorization.",
+      "Perplexity is now arguing toChesney that the Ninth Circuit Court of Appeals should decide how the decades-old law applies to Perplexity's shopping agent.",
+      "Perplexity writes that prior Ninth Circuit rulings\"do not explain how to apply the CFAA to the benign set of facts here -- an Amazon customer using an inanimate tool, the Assistant, to access the information in her own Amazon.com account.\"",
+      "The dispute between the companies dates to November 2025, when Amazon alleged that Comet shopped for users and made purchases on their behalf despite Amazon's attempt to implementtechnological blocks, and a cease-and-desist demand.",
+      "In March, Chesney issued -- but immediately stayed -- an injunction that would have bannedPerplexity's shopping agent from Amazon.com. She said at the time that Amazon \"provided strong evidence that Perplexity, through its Comet browser, accesses with the Amazon user's permission butwithout authorization by Amazon, the user's password-protected account.\"",
+      "Perplexity appealed to the Ninth Circuit, which lifted the injunction. Circuit Judge Milan Smithsaid in a written ruling that the injunction \"would impair consumer choice and needlessly limit development of anascent technology.\"",
+      "He added that Comet didn't \"access\" Amazon's site, writing: \"It is the user who 'accesses' Amazon's computers, with the help of the Assistant tocarry out specific acts on Amazon.com.\"",
+      "Amazon subsequently alleged in an amended complaint that Perplexity connected directly to Amazon's servers when consumers used Comet'siOS browser. (Perplexity launched that browser in March, but disabled the feature at the heart of Amazon's federal claim in May.)",
+      "Perplexity countered that the NinthCircuit's reasoning should also apply to the Comet browser for iOS.",
+      "Chesney rejected Perplexity's argument last month, writing that even though Comet's iOS browser --like its desktop browser -- only acted in response to users' prompts, the underlying technology of the iOS browser involves direct connections between Perplexity and Amazon.",
+      "\"It is Perplexity's servers -- not the user's iPhone or iPad -- that are the direct point of contact with Amazon's servers,\" Chesney wrote.",
+      "Perplexity argues in its new motion that an appellate court should decide the legal significance of the underlying technology.",
+      "\"Whether one server connects'directly' or 'indirectly' to another does not answer the questions of whether the act causing any such connection was 'intentional' and, if so, to whom the intent is properly attributed,\" Perplexitywrites.",
+      "Chesney is expected to hold a hearing in the matter on January 22."
+    ],
+    "html": null
+  }
+}

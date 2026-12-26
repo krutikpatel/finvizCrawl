@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "source": {
+    "name": "finviz",
+    "url": "https://finviz.com/stock?t=MU",
+    "fetched_at": "2026-12-26T07:00:10.561271-08:00"
+  },
+  "company": {
+    "name": "Micron Technology Inc",
+    "sector": "Show Previous News",
+    "industry": null,
+    "country": null
+  },
+  "price": {
+    "value": 760.19,
+    "change": null,
+    "change_percent": null
+  },
+  "snapshot_table": {
+    "Index": "NDX, S&P 500, RUI",
+    "Market Cap": "859.51B",
+    "Enterprise Value": "792.84B",
+    "Income": "126.94B",
+    "Sales": "183.16B",
+    "Book/sh": "162.29",
+    "Cash/sh": "63.17",
+    "Dividend Est.": "0.75 (0.10%)",
+    "Dividend TTM": "0.56 (0.07%)",
+    "Dividend Ex-Date": "Dec 28, 2026",
+    "Dividend Gr. 3/5Y": "6.78% 41.14%",
+    "Payout": "0.76%",
+    "Employees": "61000",
+    "IPO": "Jun 01, 1984"
+  },
+  "raw": null
+}

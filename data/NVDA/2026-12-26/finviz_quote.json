@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "finviz",
+    "url": "https://finviz.com/stock?t=NVDA",
+    "fetched_at": "2026-12-26T07:00:33.235884-08:00"
+  },
+  "company": {
+    "name": "NVIDIA Corp",
+    "sector": "Show Previous News",
+    "industry": null,
+    "country": null
+  },
+  "price": {
+    "value": 141.83,
+    "change": null,
+    "change_percent": null
+  },
+  "snapshot_table": {
+    "Index": "DJIA, NDX, S&P 500, RUI",
+    "Market Cap": "3403.92B",
+    "Enterprise Value": "3344.90B",
+    "Income": "226.26B",
+    "Sales": "361.81B",
+    "Book/sh": "11.08",
+    "Cash/sh": "4.07",
+    "Dividend Est.": "0.81 (0.57%)",
+    "Dividend TTM": "0.76 (0.54%)",
+    "Dividend Ex-Date": "Dec 02, 2026",
+    "Dividend Gr. 3/5Y": "25.99% 14.87%",
+    "Payout": "0.82%",
+    "Employees": "42000",
+    "IPO": "Jan 22, 1999"
+  },
+  "raw": null
+}

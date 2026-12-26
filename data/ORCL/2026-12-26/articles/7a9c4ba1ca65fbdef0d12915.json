@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
+    "fetched_at": "2026-12-26T07:00:20.388569-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "With AI-related stocks slipping and credit spreads widening, investors are beginning to doubt that Big Tech's artificial intelligence spending boom will be as big as Wall Street expects.\nIn a new Barclays survey, nearly 3 in 4 investors said they expect AI infrastructure spending to peak by 2028, and more than a third expect it to peak by the end of 2027. Still, the survey of nearly 300 investors found that a 57% majority expect the investments to earn more than they cost to finance.\nAnalysts expect Amazon (AMZN), Alphabet (GOOG), Microsoft (MSFT), Meta (META), Oracle (ORCL) and SpaceX (SPCX) to spend a combined $1.4 trillion on capital projects in 2027, up from about $850 billion in 2026.\nBut many investors are \"cautious about the scale and sustainability of the investment cycle,\" Barclays analysts wrote. More than half of respondents expect the hyperscalers to fall short in 2027. For 2028, when the consensus is roughly $1.6 trillion in capex, that share climbs to 70%.\nJust this month, Nscale said it would temporarily pause work on its West Virginia data center campus while it lines up financing. The project is meant to serve Anthropic (ANT), which had committed about $45 billion over six years.\nThe biggest threat to returns, cited by 41% of respondents, is weak AI demand or monetization. Only 10% said the greatest risk is building more capacity than demand requires. Investors also identified power and grid access as the top constraint on expansion.\nWhile few see overbuilding as the top risk, investors are divided on the question overall. By the end of 2028, 43% expect global AI infrastructure capacity to fall short of demand, while 38% expect a surplus.\nSome investors, of course, are still firmly \"AI-pilled\" and see a bigger or longer boom ahead: 22% expect hyperscalers to spend more than $1.6 trillion in 2028, and 25% think spending won't peak until after that year.\nThe Barclays survey took place between Dec. 7 and 18 and is based on responses from 288 investors. About half of the investors surveyed focus on credit and fixed income, and the rest mostly focus on equities, followed by multiple asset classes.",
+    "text_blocks": [
+      "With AI-related stocks slipping and credit spreads widening, investors are beginning to doubt that Big Tech's artificial intelligence spending boom will be as big as Wall Street expects.",
+      "In a new Barclays survey, nearly 3 in 4 investors said they expect AI infrastructure spending to peak by 2028, and more than a third expect it to peak by the end of 2027. Still, the survey of nearly 300 investors found that a 57% majority expect the investments to earn more than they cost to finance.",
+      "Analysts expect Amazon (AMZN), Alphabet (GOOG), Microsoft (MSFT), Meta (META), Oracle (ORCL) and SpaceX (SPCX) to spend a combined $1.4 trillion on capital projects in 2027, up from about $850 billion in 2026.",
+      "But many investors are \"cautious about the scale and sustainability of the investment cycle,\" Barclays analysts wrote. More than half of respondents expect the hyperscalers to fall short in 2027. For 2028, when the consensus is roughly $1.6 trillion in capex, that share climbs to 70%.",
+      "Just this month, Nscale said it would temporarily pause work on its West Virginia data center campus while it lines up financing. The project is meant to serve Anthropic (ANT), which had committed about $45 billion over six years.",
+      "The biggest threat to returns, cited by 41% of respondents, is weak AI demand or monetization. Only 10% said the greatest risk is building more capacity than demand requires. Investors also identified power and grid access as the top constraint on expansion.",
+      "While few see overbuilding as the top risk, investors are divided on the question overall. By the end of 2028, 43% expect global AI infrastructure capacity to fall short of demand, while 38% expect a surplus.",
+      "Some investors, of course, are still firmly \"AI-pilled\" and see a bigger or longer boom ahead: 22% expect hyperscalers to spend more than $1.6 trillion in 2028, and 25% think spending won't peak until after that year.",
+      "The Barclays survey took place between Dec. 7 and 18 and is based on responses from 288 investors. About half of the investors surveyed focus on credit and fixed income, and the rest mostly focus on equities, followed by multiple asset classes."
+    ],
+    "html": null
+  }
+}

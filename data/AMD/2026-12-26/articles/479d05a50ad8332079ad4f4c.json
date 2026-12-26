@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+    "fetched_at": "2026-12-26T07:00:42.126590-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Nvidia (NVDA) stock sank more than 4% Tuesday after S&P Global Ratings downgraded the chipmaker's long-term credit rating to AA- from AA and assigned it a negative outlook, citing concerns about corporate governance and internal controls.\n\"NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P Global Ratings said in a press release on Tuesday.\nNvidia shares fell as much as 5% amid renewed pressure on the AI trade. The sell-off followed the House's unanimous passage of export-control legislation, after recent congressional hearings involving CEO Jensen Huang and Commerce Secretary Howard Lutnick intensified scrutiny of chips allegedly diverted to China.\nThe measures passed in both the House and Senate aim to curb foreign nations' access to cutting-edge AI technology developed by US companies like Nvidia. The legislation was headed to President Trump's desk.\nShares of chipmaker AMD (AMD) also fell about 5% Tuesday amid an overall sector sell-off. Meanwhile, Broadcom stock (AVGO) declined 2.7%.\nUS chipmaker Intel (INTC) sank nearly 4%, and memory chipmaker Micron Technology (MU) also fell more than 3%. Shares of rival SK Hynix (SKHY) dropped too. Storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all closed the session lower.\nShares of neocloud-related equities, including CoreWeave (CRWV) and Nebius (NBIS), also declined more than 4% and 6%, respectively.",
+    "text_blocks": [
+      "Nvidia (NVDA) stock sank more than 4% Tuesday after S&P Global Ratings downgraded the chipmaker's long-term credit rating to AA- from AA and assigned it a negative outlook, citing concerns about corporate governance and internal controls.",
+      "\"NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P Global Ratings said in a press release on Tuesday.",
+      "Nvidia shares fell as much as 5% amid renewed pressure on the AI trade. The sell-off followed the House's unanimous passage of export-control legislation, after recent congressional hearings involving CEO Jensen Huang and Commerce Secretary Howard Lutnick intensified scrutiny of chips allegedly diverted to China.",
+      "The measures passed in both the House and Senate aim to curb foreign nations' access to cutting-edge AI technology developed by US companies like Nvidia. The legislation was headed to President Trump's desk.",
+      "Shares of chipmaker AMD (AMD) also fell about 5% Tuesday amid an overall sector sell-off. Meanwhile, Broadcom stock (AVGO) declined 2.7%.",
+      "US chipmaker Intel (INTC) sank nearly 4%, and memory chipmaker Micron Technology (MU) also fell more than 3%. Shares of rival SK Hynix (SKHY) dropped too. Storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all closed the session lower.",
+      "Shares of neocloud-related equities, including CoreWeave (CRWV) and Nebius (NBIS), also declined more than 4% and 6%, respectively."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+    "fetched_at": "2026-12-26T07:00:42.212071-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "By Anhata Rooprai and Aditya Soni\nDec 22 (Reuters) - Tighter US chip export curbs threaten to widen the fallout from Washington's tech war with Beijing beyond AI chip designers to equipment suppliers and US allies that still rely on Chinese demand, analysts said.\nFollowing allegations of illegal Nvidia chip diversions, Congress overwhelmingly backed broad restrictions on AI chip exports, tracking requirements and chipmaking gear sales to China.\nThe bill now awaits President Donald Trump's signature, with bipartisan support likely strong enough to override a veto.\nChip equipment makers face a particularly acute squeeze as the curbs extend beyond new machinery to lucrative recurring servicing and maintenance revenue from Chinese chipmakers.\nIn contrast, the immediate impact on Nvidia and AMD is likely limited, as earlier restrictions had already largely shut both firms out of China's data center market.\nThe bill could slow the expansion of CXMT and YMTC, whose memory chips power China's AI boom, but ease competitive pressure on US-based Micron, which has lobbied for tighter curbs, and South Korean rivals Samsung and SK Hynix.\nBut the South Korean companies operate major factories in China that would still require annual US licenses to import controlled equipment.\n\"For investors, the danger is that lower sales translate into earnings downgrades and weaker share prices, particularly for highly valued companies whose growth prospects depend on continued AI investment,\" said Axel Rudolph, chief technical analyst at IG Group.\n\"Much will depend on how strictly Washington enforces the legislation, whether the Netherlands and Japan follow suit, and what exemptions are granted to existing facilities.\"\nCHIP STOCKS FALL\nChip stocks slid from Tokyo and Seoul to New York, compounding fragile investor sentiment over the sustainability of the AI boom.\nASML, whose costly lithography machines are vital for making advanced chips, closed more than 3% lower on Tuesday. The Dutch firm relies on China for a quarter of its sales, and analysts estimate roughly half of that could be hit by the new rules.\nUS chip tool suppliers Lam Research, KLA, and Applied Materials, each generating nearly a third of its revenue from China, fell more than 5%, dragging the broader semiconductor index down 5.6%.\nIn Asia, Japanese equipment maker Tokyo Electron, chip tester Advantest, wafer-cleaning gear maker Screen Holdings, and inspection-tool maker Lasertec closed roughly 3% lower. South Korea's Kospi index, heavily weighted toward Samsung and SK Hynix, dropped over 2%.",
+    "text_blocks": [
+      "By Anhata Rooprai and Aditya Soni",
+      "Dec 22 (Reuters) - Tighter US chip export curbs threaten to widen the fallout from Washington's tech war with Beijing beyond AI chip designers to equipment suppliers and US allies that still rely on Chinese demand, analysts said.",
+      "Following allegations of illegal Nvidia chip diversions, Congress overwhelmingly backed broad restrictions on AI chip exports, tracking requirements and chipmaking gear sales to China.",
+      "The bill now awaits President Donald Trump's signature, with bipartisan support likely strong enough to override a veto.",
+      "Chip equipment makers face a particularly acute squeeze as the curbs extend beyond new machinery to lucrative recurring servicing and maintenance revenue from Chinese chipmakers.",
+      "In contrast, the immediate impact on Nvidia and AMD is likely limited, as earlier restrictions had already largely shut both firms out of China's data center market.",
+      "The bill could slow the expansion of CXMT and YMTC, whose memory chips power China's AI boom, but ease competitive pressure on US-based Micron, which has lobbied for tighter curbs, and South Korean rivals Samsung and SK Hynix.",
+      "But the South Korean companies operate major factories in China that would still require annual US licenses to import controlled equipment.",
+      "\"For investors, the danger is that lower sales translate into earnings downgrades and weaker share prices, particularly for highly valued companies whose growth prospects depend on continued AI investment,\" said Axel Rudolph, chief technical analyst at IG Group.",
+      "\"Much will depend on how strictly Washington enforces the legislation, whether the Netherlands and Japan follow suit, and what exemptions are granted to existing facilities.\"",
+      "CHIP STOCKS FALL",
+      "Chip stocks slid from Tokyo and Seoul to New York, compounding fragile investor sentiment over the sustainability of the AI boom.",
+      "ASML, whose costly lithography machines are vital for making advanced chips, closed more than 3% lower on Tuesday. The Dutch firm relies on China for a quarter of its sales, and analysts estimate roughly half of that could be hit by the new rules.",
+      "US chip tool suppliers Lam Research, KLA, and Applied Materials, each generating nearly a third of its revenue from China, fell more than 5%, dragging the broader semiconductor index down 5.6%.",
+      "In Asia, Japanese equipment maker Tokyo Electron, chip tester Advantest, wafer-cleaning gear maker Screen Holdings, and inspection-tool maker Lasertec closed roughly 3% lower. South Korea's Kospi index, heavily weighted toward Samsung and SK Hynix, dropped over 2%."
+    ],
+    "html": null
+  }
+}
