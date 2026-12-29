@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
+    "fetched_at": "2026-12-29T07:00:42.658812-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nTSMC's advanced manufacturing capacity remains largely booked, with 97% utilization already.\n-\nTSMC stock has lagged the broader chip sector, with shares up 16.3% year to date compared to the 42.5% rise in iShares Semiconductor ETF (SOXX).\n-\nRetail sentiment for TSM improved to 'bearish' from 'extremely bearish.'\nTaiwan Semiconductor Manufacturing (TSMC) plans to raise prices for advanced-process wafers starting in the first quarter of 2027, with industry sources expecting increases of 5% to 10%, according to Taiwan's Commercial Times.\nHigh-performance computing (HPC) customers may also face surcharges for orders exceeding previously committed volumes, supply chain sources to the news publication.\nHPC uses powerful computers to solve complex problems quickly; companies such as Nvidia (NVDA), Advanced Micro Devices (AMD), Intel (INTC) and Hewlett Packard Enterprise (HPE) provide hardware and systems used in HPC.\nThe reported plans come as TSMC's advanced manufacturing capacity remains largely booked, according to the report, which cited 97% utilization.\nAI Demand Tightens Capacity\nInstitutional investors told Commercial Times that TSMC's 2-nanometer and 3-nanometer production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, with orders extending into 2027. The 5nm process also has little spare capacity.\nThe AI boom has disrupted TSMC's usual capacity planning. Historically, the company rarely expanded a process node once it reached its original capacity target. Growing demand for larger AI accelerators, custom chips and CPUs has prompted it to reconsider that approach, according to Commercial Times.\nAdvanced Chips Drive Revenue\nThe 3nm and 5nm processes represent 33% and 28% of total revenue, respectively, while technologies at 7nm and below account for 79% of wafer sales, according to the report.\nThe company's 2nm wafers reportedly cost around $25,000 each. The process has contributed about 8% of total revenue in less than a year of mass production.\nMeanwhile, TSMC is aggressively expanding in the U.S., where it has committed a capital investment of $365 billion. The company recently picked Brazos County, Texas, for a new $22.6 billion fab campus and also broke ground for its fifth semiconductor fab in Phoenix, Arizona.\nTSM Stock Lags Chip Peers\nDespite high business growth and expansion, TSMC stock has lagged the broader chip sector. Shares are up 16.3% year to date, sharply lower than the 42.5% rise in the chip benchmark iShares Semiconductor ETF (SOXX).",
+    "text_blocks": [
+      "-",
+      "TSMC's advanced manufacturing capacity remains largely booked, with 97% utilization already.",
+      "-",
+      "TSMC stock has lagged the broader chip sector, with shares up 16.3% year to date compared to the 42.5% rise in iShares Semiconductor ETF (SOXX).",
+      "-",
+      "Retail sentiment for TSM improved to 'bearish' from 'extremely bearish.'",
+      "Taiwan Semiconductor Manufacturing (TSMC) plans to raise prices for advanced-process wafers starting in the first quarter of 2027, with industry sources expecting increases of 5% to 10%, according to Taiwan's Commercial Times.",
+      "High-performance computing (HPC) customers may also face surcharges for orders exceeding previously committed volumes, supply chain sources to the news publication.",
+      "HPC uses powerful computers to solve complex problems quickly; companies such as Nvidia (NVDA), Advanced Micro Devices (AMD), Intel (INTC) and Hewlett Packard Enterprise (HPE) provide hardware and systems used in HPC.",
+      "The reported plans come as TSMC's advanced manufacturing capacity remains largely booked, according to the report, which cited 97% utilization.",
+      "AI Demand Tightens Capacity",
+      "Institutional investors told Commercial Times that TSMC's 2-nanometer and 3-nanometer production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, with orders extending into 2027. The 5nm process also has little spare capacity.",
+      "The AI boom has disrupted TSMC's usual capacity planning. Historically, the company rarely expanded a process node once it reached its original capacity target. Growing demand for larger AI accelerators, custom chips and CPUs has prompted it to reconsider that approach, according to Commercial Times.",
+      "Advanced Chips Drive Revenue",
+      "The 3nm and 5nm processes represent 33% and 28% of total revenue, respectively, while technologies at 7nm and below account for 79% of wafer sales, according to the report.",
+      "The company's 2nm wafers reportedly cost around $25,000 each. The process has contributed about 8% of total revenue in less than a year of mass production.",
+      "Meanwhile, TSMC is aggressively expanding in the U.S., where it has committed a capital investment of $365 billion. The company recently picked Brazos County, Texas, for a new $22.6 billion fab campus and also broke ground for its fifth semiconductor fab in Phoenix, Arizona.",
+      "TSM Stock Lags Chip Peers",
+      "Despite high business growth and expansion, TSMC stock has lagged the broader chip sector. Shares are up 16.3% year to date, sharply lower than the 42.5% rise in the chip benchmark iShares Semiconductor ETF (SOXX)."
+    ],
+    "html": null
+  }
+}

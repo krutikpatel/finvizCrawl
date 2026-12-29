@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ask-outside-ai-bot-shop-202619573.html",
+    "fetched_at": "2026-12-29T07:00:39.988752-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Amazon spent much of this year keeping third-party AI shopping assistants away from its store. The reason isn't particularly difficult to guess. If an AI agent finds a product, compares the options and buys it without sending you through Amazon's website, you might never get to the sponsored listings the company shoves down your throat. Now, Amazon is making a calculated exception. It has partnered with AI startup Instinct and is reportedly discussing similar arrangements with Meta and OpenAI. But don't mistake this for Amazon handing over the keys to its store.\nAmazon will let AI recommend products, not buy them\nInstinct is the first third-party AI assistant to get access to Amazon's shopping ecosystem through a formal partnership. US users can ask the assistant for product recommendations and receive suggestions from Amazon's catalogue directly in chat. Instead of independently scraping or browsing Amazon's website, Instinct connects to Alexa for Shopping through Amazon's Shopping Model Context Protocol (MCP).\nBut the more interesting development is who's reportedly waiting in line. According to the latest report, Amazon has also been discussing potential partnerships with Meta and OpenAI. That could bring Amazon's product catalogue into conversations with some of the biggest AI assistants around.\nThese partnerships don't hand AI agents control of the entire shopping journey. Instinct can recommend products, but shoppers are redirected to Amazon's website or app to check product details and complete their purchases. The company is opening its doors to AI discovery while keeping the actual transaction under its control.\nAmazon has a $68.6 billion advertising business to protect\nYou might be wondering: if Amazon has already allowed AI to be involved in the shopping experience to this extent, why won't it allow full control? At the end, the product is going to be bought from Amazon itself, after all. Well, the simple reason is ad revenue.\nAmazon generated $68.6 billion in advertising revenue in 2025, making it one of the biggest businesses the company has every reason to defend. AI shopping agents threaten that model by potentially sending customers directly to products, bypassing the sponsored listings and search results that brands pay to appear in.\nThe company has hardly been welcoming to rivals until now. It blocked Meta's Muse in September and sued Perplexity over its Comet browser, which allowed users to shop on Amazon through an AI agent. Its discussions with Meta and OpenAI are still progressing slowly, with data sharing, commissions, and control among the sticking points.",
+    "text_blocks": [
+      "Amazon spent much of this year keeping third-party AI shopping assistants away from its store. The reason isn't particularly difficult to guess. If an AI agent finds a product, compares the options and buys it without sending you through Amazon's website, you might never get to the sponsored listings the company shoves down your throat. Now, Amazon is making a calculated exception. It has partnered with AI startup Instinct and is reportedly discussing similar arrangements with Meta and OpenAI. But don't mistake this for Amazon handing over the keys to its store.",
+      "Amazon will let AI recommend products, not buy them",
+      "Instinct is the first third-party AI assistant to get access to Amazon's shopping ecosystem through a formal partnership. US users can ask the assistant for product recommendations and receive suggestions from Amazon's catalogue directly in chat. Instead of independently scraping or browsing Amazon's website, Instinct connects to Alexa for Shopping through Amazon's Shopping Model Context Protocol (MCP).",
+      "But the more interesting development is who's reportedly waiting in line. According to the latest report, Amazon has also been discussing potential partnerships with Meta and OpenAI. That could bring Amazon's product catalogue into conversations with some of the biggest AI assistants around.",
+      "These partnerships don't hand AI agents control of the entire shopping journey. Instinct can recommend products, but shoppers are redirected to Amazon's website or app to check product details and complete their purchases. The company is opening its doors to AI discovery while keeping the actual transaction under its control.",
+      "Amazon has a $68.6 billion advertising business to protect",
+      "You might be wondering: if Amazon has already allowed AI to be involved in the shopping experience to this extent, why won't it allow full control? At the end, the product is going to be bought from Amazon itself, after all. Well, the simple reason is ad revenue.",
+      "Amazon generated $68.6 billion in advertising revenue in 2025, making it one of the biggest businesses the company has every reason to defend. AI shopping agents threaten that model by potentially sending customers directly to products, bypassing the sponsored listings and search results that brands pay to appear in.",
+      "The company has hardly been welcoming to rivals until now. It blocked Meta's Muse in September and sued Perplexity over its Comet browser, which allowed users to shop on Amazon through an AI agent. Its discussions with Meta and OpenAI are still progressing slowly, with data sharing, commissions, and control among the sticking points."
+    ],
+    "html": null
+  }
+}

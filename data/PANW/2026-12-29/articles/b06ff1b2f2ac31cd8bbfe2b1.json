@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-buy-terra-155800011.html",
+    "fetched_at": "2026-12-29T07:00:49.177520-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Palo Alto Networks Inc (NASDAQ:PANW, XETRA:5AP), the cybersecurity giant, has agreed to acquire Israeli start-up Terra Security to strengthen its artificial intelligence (AI) capabilities and help businesses identify vulnerabilities before hackers exploit them.\nFinancial terms were not disclosed, although Israeli media reports have put the value of the transaction at between $500 million and $550 million.\nShares in Palo Alto Networks rose 1% to $497.87 in today's trading.\nFounded in 2024, Terra develops autonomous AI agents that simulate cyberattacks across corporate networks, cloud infrastructure, web applications and AI systems.\nIts technology continuously tests corporate defences, identifies exploitable weaknesses and helps businesses deploy protective measures before attackers can take advantage of them.\nPalo Alto plans to integrate Terra into Cortex, its automated security operations platform, bringing offensive security testing and defensive capabilities together.\nCustomers will also be able to access Terra's technology independently or through Unit 42, Palo Alto's cybersecurity consulting and incident response division.\nPalo Alto chief executive Nikesh Arora believes the emergence of AI-powered attacks has made conventional periodic security testing increasingly inadequate.\nThe acquisition reflects a broader shift towards continuous security assessments as autonomous AI tools accelerate the discovery and exploitation of software vulnerabilities.\nTerra has raised $38 million since its establishment, including a $30 million funding round led by venture capital firm Felicis in September 2025.\nThe deal extends Palo Alto's acquisition strategy following its $25 billion purchase of CyberArk and November's agreement to acquire Applied Compute for approximately $4.5 billion.\nConsolidation across the cybersecurity industry has accelerated, with rival CrowdStrike agreeing in November to acquire cloud security specialist Zscaler in a $43.9 billion all-share transaction.\nPalo Alto expects the Terra acquisition to close during the third quarter of its 2027 financial year, subject to customary closing conditions.",
+    "text_blocks": [
+      "Palo Alto Networks Inc (NASDAQ:PANW, XETRA:5AP), the cybersecurity giant, has agreed to acquire Israeli start-up Terra Security to strengthen its artificial intelligence (AI) capabilities and help businesses identify vulnerabilities before hackers exploit them.",
+      "Financial terms were not disclosed, although Israeli media reports have put the value of the transaction at between $500 million and $550 million.",
+      "Shares in Palo Alto Networks rose 1% to $497.87 in today's trading.",
+      "Founded in 2024, Terra develops autonomous AI agents that simulate cyberattacks across corporate networks, cloud infrastructure, web applications and AI systems.",
+      "Its technology continuously tests corporate defences, identifies exploitable weaknesses and helps businesses deploy protective measures before attackers can take advantage of them.",
+      "Palo Alto plans to integrate Terra into Cortex, its automated security operations platform, bringing offensive security testing and defensive capabilities together.",
+      "Customers will also be able to access Terra's technology independently or through Unit 42, Palo Alto's cybersecurity consulting and incident response division.",
+      "Palo Alto chief executive Nikesh Arora believes the emergence of AI-powered attacks has made conventional periodic security testing increasingly inadequate.",
+      "The acquisition reflects a broader shift towards continuous security assessments as autonomous AI tools accelerate the discovery and exploitation of software vulnerabilities.",
+      "Terra has raised $38 million since its establishment, including a $30 million funding round led by venture capital firm Felicis in September 2025.",
+      "The deal extends Palo Alto's acquisition strategy following its $25 billion purchase of CyberArk and November's agreement to acquire Applied Compute for approximately $4.5 billion.",
+      "Consolidation across the cybersecurity industry has accelerated, with rival CrowdStrike agreeing in November to acquire cloud security specialist Zscaler in a $43.9 billion all-share transaction.",
+      "Palo Alto expects the Terra acquisition to close during the third quarter of its 2027 financial year, subject to customary closing conditions."
+    ],
+    "html": null
+  }
+}

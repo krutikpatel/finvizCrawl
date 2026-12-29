@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html",
+    "fetched_at": "2026-12-29T07:00:26.818730-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "In 2027, we'll become bot bosses",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Next year, you'll finally be the boss … of a group of AI agents, anyway.\nAs agentic technology improves and companies add more capabilities to their autonomous helpers, 2027 is increasingly looking like the year we become bot bosses.\nAccording to IDC, agent use will grow 10x among Forbes' 2000 largest companies in 2027. On the consumer side, Menlo Ventures says agents will drive some $100 billion in consumer spending.\nAI agents began gaining traction in 2025, with firms including Microsoft (MSFT) and Nvidia (NVDA) repeatedly referencing agentic AI during various keynotes and product announcements. But the software began to go mainstream in 2026, with the debut of new agents from leading AI companies, including Anthropic (ANT), Google (GOOG, GOOGL), Meta (META), and OpenAI (OPAI.PVT).\nAgents perform tasks autonomously, such as pulling together information from disparate sources and compiling it into a spreadsheet or ordering concert tickets on your behalf.\nThey'll be doing that and more in the year ahead.\nAn agentic explosion\nAI agents provide users with a clear understanding of the use cases for AI beyond the abstract implications tech CEOS have promised, or warned, that technology will have on our lives.\n\"Agents clearly help us bottle this powerful, raw technology and give it a form and a shape,\" Rajesh Kandaswamy, an analyst in Gartner's global CIO practice, told Yahoo Finance.\n\"Otherwise, AI is raw, but it's hard to touch and feel and make use of it. So it makes a lot of sense for agents to manifest,\" he added.\nI've used a handful of the available agents on the market ranging from Meta's Muse and OpenAI's Dot to Google's Gemini agent and the buzzy agentic startup Spear Street Technology's Instinct.\nEach one provides its own benefits across the enterprise and consumer spaces, with Muse reminding me to move my car for Alternate Side Parking and Gemini turning my upcoming conference schedule into a glanceable spreadsheet.\nAgent use has grown so quickly that in February agents began consuming more tokens than humans did, according to AI routing service OpenRouter.\nTokens are a measure of AI usage, corresponding to parts of words or whole words and phrases.\n\"From a consumer standpoint, I think that AI is reaching a point of ubiquity, which is kind of crazy … because we're also at such early stages … of AI being truly integrated into the customer experience,\" Forrester principal analyst Jess Lloyd explained.\nAgents are also showing up in an increasing number of places. Meta now lets you interact with Muse through its line of smart glasses and the Muse Charm, while Apple's Siri has its own agentic capabilities.",
+    "text_blocks": [
+      "Next year, you'll finally be the boss … of a group of AI agents, anyway.",
+      "As agentic technology improves and companies add more capabilities to their autonomous helpers, 2027 is increasingly looking like the year we become bot bosses.",
+      "According to IDC, agent use will grow 10x among Forbes' 2000 largest companies in 2027. On the consumer side, Menlo Ventures says agents will drive some $100 billion in consumer spending.",
+      "AI agents began gaining traction in 2025, with firms including Microsoft (MSFT) and Nvidia (NVDA) repeatedly referencing agentic AI during various keynotes and product announcements. But the software began to go mainstream in 2026, with the debut of new agents from leading AI companies, including Anthropic (ANT), Google (GOOG, GOOGL), Meta (META), and OpenAI (OPAI.PVT).",
+      "Agents perform tasks autonomously, such as pulling together information from disparate sources and compiling it into a spreadsheet or ordering concert tickets on your behalf.",
+      "They'll be doing that and more in the year ahead.",
+      "An agentic explosion",
+      "AI agents provide users with a clear understanding of the use cases for AI beyond the abstract implications tech CEOS have promised, or warned, that technology will have on our lives.",
+      "\"Agents clearly help us bottle this powerful, raw technology and give it a form and a shape,\" Rajesh Kandaswamy, an analyst in Gartner's global CIO practice, told Yahoo Finance.",
+      "\"Otherwise, AI is raw, but it's hard to touch and feel and make use of it. So it makes a lot of sense for agents to manifest,\" he added.",
+      "I've used a handful of the available agents on the market ranging from Meta's Muse and OpenAI's Dot to Google's Gemini agent and the buzzy agentic startup Spear Street Technology's Instinct.",
+      "Each one provides its own benefits across the enterprise and consumer spaces, with Muse reminding me to move my car for Alternate Side Parking and Gemini turning my upcoming conference schedule into a glanceable spreadsheet.",
+      "Agent use has grown so quickly that in February agents began consuming more tokens than humans did, according to AI routing service OpenRouter.",
+      "Tokens are a measure of AI usage, corresponding to parts of words or whole words and phrases.",
+      "\"From a consumer standpoint, I think that AI is reaching a point of ubiquity, which is kind of crazy … because we're also at such early stages … of AI being truly integrated into the customer experience,\" Forrester principal analyst Jess Lloyd explained.",
+      "Agents are also showing up in an increasing number of places. Meta now lets you interact with Muse through its line of smart glasses and the Muse Charm, while Apple's Siri has its own agentic capabilities."
+    ],
+    "html": null
+  }
+}

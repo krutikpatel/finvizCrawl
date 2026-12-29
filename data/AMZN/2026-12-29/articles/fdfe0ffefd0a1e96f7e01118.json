@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html",
+    "fetched_at": "2026-12-29T07:00:39.778995-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.\nAmazon hasn't said who is putting up the money.\nShort seller Culper Research thinks it knows: Nvidia, the company that sells Amazon many of those machines.\n\"We believe Nvidia itself has become the lender,\" Culper wrote in a Dec. 18 report.\nNeither company has publicly confirmed that. The filings Culper cites don't name Nvidia as the lender, and the firm has bet on Nvidia's stock to fall.\nIf Culper is right, the deal would work a bit like a carmaker lending you the money to buy its car. The carmaker gets to book a sale. It also gets stuck with the problem if you stop paying.\nWhat is known comes from Amazon's latest quarterly report. Amazon can borrow as much or as little as it wants, up to the limit, through September 2028. It gets five years to pay back each loan and puts up some of the equipment as collateral.\nThat collateral is where things could get risky for Nvidia. AI chips lose value as faster ones arrive. Culper argues Amazon could hand back its used chips instead of repaying the loan, though Amazon's description of the deal doesn't mention that option.\nThe timing adds to the intrigue. In August, Amazon said it would deploy 2 million more Nvidia chips in 2027 and 2028. The loan is available over much of the same stretch.\nNvidia has already given Amazon 364 days to pay for some chips, the Financial Times reported this month, citing people familiar with the agreements.\nNvidia also says it has made financing arrangements to help certain customers. It didn't name them or say how much money is involved. Customers owed Nvidia $81 billion in late October, more than double the total in January.\nAmazon shareholders have something to watch, too. The company's long-term debt has already climbed to $173 billion from about $66 billion at the start of the year. Borrowing the full $80 billion would push it past $250 billion.\nStill, Amazon is hardly a shaky borrower. It had $114 billion in cash and investments it can readily sell at the end of September. It may never use the loan at all.",
+    "text_blocks": [
+      "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
+      "Amazon hasn't said who is putting up the money.",
+      "Short seller Culper Research thinks it knows: Nvidia, the company that sells Amazon many of those machines.",
+      "\"We believe Nvidia itself has become the lender,\" Culper wrote in a Dec. 18 report.",
+      "Neither company has publicly confirmed that. The filings Culper cites don't name Nvidia as the lender, and the firm has bet on Nvidia's stock to fall.",
+      "If Culper is right, the deal would work a bit like a carmaker lending you the money to buy its car. The carmaker gets to book a sale. It also gets stuck with the problem if you stop paying.",
+      "What is known comes from Amazon's latest quarterly report. Amazon can borrow as much or as little as it wants, up to the limit, through September 2028. It gets five years to pay back each loan and puts up some of the equipment as collateral.",
+      "That collateral is where things could get risky for Nvidia. AI chips lose value as faster ones arrive. Culper argues Amazon could hand back its used chips instead of repaying the loan, though Amazon's description of the deal doesn't mention that option.",
+      "The timing adds to the intrigue. In August, Amazon said it would deploy 2 million more Nvidia chips in 2027 and 2028. The loan is available over much of the same stretch.",
+      "Nvidia has already given Amazon 364 days to pay for some chips, the Financial Times reported this month, citing people familiar with the agreements.",
+      "Nvidia also says it has made financing arrangements to help certain customers. It didn't name them or say how much money is involved. Customers owed Nvidia $81 billion in late October, more than double the total in January.",
+      "Amazon shareholders have something to watch, too. The company's long-term debt has already climbed to $173 billion from about $66 billion at the start of the year. Borrowing the full $80 billion would push it past $250 billion.",
+      "Still, Amazon is hardly a shaky borrower. It had $114 billion in cash and investments it can readily sell at the end of September. It may never use the loan at all."
+    ],
+    "html": null
+  }
+}

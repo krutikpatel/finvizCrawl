@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-faces-possible-us-recall-132700464.html",
+    "fetched_at": "2026-12-29T07:00:03.214117-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Tesla faces possible US recall as door probe reaches five models",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "US safety regulators have expanded their investigation into Tesla Inc (NASDAQ:TSLA) electronic door handles to cover all five models, bringing 3.7 million vehicles under scrutiny.\nRegulators are examining whether a loss of power could leave occupants trapped inside their vehicles or prevent rescuers from gaining access.\nThe National Highway Traffic Safety Administration upgraded the investigation to an engineering analysis on Monday, bringing a potential recall a step closer.\nThe inquiry now covers Tesla's Model S, Model 3, Model X, Model Y and Cybertruck, encompassing more than 21 times the number of vehicles originally under review.\nWhen regulators launched the investigation in September 2025, its scope was limited to around 174,000 Model Y vehicles from 2021.\nDays earlier, Bloomberg had reported how electrically powered doors and hard-to-find emergency releases had hindered rescue efforts in crashes involving serious injuries and deaths.\nSimilar safety concerns have already prompted a recall of nearly three million vehicles in China.\nTo address those concerns, Tesla introduced warning labels identifying emergency door releases and a wireless software update to lower windows automatically following a collision.\nFor investors, the question is whether a potential US recall would involve similar measures or require more expensive hardware changes.",
+    "text_blocks": [
+      "US safety regulators have expanded their investigation into Tesla Inc (NASDAQ:TSLA) electronic door handles to cover all five models, bringing 3.7 million vehicles under scrutiny.",
+      "Regulators are examining whether a loss of power could leave occupants trapped inside their vehicles or prevent rescuers from gaining access.",
+      "The National Highway Traffic Safety Administration upgraded the investigation to an engineering analysis on Monday, bringing a potential recall a step closer.",
+      "The inquiry now covers Tesla's Model S, Model 3, Model X, Model Y and Cybertruck, encompassing more than 21 times the number of vehicles originally under review.",
+      "When regulators launched the investigation in September 2025, its scope was limited to around 174,000 Model Y vehicles from 2021.",
+      "Days earlier, Bloomberg had reported how electrically powered doors and hard-to-find emergency releases had hindered rescue efforts in crashes involving serious injuries and deaths.",
+      "Similar safety concerns have already prompted a recall of nearly three million vehicles in China.",
+      "To address those concerns, Tesla introduced warning labels identifying emergency door releases and a wireless software update to lower windows automatically following a collision.",
+      "For investors, the question is whether a potential US recall would involve similar measures or require more expensive hardware changes."
+    ],
+    "html": null
+  }
+}

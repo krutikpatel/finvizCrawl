@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html",
+    "fetched_at": "2026-12-29T07:00:19.730056-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "AI debt insurance surges to record level",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "AI debt insurance surges to record level\nThe cost of credit default swaps that protect investors against debt defaults by the hyperscalers driving the AI boom has soared to record levels this year, as concerns grow that the sector's finances could soon unravel.\nThe rampant wave of borrowing by hyperscalers to finance trillions of dollars of infrastructure spending is fuelling worries that a downturn could leave credit investors on the hook for huge losses.\nDemand for the insurance-like derivatives, which protect portfolios by paying out if a borrower defaults on its debt, has surged throughout 2026 as a result. Morgan Stanley expects AI-linked debt issuance to reach about $940bn in 2027, compared with about $650bn this year.\nThe prices of CDS linked to bonds issued by Oracle, SpaceX, Alphabet, Amazon, Meta, Broadcom and Nvidia have reached new highs in recent weeks as investors have piled into credit protection, both to shield themselves from defaults and also to hedge against their own growing AI exposure.\nSome of the AI boom's largest backers, such as Masayoshi Son's SoftBank, have also drawn scrutiny due to their exposure to the sector.\n\"Massive issuance by a few chunky names has affected concentration and issuer exposure limits, which drives structural demand for CDS protection by all sorts of players, including banks, investors, traders, and has pushed pricing significantly wider,\" said Stefan Tsonev, founder and chief investment officer at Sternlight Capital Partners.\nAs uncertainty persists around capital expenditure needs and future earnings, \"doubts about AI monetisation\" were also driving price rises, added Tsonev.\nFive-year Oracle CDS this month climbed to more than 420 basis points for the first time, meaning it cost $420,000 a year to insure $10mn of debt against default, while derivatives tied to SpaceX climbed above 300 basis points, both of which are record highs. Oracle's CDS has since tightened slightly.\nAs CDS prices have risen, the volume of trading in the products has skyrocketed. More than $9bn worth of CDS linked to hyperscalers was traded on average each week by September, up from less than $2bn in July, according to Morgan Stanley Research.\nWeekly volumes have since fallen to about $4bn at the end of the year, but average weekly trading volumes in 2026 were more than six times those in 2025, according to Morgan Stanley.\nBy October, US corporate CDS index trading volumes this year had overtaken last year's total, according to Bloomberg data.\n\"What the market is repricing is hyperscaler credit fundamentals, namely a debt-financed AI capex cycle with rising leverage, negative free cash flow and uncertain payback on depreciating assets,\" Apollo Management chief economist Torsten Sløk wrote in September, when CDS spreads began to rise rapidly across the sector.",
+    "text_blocks": [
+      "AI debt insurance surges to record level",
+      "The cost of credit default swaps that protect investors against debt defaults by the hyperscalers driving the AI boom has soared to record levels this year, as concerns grow that the sector's finances could soon unravel.",
+      "The rampant wave of borrowing by hyperscalers to finance trillions of dollars of infrastructure spending is fuelling worries that a downturn could leave credit investors on the hook for huge losses.",
+      "Demand for the insurance-like derivatives, which protect portfolios by paying out if a borrower defaults on its debt, has surged throughout 2026 as a result. Morgan Stanley expects AI-linked debt issuance to reach about $940bn in 2027, compared with about $650bn this year.",
+      "The prices of CDS linked to bonds issued by Oracle, SpaceX, Alphabet, Amazon, Meta, Broadcom and Nvidia have reached new highs in recent weeks as investors have piled into credit protection, both to shield themselves from defaults and also to hedge against their own growing AI exposure.",
+      "Some of the AI boom's largest backers, such as Masayoshi Son's SoftBank, have also drawn scrutiny due to their exposure to the sector.",
+      "\"Massive issuance by a few chunky names has affected concentration and issuer exposure limits, which drives structural demand for CDS protection by all sorts of players, including banks, investors, traders, and has pushed pricing significantly wider,\" said Stefan Tsonev, founder and chief investment officer at Sternlight Capital Partners.",
+      "As uncertainty persists around capital expenditure needs and future earnings, \"doubts about AI monetisation\" were also driving price rises, added Tsonev.",
+      "Five-year Oracle CDS this month climbed to more than 420 basis points for the first time, meaning it cost $420,000 a year to insure $10mn of debt against default, while derivatives tied to SpaceX climbed above 300 basis points, both of which are record highs. Oracle's CDS has since tightened slightly.",
+      "As CDS prices have risen, the volume of trading in the products has skyrocketed. More than $9bn worth of CDS linked to hyperscalers was traded on average each week by September, up from less than $2bn in July, according to Morgan Stanley Research.",
+      "Weekly volumes have since fallen to about $4bn at the end of the year, but average weekly trading volumes in 2026 were more than six times those in 2025, according to Morgan Stanley.",
+      "By October, US corporate CDS index trading volumes this year had overtaken last year's total, according to Bloomberg data.",
+      "\"What the market is repricing is hyperscaler credit fundamentals, namely a debt-financed AI capex cycle with rising leverage, negative free cash flow and uncertain payback on depreciating assets,\" Apollo Management chief economist Torsten Sløk wrote in September, when CDS spreads began to rise rapidly across the sector."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-130323753.html",
+    "fetched_at": "2026-12-29T07:00:36.138726-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nSome customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga.\n\"To date it's been all Nvidia, although we have some customers that have been asking for some additional chips as well,\" Miglino said Monday.\nThe \"first time that we heard people willing to try different chips\" was in the second half of this year, he said, and rival chipmakers are \"being very aggressive about it.\"\nAxe's Georgia data center runs on 2,304 Nvidia B300 graphics processing units, or GPUs, under a five-year, $352.6 million contract. If customers of an all-Nvidia company are shopping around, Nvidia's grip on the AI market may be slipping.\nNearly $2 Billion in Potential AMD Deals\nIn May, Axe showed investors a sample of requests from 45 prospective customers. All 36,000 or so GPUs they wanted were made by Nvidia.\nBy the end of September, Axe was discussing nearly $2 billion in potential deals involving Helios systems from Advanced Micro Devices (NASDAQ:AMD).\nThat represented 14% of the $14.1 billion in business Axe was pursuing, compared with about 85% for Nvidia. None of those deals had been signed.\nAxe now offers Helios and expects to start building its first Helios systems in the first quarter of 2027.\nFrom 'Chewing Glass' to OpenAI\nAMD-backed cloud provider TensorWave rents out only AMD GPUs. For the first two years, getting customers to try them was \"like chewing glass,\" co-founder Piotr Tomasik told The Information.\nIn November, TensorWave signed a six-year deal to supply OpenAI with 457 megawatts of computing capacity using AMD chips.\nIn September, cloud provider Vultr ordered $1.2 billion worth of Helios systems from Hewlett Packard Enterprise (NYSE:HPE).\nWhy Switching Is Getting Easier\nMany AI developers write software using Nvidia's CUDA tools. Rewriting it for a rival's chips can eat up any savings on hardware.\nOptimizing AI models for Amazon's (NASDAQ:AMZN) chips used to take nine months, AWS CEO Matt Garman said this month. Now it takes just weeks.\nThat could give customers more bargaining power with Nvidia.\nIs There Room for Nvidia and Its Rivals?\nOpenAI has gone beyond renting chips and developed its own with Broadcom (NASDAQ:AVGO). Polymarket traders see an 81% chance that a chip from that partnership will run a public OpenAI model before 2028.\nYet Amazon, which already runs AI models on its own Trainium chips, still plans to deploy another 2 million Nvidia GPUs in 2027 and 2028. That suggests rivals can win business without Nvidia losing customers.",
+    "text_blocks": [
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Some customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga.",
+      "\"To date it's been all Nvidia, although we have some customers that have been asking for some additional chips as well,\" Miglino said Monday.",
+      "The \"first time that we heard people willing to try different chips\" was in the second half of this year, he said, and rival chipmakers are \"being very aggressive about it.\"",
+      "Axe's Georgia data center runs on 2,304 Nvidia B300 graphics processing units, or GPUs, under a five-year, $352.6 million contract. If customers of an all-Nvidia company are shopping around, Nvidia's grip on the AI market may be slipping.",
+      "Nearly $2 Billion in Potential AMD Deals",
+      "In May, Axe showed investors a sample of requests from 45 prospective customers. All 36,000 or so GPUs they wanted were made by Nvidia.",
+      "By the end of September, Axe was discussing nearly $2 billion in potential deals involving Helios systems from Advanced Micro Devices (NASDAQ:AMD).",
+      "That represented 14% of the $14.1 billion in business Axe was pursuing, compared with about 85% for Nvidia. None of those deals had been signed.",
+      "Axe now offers Helios and expects to start building its first Helios systems in the first quarter of 2027.",
+      "From 'Chewing Glass' to OpenAI",
+      "AMD-backed cloud provider TensorWave rents out only AMD GPUs. For the first two years, getting customers to try them was \"like chewing glass,\" co-founder Piotr Tomasik told The Information.",
+      "In November, TensorWave signed a six-year deal to supply OpenAI with 457 megawatts of computing capacity using AMD chips.",
+      "In September, cloud provider Vultr ordered $1.2 billion worth of Helios systems from Hewlett Packard Enterprise (NYSE:HPE).",
+      "Why Switching Is Getting Easier",
+      "Many AI developers write software using Nvidia's CUDA tools. Rewriting it for a rival's chips can eat up any savings on hardware.",
+      "Optimizing AI models for Amazon's (NASDAQ:AMZN) chips used to take nine months, AWS CEO Matt Garman said this month. Now it takes just weeks.",
+      "That could give customers more bargaining power with Nvidia.",
+      "Is There Room for Nvidia and Its Rivals?",
+      "OpenAI has gone beyond renting chips and developed its own with Broadcom (NASDAQ:AVGO). Polymarket traders see an 81% chance that a chip from that partnership will run a public OpenAI model before 2028.",
+      "Yet Amazon, which already runs AI models on its own Trainium chips, still plans to deploy another 2 million Nvidia GPUs in 2027 and 2028. That suggests rivals can win business without Nvidia losing customers."
+    ],
+    "html": null
+  }
+}

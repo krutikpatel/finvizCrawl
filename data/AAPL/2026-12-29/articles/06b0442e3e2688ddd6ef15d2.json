@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AAPL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
+    "fetched_at": "2026-12-29T07:00:06.913542-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.\nThe two-year-old AI companion platform doubled its valuation in a recently completed financing round of approximately $30 million led by 5Y Capital, with participation from Silicon Valley-based Makers Fund, people familiar with the matter told Bloomberg.\nTipsy allows users to interact with AI-generated characters and participate in personalised romance stories, charging customers to unlock additional characters and content. Its earlier investors include Alibaba Group, Baidu and Matrix Partners China, according to corporate database Tianyancha.\nThe platform had about 2.6 million monthly mobile users in September, before Apple removed it from its App Store in October, according to the report. Its biggest markets include Mexico, the United States and Chile.\nConsumers spent an estimated average of more than $12.4 million per month on Tipsy during the third quarter, more than twice the spending recorded by competitors including PolyBuzz, Character.AI and Talkie, Sensor Tower data showed.\nTipsy was withdrawn from Apple's App Stores in several major markets, including the US, following scrutiny over sexually suggestive content, according to people familiar with the matter. The service remains accessible through Android devices and web browsers, although it does not operate in mainland China.\nThe startup employs hundreds of people across Beijing and Shanghai and competes with PolyBuzz, an AI companion application developed by Chinese education technology company Zuoyebang.\nThe funding comes as Chinese venture capital firms pursue consumer-focused generative AI businesses capable of replicating the commercial success of platforms such as TikTok and WeChat. However, converting large user bases into paying customers has remained a challenge for many AI startups.\nTipsy differentiates itself by focusing on interactive romance fiction rather than conventional open-ended chatbot conversations, allowing users to influence storylines and relationships.",
+    "text_blocks": [
+      "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.",
+      "The two-year-old AI companion platform doubled its valuation in a recently completed financing round of approximately $30 million led by 5Y Capital, with participation from Silicon Valley-based Makers Fund, people familiar with the matter told Bloomberg.",
+      "Tipsy allows users to interact with AI-generated characters and participate in personalised romance stories, charging customers to unlock additional characters and content. Its earlier investors include Alibaba Group, Baidu and Matrix Partners China, according to corporate database Tianyancha.",
+      "The platform had about 2.6 million monthly mobile users in September, before Apple removed it from its App Store in October, according to the report. Its biggest markets include Mexico, the United States and Chile.",
+      "Consumers spent an estimated average of more than $12.4 million per month on Tipsy during the third quarter, more than twice the spending recorded by competitors including PolyBuzz, Character.AI and Talkie, Sensor Tower data showed.",
+      "Tipsy was withdrawn from Apple's App Stores in several major markets, including the US, following scrutiny over sexually suggestive content, according to people familiar with the matter. The service remains accessible through Android devices and web browsers, although it does not operate in mainland China.",
+      "The startup employs hundreds of people across Beijing and Shanghai and competes with PolyBuzz, an AI companion application developed by Chinese education technology company Zuoyebang.",
+      "The funding comes as Chinese venture capital firms pursue consumer-focused generative AI businesses capable of replicating the commercial success of platforms such as TikTok and WeChat. However, converting large user bases into paying customers has remained a challenge for many AI startups.",
+      "Tipsy differentiates itself by focusing on interactive romance fiction rather than conventional open-ended chatbot conversations, allowing users to influence storylines and relationships."
+    ],
+    "html": null
+  }
+}

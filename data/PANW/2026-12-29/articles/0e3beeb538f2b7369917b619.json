@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html",
+    "fetched_at": "2026-12-29T07:00:49.024464-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nTerra will be integrated into Palo Alto's Cortex platform and will also be offered as a standalone product or through Unit 42.\n-\nThe deal is expected to close in Palo Alto's fiscal third quarter of 2027, and financial terms were not disclosed.\n-\nPalo Alto's Next-Generation Security ARR rose 66% to $9.7 billion in fiscal Q1 2027.\nPalo Alto Networks (PANW) said Wednesday it intends to acquire Terra Security, a cybersecurity company that uses AI agents to test systems for exploitable weaknesses.\nTerra's software runs automated attack simulations across web applications, APIs, AI systems, cloud environments, identities and networks. It also supports continuous penetration testing and red teaming, with human oversight available before higher-risk actions are carried out.\nThe transaction is expected to close in Palo Alto Networks' fiscal third quarter of 2027, subject to customary closing conditions. The company did not disclose the financial terms of the deal.\nTerra To Join Cortex And Unit 42\nFollowing the close, Terra is expected to integrate natively into Palo Alto Networks' Cortex autonomous security operations platform. Customers will also be able to use Terra as a stand-alone product or through Palo Alto Networks' Unit 42 security services.\nPalo Alto said attackers are increasingly using agentic frameworks such as ARTEX that can identify and chain vulnerabilities within minutes, putting pressure on traditional security tools and periodic penetration tests that operate on slower timelines.\nThe company said Terra is designed to address that gap by continuously testing systems for exploitable weaknesses and showing which attack paths could be used in practice.\nThe move comes amid broader consolidation in cybersecurity. In November, CrowdStrike (CRWD) agreed to acquire Zscaler (ZS) in an all-stock transaction valued at about $43.9 billion, combining CrowdStrike's endpoint-security platform with Zscaler's network and zero-trust capabilities.\nAI Security Business Keeps Expanding\nThe deal comes as Palo Alto Networks' Next-Generation Security business continues to grow rapidly.\nPalo Alto's fiscal first-quarter (Q1) 2027 Next-Generation Security annual recurring revenue rose 66% year over year to $9.7 billion, while total revenue increased 39% to $3.4 billion. The company raised its full-year revenue outlook to between $14.52 billion and $14.57 billion.\nTerra CEO Shahar Peled said the company built its platform around the view that defending against AI-powered attackers requires security teams to \"attack like one, nonstop and at machine speed.\"",
+    "text_blocks": [
+      "-",
+      "Terra will be integrated into Palo Alto's Cortex platform and will also be offered as a standalone product or through Unit 42.",
+      "-",
+      "The deal is expected to close in Palo Alto's fiscal third quarter of 2027, and financial terms were not disclosed.",
+      "-",
+      "Palo Alto's Next-Generation Security ARR rose 66% to $9.7 billion in fiscal Q1 2027.",
+      "Palo Alto Networks (PANW) said Wednesday it intends to acquire Terra Security, a cybersecurity company that uses AI agents to test systems for exploitable weaknesses.",
+      "Terra's software runs automated attack simulations across web applications, APIs, AI systems, cloud environments, identities and networks. It also supports continuous penetration testing and red teaming, with human oversight available before higher-risk actions are carried out.",
+      "The transaction is expected to close in Palo Alto Networks' fiscal third quarter of 2027, subject to customary closing conditions. The company did not disclose the financial terms of the deal.",
+      "Terra To Join Cortex And Unit 42",
+      "Following the close, Terra is expected to integrate natively into Palo Alto Networks' Cortex autonomous security operations platform. Customers will also be able to use Terra as a stand-alone product or through Palo Alto Networks' Unit 42 security services.",
+      "Palo Alto said attackers are increasingly using agentic frameworks such as ARTEX that can identify and chain vulnerabilities within minutes, putting pressure on traditional security tools and periodic penetration tests that operate on slower timelines.",
+      "The company said Terra is designed to address that gap by continuously testing systems for exploitable weaknesses and showing which attack paths could be used in practice.",
+      "The move comes amid broader consolidation in cybersecurity. In November, CrowdStrike (CRWD) agreed to acquire Zscaler (ZS) in an all-stock transaction valued at about $43.9 billion, combining CrowdStrike's endpoint-security platform with Zscaler's network and zero-trust capabilities.",
+      "AI Security Business Keeps Expanding",
+      "The deal comes as Palo Alto Networks' Next-Generation Security business continues to grow rapidly.",
+      "Palo Alto's fiscal first-quarter (Q1) 2027 Next-Generation Security annual recurring revenue rose 66% year over year to $9.7 billion, while total revenue increased 39% to $3.4 billion. The company raised its full-year revenue outlook to between $14.52 billion and $14.57 billion.",
+      "Terra CEO Shahar Peled said the company built its platform around the view that defending against AI-powered attackers requires security teams to \"attack like one, nonstop and at machine speed.\""
+    ],
+    "html": null
+  }
+}

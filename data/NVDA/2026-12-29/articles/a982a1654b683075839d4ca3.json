@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/musk-pushes-back-report-special-142900333.html",
+    "fetched_at": "2026-12-29T07:00:36.136199-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Musk pushes back on report of special treatment from Nvidia",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Elon Musk pushed back on Tuesday against a report that Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) was giving SpaceX Corp (NASDAQ:SPCX) special treatment, citing the artificial intelligence chipmaker's approach to pricing.\n\"As far as I know, we're paying the same price as everyone else,\" Musk wrote in a reply to a Yahoo Finance post on X.\nHe described Nvidia as \"rigorous about consistent pricing.\"\nThe New York Times reported last week that Nvidia was giving SpaceX discounts on chips, delivering orders faster and granting the company priority access to components.\nIn some quarters, Nvidia gave Musk's company more in rebates than it gave all its other customers combined, according to the newspaper.\nThe Times also reported that Musk's company could spend roughly $250 billion on Nvidia chips in 2027.\nIn the same reply on X, Musk went on to describe a project the two companies are working on together.\n\"We are developing the Starmind version of the VR with Nvidia, but that's public knowledge,\" the SpaceX founder wrote.",
+    "text_blocks": [
+      "Elon Musk pushed back on Tuesday against a report that Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) was giving SpaceX Corp (NASDAQ:SPCX) special treatment, citing the artificial intelligence chipmaker's approach to pricing.",
+      "\"As far as I know, we're paying the same price as everyone else,\" Musk wrote in a reply to a Yahoo Finance post on X.",
+      "He described Nvidia as \"rigorous about consistent pricing.\"",
+      "The New York Times reported last week that Nvidia was giving SpaceX discounts on chips, delivering orders faster and granting the company priority access to components.",
+      "In some quarters, Nvidia gave Musk's company more in rebates than it gave all its other customers combined, according to the newspaper.",
+      "The Times also reported that Musk's company could spend roughly $250 billion on Nvidia chips in 2027.",
+      "In the same reply on X, Musk went on to describe a project the two companies are working on together.",
+      "\"We are developing the Starmind version of the VR with Nvidia, but that's public knowledge,\" the SpaceX founder wrote."
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MSFT",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html",
+    "fetched_at": "2026-12-29T07:00:26.914809-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Hacks and outages push investors to price in companies’ tech dependence",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- A run of cyberattacks and technology outages is pushing investors to ask the question of how long a company could keep operating if its systems went down.\nIn the UK, cyberattacks in 2025 disrupted Marks & Spencer's online sales for weeks and halted production at Jaguar Land Rover, prompting a government-backed loan guarantee for the carmaker.\nThis year, there have been several hacks, including at Coinbase, Binance, Hargreaves Lansdown, AJ Bell, DoorDash, and several UK retailers, including ASOS, Next, and Tesco.\nOutages have caused problems too. In July, a fault at Microsoft's Azure impacted Outlook and Teams for many users.\nMuch of the risk is concentrated. Amazon Web Services and Microsoft each hold an estimated 30% to 40% of the UK market for cloud infrastructure, according to the Competition and Markets Authority.\nUK fund manager Kernow Asset Management has responded by adding an \"Independence Score\" to its valuation model.\n\"Traditional financial analysis measures what a business owns, earns and owes. Fine. We now also measure what it depends upon,\" Chief Investment Officer Alyx Wood wrote in a recent letter to investors.\nWood warned that artificial intelligence could expose weaknesses in security systems. \"AI is beginning to explore the maths behind the locks we haven't even finished installing,\" he wrote.\nKernow now asks its holdings how long they could trade if a cloud provider failed, and whether they could still invoice, ship and pay staff with the internet down. Some did not score as well as expected.\nThe fund also found that holdings it considered very different, including a stockbroker, a fashion house and a construction company, relied on the same providers.\nOriginal Article\nHacks and outages push investors to price in companies' tech dependence\nU.S. stocks fall as Cuba strikes, AI chip curbs weigh on tech shares\nRare earth stocks jump as Trump says he will let China chip bill become law",
+    "text_blocks": [
+      "Investing.com -- A run of cyberattacks and technology outages is pushing investors to ask the question of how long a company could keep operating if its systems went down.",
+      "In the UK, cyberattacks in 2025 disrupted Marks & Spencer's online sales for weeks and halted production at Jaguar Land Rover, prompting a government-backed loan guarantee for the carmaker.",
+      "This year, there have been several hacks, including at Coinbase, Binance, Hargreaves Lansdown, AJ Bell, DoorDash, and several UK retailers, including ASOS, Next, and Tesco.",
+      "Outages have caused problems too. In July, a fault at Microsoft's Azure impacted Outlook and Teams for many users.",
+      "Much of the risk is concentrated. Amazon Web Services and Microsoft each hold an estimated 30% to 40% of the UK market for cloud infrastructure, according to the Competition and Markets Authority.",
+      "UK fund manager Kernow Asset Management has responded by adding an \"Independence Score\" to its valuation model.",
+      "\"Traditional financial analysis measures what a business owns, earns and owes. Fine. We now also measure what it depends upon,\" Chief Investment Officer Alyx Wood wrote in a recent letter to investors.",
+      "Wood warned that artificial intelligence could expose weaknesses in security systems. \"AI is beginning to explore the maths behind the locks we haven't even finished installing,\" he wrote.",
+      "Kernow now asks its holdings how long they could trade if a cloud provider failed, and whether they could still invoice, ship and pay staff with the internet down. Some did not score as well as expected.",
+      "The fund also found that holdings it considered very different, including a stockbroker, a fashion house and a construction company, relied on the same providers.",
+      "Original Article",
+      "Hacks and outages push investors to price in companies' tech dependence",
+      "U.S. stocks fall as Cuba strikes, AI chip curbs weigh on tech shares",
+      "Rare earth stocks jump as Trump says he will let China chip bill become law"
+    ],
+    "html": null
+  }
+}
