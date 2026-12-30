@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "ORCL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/oracle-said-exploring-15-7-135700265.html",
+    "fetched_at": "2026-12-30T07:00:25.048615-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported.\nOracle could then lease the chips to OpenAI, and the total purchase could exceed the loan amount.\nThe cloud based giant can draw funds in separate tranches through March 29, 2029, at a fixed annual interest rate of 5.5%, with each draw repayable in 20 equal quarterly installments of principal and interest over five years, as per the news report.\nOracle reported no outstanding borrowings under the agreement as of November 30, while separate filings by Oracle and Broadcom disclosed matching loan commitments without identifying the other party.\nWedbush, the brokerage, said the deal may pressure Nvidia, the chipmaker, to finalize its own financing agreement with Oracle and OpenAI, talks on which it believes are under way.\nWedbush said such an arrangement could intensify concerns about circular financing, in which suppliers fund customers who then buy their products, while improving sentiment around near- and medium-term AI data center investment and OpenAI's ability to finance planned capacity.\nHilary Maxson, Oracle's chief financial officer, said on December 14 that the company was fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt.\nOpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom AI chip, in June this year, designed for inference, the process of using a trained AI model to generate responses to new inputs.\nOpenAI agreed to buy about $300 billion of computing capacity from Oracle over roughly five years, The Wall Street Journal reported, while Oracle disclosed $263 billion in additional lease commitments as of November 30, almost all related to data centers.\nIn early December, OpenAI was in talks with SB Energy, a SoftBank-backed company, to deploy about 300 megawatts' worth of Jalapeño computing capacity at a data center it would lease from the company.",
+    "text_blocks": [
+      "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported.",
+      "Oracle could then lease the chips to OpenAI, and the total purchase could exceed the loan amount.",
+      "The cloud based giant can draw funds in separate tranches through March 29, 2029, at a fixed annual interest rate of 5.5%, with each draw repayable in 20 equal quarterly installments of principal and interest over five years, as per the news report.",
+      "Oracle reported no outstanding borrowings under the agreement as of November 30, while separate filings by Oracle and Broadcom disclosed matching loan commitments without identifying the other party.",
+      "Wedbush, the brokerage, said the deal may pressure Nvidia, the chipmaker, to finalize its own financing agreement with Oracle and OpenAI, talks on which it believes are under way.",
+      "Wedbush said such an arrangement could intensify concerns about circular financing, in which suppliers fund customers who then buy their products, while improving sentiment around near- and medium-term AI data center investment and OpenAI's ability to finance planned capacity.",
+      "Hilary Maxson, Oracle's chief financial officer, said on December 14 that the company was fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt.",
+      "OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom AI chip, in June this year, designed for inference, the process of using a trained AI model to generate responses to new inputs.",
+      "OpenAI agreed to buy about $300 billion of computing capacity from Oracle over roughly five years, The Wall Street Journal reported, while Oracle disclosed $263 billion in additional lease commitments as of November 30, almost all related to data centers.",
+      "In early December, OpenAI was in talks with SB Energy, a SoftBank-backed company, to deploy about 300 megawatts' worth of Jalapeño computing capacity at a data center it would lease from the company."
+    ],
+    "html": null
+  }
+}

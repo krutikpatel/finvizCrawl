@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/google-amd-reportedly-gain-ground-193857481.html",
+    "fetched_at": "2026-12-30T07:00:45.002446-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nCustomers including Google, Meta and Microsoft are expanding rival chip efforts or leasing competing hardware, eroding Nvidia's historical leverage.\n-\nNvidia's near-term finances remain strong, with projected revenue growth of 75% for the upcoming fiscal year, though distributors have seen some order cancellations.\n-\nNvidia and Jensen Huang continue to face federal, state, or congressional probes tied to export controls and personal controversies.\nBig Tech buyers are warming up to Nvidia's (NVDA) chipmaking rivals as Jensen Huang navigates lingering political and personal fallout roughly a month after his abrupt exit and reinstatement, Reuters reported on Tuesday.\nAlphabet's Google (GOOG, GOOGL) is emerging as a prime beneficiary as it pushes its in-house silicon beyond internal data centers. Two sources familiar with Google's plans told Reuters the company expects its 2027 manufacturing volume at contract fabs such as Taiwan Semiconductor Manufacturing Co. (TSM) to roughly match Nvidia's.\nMeanwhile, Meta (META) has agreed to lease most of the 2027 capacity for Google's tensor processing units held by Crux AI, a joint venture backed by Google and Blackstone (BX), another source told Reuters.\nNVDA stock lost 1.5% on Tuesday, while META lost 1% and Alphabet slipped 1.5% at the time of writing.\nCustomers Expand Outside Nvidia\nBeyond Google and Meta, Advanced Micro Devices (AMD) is also drawing more buyer attention, company executives told Reuters. Three specialists added that AI-assisted software tools are lowering the hurdle to move away from CUDA, Nvidia's proprietary platform built for its own hardware.\nMeanwhile, Microsoft's (MSFT) commercial chief, Judson Althoff, said in a November 17 interview that while Nvidia remains a \"good partner,\" his company must press ahead with building its own chips so it is not locked into a single supplier.\nGoogle, Nvidia and Meta did not immediately respond to Stocktwits' request for comment.\nNvidia's Books Stay Insulated\nDistributors reported a rise in Nvidia chip order cancellations in recent months, tied to leadership whiplash, tighter financing and Capitol Hill scrutiny over shipments diverted to China, Reuters reported.\nEven so, immediate balance-sheet damage may be contained. Nvidia has projected a 75% revenue jump for its upcoming fiscal year—potentially topping $700 billion—and Reuters, citing three people familiar with the matter, reported that Nvidia's core relationships, including an optics deal with Coherent (COHR) and collaborations with Intel (INTC) and Marvell Technology (MRVL), are unlikely to fracture.",
+    "text_blocks": [
+      "-",
+      "Customers including Google, Meta and Microsoft are expanding rival chip efforts or leasing competing hardware, eroding Nvidia's historical leverage.",
+      "-",
+      "Nvidia's near-term finances remain strong, with projected revenue growth of 75% for the upcoming fiscal year, though distributors have seen some order cancellations.",
+      "-",
+      "Nvidia and Jensen Huang continue to face federal, state, or congressional probes tied to export controls and personal controversies.",
+      "Big Tech buyers are warming up to Nvidia's (NVDA) chipmaking rivals as Jensen Huang navigates lingering political and personal fallout roughly a month after his abrupt exit and reinstatement, Reuters reported on Tuesday.",
+      "Alphabet's Google (GOOG, GOOGL) is emerging as a prime beneficiary as it pushes its in-house silicon beyond internal data centers. Two sources familiar with Google's plans told Reuters the company expects its 2027 manufacturing volume at contract fabs such as Taiwan Semiconductor Manufacturing Co. (TSM) to roughly match Nvidia's.",
+      "Meanwhile, Meta (META) has agreed to lease most of the 2027 capacity for Google's tensor processing units held by Crux AI, a joint venture backed by Google and Blackstone (BX), another source told Reuters.",
+      "NVDA stock lost 1.5% on Tuesday, while META lost 1% and Alphabet slipped 1.5% at the time of writing.",
+      "Customers Expand Outside Nvidia",
+      "Beyond Google and Meta, Advanced Micro Devices (AMD) is also drawing more buyer attention, company executives told Reuters. Three specialists added that AI-assisted software tools are lowering the hurdle to move away from CUDA, Nvidia's proprietary platform built for its own hardware.",
+      "Meanwhile, Microsoft's (MSFT) commercial chief, Judson Althoff, said in a November 17 interview that while Nvidia remains a \"good partner,\" his company must press ahead with building its own chips so it is not locked into a single supplier.",
+      "Google, Nvidia and Meta did not immediately respond to Stocktwits' request for comment.",
+      "Nvidia's Books Stay Insulated",
+      "Distributors reported a rise in Nvidia chip order cancellations in recent months, tied to leadership whiplash, tighter financing and Capitol Hill scrutiny over shipments diverted to China, Reuters reported.",
+      "Even so, immediate balance-sheet damage may be contained. Nvidia has projected a 75% revenue jump for its upcoming fiscal year—potentially topping $700 billion—and Reuters, citing three people familiar with the matter, reported that Nvidia's core relationships, including an optics deal with Coherent (COHR) and collaborations with Intel (INTC) and Marvell Technology (MRVL), are unlikely to fracture."
+    ],
+    "html": null
+  }
+}

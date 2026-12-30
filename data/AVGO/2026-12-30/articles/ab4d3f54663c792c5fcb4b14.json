@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html",
+    "fetched_at": "2026-12-30T07:00:34.179446-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Cybersecurity stocks’ 2027 upside potential: Biggest names compared",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- No major pure-play cybersecurity stock shows positive upside right now. All six sit above both the InvestingPro fair value and the analyst targets. The list was built from the top holdings of the First Trust NASDAQ Cybersecurity ETF, excluding Zscaler (ZS) — set to be acquired by CrowdStrike — as well as Cisco and Broadcom, which were treated as diversified tech rather than pure cyber.\nThere is no explicit 2027 price-target field. Current fair value upside and analyst-target upside were used as proxies, plus consensus revenue through late 2028.\nUpside is scarce\nFair value upside is as of Dec 30, 2026 13:25 CET. Analyst-target upside is as of Dec 29, 2026 21:59 CET. Market caps are as of Dec 30, 2026. Forward P/E dates are the fiscal period ends in the data. Revenue growth is the latest fiscal year, so its date differs by company (e.g. Fortinet's is as of Dec 31, 2025).\nTwo yardsticks, two stories\n-\nRank flips: On fair value, Okta (OKTA) and Fortinet (FTNT) look best. On analyst targets, CrowdStrike (CRWD) and Cloudflare (NET) lead. Fair value is a model-based estimate of what a company is worth today. Analyst targets are 12-month price forecasts.\n-\nWhy that matters: Targets that lag a rally can understate the price. All six stocks were up 1% to 5% on Dec 29 and indicated higher in pre-market on Dec 30, which widens the gaps. Pre-market prints are thin and can reverse.\n-\nGrowth premium: The fast growers (Rubrik (RBRK), Cloudflare (NET), CrowdStrike (CRWD)) show the deepest fair value discounts. Their forward P/Es run from 185x to 268x. The market is already paying for the growth.\n-\nBull case: Consensus revenue keeps climbing. CrowdStrike goes from $1.95B to $2.39B per quarter, and Cloudflare from $1.11B to $1.61B, between late 2027 and late 2028. Beats could close part of the gap.\n-\nBear case: At these multiples, any slowdown could hit the shares hard. Okta (OKTA)'s quarterly revenue forecast is nearly flat, at $925M to $1.03B.",
+    "text_blocks": [
+      "Investing.com -- No major pure-play cybersecurity stock shows positive upside right now. All six sit above both the InvestingPro fair value and the analyst targets. The list was built from the top holdings of the First Trust NASDAQ Cybersecurity ETF, excluding Zscaler (ZS) — set to be acquired by CrowdStrike — as well as Cisco and Broadcom, which were treated as diversified tech rather than pure cyber.",
+      "There is no explicit 2027 price-target field. Current fair value upside and analyst-target upside were used as proxies, plus consensus revenue through late 2028.",
+      "Upside is scarce",
+      "Fair value upside is as of Dec 30, 2026 13:25 CET. Analyst-target upside is as of Dec 29, 2026 21:59 CET. Market caps are as of Dec 30, 2026. Forward P/E dates are the fiscal period ends in the data. Revenue growth is the latest fiscal year, so its date differs by company (e.g. Fortinet's is as of Dec 31, 2025).",
+      "Two yardsticks, two stories",
+      "-",
+      "Rank flips: On fair value, Okta (OKTA) and Fortinet (FTNT) look best. On analyst targets, CrowdStrike (CRWD) and Cloudflare (NET) lead. Fair value is a model-based estimate of what a company is worth today. Analyst targets are 12-month price forecasts.",
+      "-",
+      "Why that matters: Targets that lag a rally can understate the price. All six stocks were up 1% to 5% on Dec 29 and indicated higher in pre-market on Dec 30, which widens the gaps. Pre-market prints are thin and can reverse.",
+      "-",
+      "Growth premium: The fast growers (Rubrik (RBRK), Cloudflare (NET), CrowdStrike (CRWD)) show the deepest fair value discounts. Their forward P/Es run from 185x to 268x. The market is already paying for the growth.",
+      "-",
+      "Bull case: Consensus revenue keeps climbing. CrowdStrike goes from $1.95B to $2.39B per quarter, and Cloudflare from $1.11B to $1.61B, between late 2027 and late 2028. Beats could close part of the gap.",
+      "-",
+      "Bear case: At these multiples, any slowdown could hit the shares hard. Okta (OKTA)'s quarterly revenue forecast is nearly flat, at $925M to $1.03B."
+    ],
+    "html": null
+  }
+}

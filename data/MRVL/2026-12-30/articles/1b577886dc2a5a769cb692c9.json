@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MRVL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/mrvl-stock-focus-marvell-wins-154432250.html",
+    "fetched_at": "2026-12-30T07:00:52.372797-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "MRVL Stock In Focus: Marvell Wins NIST Certification For Post-Quantum Security As US Pushes Faster Cyber Upgrade",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nMicrosoft picked Marvell's LiquidSecurity for Azure Cloud HSM in 2025, adding to its use in Azure Key Vault and Managed HSM.\n-\nU.S. cyber agencies said recent superintelligence advances don't yet pose an \"immediate and widespread threat\" to cryptography.\n-\nThe NSA has said new commercial national security systems must support quantum-resistant algorithms from 2027.\nMarvell Technology (MRVL) said Tuesday that its LiquidSecurity 2 hardware security module has received National Institute of Standards and Technology (NIST) certification for two post-quantum cryptography algorithms.\nLiquidSecurity 2 is Marvell's hardware security module for protecting encryption keys and handling sensitive cryptographic operations. The development comes as advances in AI and quantum computing increase pressure to upgrade existing encryption.\n\"The capabilities of AI have grown rapidly, increasing the potential for the technology to quickly find hidden weaknesses in classical algorithms,\" said Cary Ussery, senior vice president and general manager of Marvell's Multimarket Business Group.\nMarvell shares were down more than 8% in morning trade at the time of writing amid broader weakness in semiconductor stocks after Congress approved sweeping legislation tightening U.S. semiconductor export controls.\nAI Adds Urgency To Encryption Upgrade\nMarvell said powerful AI-assisted cryptanalysis could potentially put existing cryptographic algorithms at risk before commercially available quantum computers arrive.\nThe company's new certification covers ML-KEM, a mechanism used to establish shared encryption keys, and ML-DSA, a digital-signature algorithm. NIST standardized both under FIPS 203 and FIPS 204, respectively, and says they are designed to remain secure against adversaries with quantum-computing capabilities.\nThe certification builds on LiquidSecurity 2's FIPS 140-3 Level 3 validation. Marvell says the LiquidSecurity family has been deployed in public-cloud environments and on server and security appliances.\nMicrosoft selected the technology for Azure Cloud HSM in 2025 and said LiquidSecurity HSMs already powered Azure Key Vault and Azure Key Vault Managed HSM.\nNSA Urges Faster Transition\nThe certification comes weeks after the National Security Agency (NSA) urged National Security Systems owners, operators and vendors to \"immediately accelerate\" their transition to post-quantum cryptography.",
+    "text_blocks": [
+      "-",
+      "Microsoft picked Marvell's LiquidSecurity for Azure Cloud HSM in 2025, adding to its use in Azure Key Vault and Managed HSM.",
+      "-",
+      "U.S. cyber agencies said recent superintelligence advances don't yet pose an \"immediate and widespread threat\" to cryptography.",
+      "-",
+      "The NSA has said new commercial national security systems must support quantum-resistant algorithms from 2027.",
+      "Marvell Technology (MRVL) said Tuesday that its LiquidSecurity 2 hardware security module has received National Institute of Standards and Technology (NIST) certification for two post-quantum cryptography algorithms.",
+      "LiquidSecurity 2 is Marvell's hardware security module for protecting encryption keys and handling sensitive cryptographic operations. The development comes as advances in AI and quantum computing increase pressure to upgrade existing encryption.",
+      "\"The capabilities of AI have grown rapidly, increasing the potential for the technology to quickly find hidden weaknesses in classical algorithms,\" said Cary Ussery, senior vice president and general manager of Marvell's Multimarket Business Group.",
+      "Marvell shares were down more than 8% in morning trade at the time of writing amid broader weakness in semiconductor stocks after Congress approved sweeping legislation tightening U.S. semiconductor export controls.",
+      "AI Adds Urgency To Encryption Upgrade",
+      "Marvell said powerful AI-assisted cryptanalysis could potentially put existing cryptographic algorithms at risk before commercially available quantum computers arrive.",
+      "The company's new certification covers ML-KEM, a mechanism used to establish shared encryption keys, and ML-DSA, a digital-signature algorithm. NIST standardized both under FIPS 203 and FIPS 204, respectively, and says they are designed to remain secure against adversaries with quantum-computing capabilities.",
+      "The certification builds on LiquidSecurity 2's FIPS 140-3 Level 3 validation. Marvell says the LiquidSecurity family has been deployed in public-cloud environments and on server and security appliances.",
+      "Microsoft selected the technology for Azure Cloud HSM in 2025 and said LiquidSecurity HSMs already powered Azure Key Vault and Azure Key Vault Managed HSM.",
+      "NSA Urges Faster Transition",
+      "The certification comes weeks after the National Security Agency (NSA) urged National Security Systems owners, operators and vendors to \"immediately accelerate\" their transition to post-quantum cryptography."
+    ],
+    "html": null
+  }
+}

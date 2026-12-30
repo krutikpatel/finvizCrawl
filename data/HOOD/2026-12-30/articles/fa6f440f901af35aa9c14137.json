@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "ticker": "HOOD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+    "fetched_at": "2026-12-30T07:00:22.352879-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "A New York federal judge on Tuesday put on hold regulatory approvals for single-stock perpetuals at Coinbase (COIN), Kalshi, and Kraken-owned Bitnomial. (Disclosure: Yahoo Finance has a partnership with Coinbase.)\nThe ruling is a setback for the Trump administration's Commodity Futures Trading Commission (CFTC), which approved the contracts in November and was promptly sued by the Capital Markets Alliance Association (CMAA), a trade group whose members include traditional players like Citadel Securities and Cboe Global Markets.\nUS District Judge Lorna Schofield found the agency likely acted unlawfully by treating the contracts as futures rather than swaps, which it lacks authority to approve. The CFTC has seven days to comply with the New York judge's order, and the approvals are frozen until the case is decided.\nLike traditional futures, perpetuals let traders bet on an asset's price without owning it. But while traditional futures have an expiration date, perpetuals never expire. They're also known for leverage. In Kalshi's case, for example, the judge wrote that $2,000 in margin could command about $13,000 in stock exposure, compared with $4,000 of exposure in an ordinary stock purchase.\n\"The CFTC's own policy statement acknowledges that perpetual contracts raise 'novel and complex questions,'\" Schofield wrote, \"but there is no evidence that the CFTC analyzed those questions, as contemplated by its regulations.\"\nShe also cited \"significant risks — both to individual investors and to the broader securities market.\" Further, she wrote, \"if the Perpetuals are swaps, and not futures, the CFTC lacked authority and acted unlawfully in approving the products for trading.\"\nBy Tuesday afternoon, shares of Coinbase, named in the suit, were down 3%. Meanwhile, Robinhood (HOOD), which recently launched crypto perpetuals in the US, was down more than 2% Tuesday afternoon. Hyperliquid Strategies (PURR), which holds the HYPE token of Hyperliquid, an offshore venue for stock perpetuals, also fell 8%.\nFor now, the court has sided with CMAA's argument that stock perpetuals are security-based swaps, which fall under the Securities and Exchange Commission's jurisdiction. The preliminary injunction isn't the final word, but the freeze on \"perp\" trading remains in effect until the case ends, unless the court changes or lifts it sooner or the CFTC appeals.",
+    "text_blocks": [
+      "A New York federal judge on Tuesday put on hold regulatory approvals for single-stock perpetuals at Coinbase (COIN), Kalshi, and Kraken-owned Bitnomial. (Disclosure: Yahoo Finance has a partnership with Coinbase.)",
+      "The ruling is a setback for the Trump administration's Commodity Futures Trading Commission (CFTC), which approved the contracts in November and was promptly sued by the Capital Markets Alliance Association (CMAA), a trade group whose members include traditional players like Citadel Securities and Cboe Global Markets.",
+      "US District Judge Lorna Schofield found the agency likely acted unlawfully by treating the contracts as futures rather than swaps, which it lacks authority to approve. The CFTC has seven days to comply with the New York judge's order, and the approvals are frozen until the case is decided.",
+      "Like traditional futures, perpetuals let traders bet on an asset's price without owning it. But while traditional futures have an expiration date, perpetuals never expire. They're also known for leverage. In Kalshi's case, for example, the judge wrote that $2,000 in margin could command about $13,000 in stock exposure, compared with $4,000 of exposure in an ordinary stock purchase.",
+      "\"The CFTC's own policy statement acknowledges that perpetual contracts raise 'novel and complex questions,'\" Schofield wrote, \"but there is no evidence that the CFTC analyzed those questions, as contemplated by its regulations.\"",
+      "She also cited \"significant risks — both to individual investors and to the broader securities market.\" Further, she wrote, \"if the Perpetuals are swaps, and not futures, the CFTC lacked authority and acted unlawfully in approving the products for trading.\"",
+      "By Tuesday afternoon, shares of Coinbase, named in the suit, were down 3%. Meanwhile, Robinhood (HOOD), which recently launched crypto perpetuals in the US, was down more than 2% Tuesday afternoon. Hyperliquid Strategies (PURR), which holds the HYPE token of Hyperliquid, an offshore venue for stock perpetuals, also fell 8%.",
+      "For now, the court has sided with CMAA's argument that stock perpetuals are security-based swaps, which fall under the Securities and Exchange Commission's jurisdiction. The preliminary injunction isn't the final word, but the freeze on \"perp\" trading remains in effect until the case ends, unless the court changes or lifts it sooner or the CFTC appeals."
+    ],
+    "html": null
+  }
+}

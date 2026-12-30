@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-boosts-tsmc-142500547.html",
+    "fetched_at": "2026-12-30T07:00:39.629338-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding.\nThe fund held 151,881 TSMC American depositary shares (US-listed certificates representing the company's Taiwan shares) on December 14 and 195,518 on December 28.\nARK Invest's disclosures show that its Nvidia shareholding fell 49.7% over the same period, from 885,375 shares to 445,328, while the share counts of most other ARK Innovation holdings declined by 3.7%.\nThe purchases come as Taiwan's Commercial Times reports that TSMC plans to increase prices for its most advanced wafers by up to 10% in 2027.\nWedbush, the brokerage, said that reported 2027 capital spending of up to a record $80 billion at TSMC would support a strong outlook for semiconductor and hardware demand in 2027 and 2028.\nThe figure is above the $74.3 billion consensus, and TSMC has not issued guidance, with its next earnings call on January 14.\nWedbush called the spending modestly positive for Nvidia and Broadcom, and supportive for equipment makers such as ASML and Applied Materials.\nTSMC shares have gained 15% this year, compared with a 24% decline for Nvidia and an 18% increase for Broadcom.\nARK did not explain its TSMC purchases, although its December market update described artificial intelligence demand as being in its early stages and graphics processing unit (GPU) supplies as constrained.\nIn the week ended December 24, ARK bought $9 million worth of TSMC shares while selling $11.8 million worth of Shopify, the e-commerce company.",
+    "text_blocks": [
+      "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding.",
+      "The fund held 151,881 TSMC American depositary shares (US-listed certificates representing the company's Taiwan shares) on December 14 and 195,518 on December 28.",
+      "ARK Invest's disclosures show that its Nvidia shareholding fell 49.7% over the same period, from 885,375 shares to 445,328, while the share counts of most other ARK Innovation holdings declined by 3.7%.",
+      "The purchases come as Taiwan's Commercial Times reports that TSMC plans to increase prices for its most advanced wafers by up to 10% in 2027.",
+      "Wedbush, the brokerage, said that reported 2027 capital spending of up to a record $80 billion at TSMC would support a strong outlook for semiconductor and hardware demand in 2027 and 2028.",
+      "The figure is above the $74.3 billion consensus, and TSMC has not issued guidance, with its next earnings call on January 14.",
+      "Wedbush called the spending modestly positive for Nvidia and Broadcom, and supportive for equipment makers such as ASML and Applied Materials.",
+      "TSMC shares have gained 15% this year, compared with a 24% decline for Nvidia and an 18% increase for Broadcom.",
+      "ARK did not explain its TSMC purchases, although its December market update described artificial intelligence demand as being in its early stages and graphics processing unit (GPU) supplies as constrained.",
+      "In the week ended December 24, ARK bought $9 million worth of TSMC shares while selling $11.8 million worth of Shopify, the e-commerce company."
+    ],
+    "html": null
+  }
+}

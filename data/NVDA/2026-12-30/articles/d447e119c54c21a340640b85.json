@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-michael-burry-says-ai-130737636.html",
+    "fetched_at": "2026-12-30T07:00:39.770512-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is ‘Insatiable’",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is ‘Insatiable’\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nMichael Burry thinks the AI bubble has burst, but Chris Miglino, CEO of cloud computing company Axe Compute (NASDAQ:AGPU), told Benzinga on Monday that demand for computing power was \"definitely insatiable,\" before adding, \"for now.\"\nIn an interview The New Yorker published Monday, Burry said troubles at Nvidia (NASDAQ:NVDA) had threatened the financing of new data centers, and that AI capital spending could peak within a year, followed by years of decline.\nMiglino agrees that new data centers have become harder to finance, even with customers lining up for them. The question is which cloud companies can keep building if lenders keep pulling back.\nWho's Lining Up?\nThe fear for cloud companies is that big customers such as OpenAI will cut back, and on Monday the Financial Times reported that OpenAI was trailing its targets for fourth-quarter revenue. Miglino said he has seen demand grow instead.\n\"For every deal we do, there's like four people that want it, that are in line, and if one falls out, there's one right behind them,\" he said.\nMiglino said the big AI labs, or \"all the big boys,\" took the available computing power at first, but they now compete for it with \"every other corporation in the world,\" including financial institutions that would rather control their own infrastructure than share a building with other companies.\nDell Technologies (NYSE:DELL), which makes servers for AI data centers, has also seen interest spread beyond the labs, with COO Jeff Clarke saying corporate customers were the fastest-growing source of potential AI orders last quarter.\nWho Pays for the Chips Upfront?\nCloud companies usually borrow to build data centers and fill them with chips before customers start paying, but Miglino said the elections and growing opposition to the projects had led lenders to \"pull back on their willingness to lend.\"\nAt Axe, customers have stepped in, paying the company more than half a billion dollars in advance by the end of September, which covered most of the chips it bought that quarter.\nNscale, another cloud provider, is building a data center in West Virginia for Anthropic (NASDAQ:ANT), which owes nothing until the computing power is delivered. So even with a deal worth up to $44.6 billion, Nscale still needs lenders to help pay for the building and the Nvidia chips it has ordered, and this month it put construction on hold while it looks for the money.",
+    "text_blocks": [
+      "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is ‘Insatiable’",
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Michael Burry thinks the AI bubble has burst, but Chris Miglino, CEO of cloud computing company Axe Compute (NASDAQ:AGPU), told Benzinga on Monday that demand for computing power was \"definitely insatiable,\" before adding, \"for now.\"",
+      "In an interview The New Yorker published Monday, Burry said troubles at Nvidia (NASDAQ:NVDA) had threatened the financing of new data centers, and that AI capital spending could peak within a year, followed by years of decline.",
+      "Miglino agrees that new data centers have become harder to finance, even with customers lining up for them. The question is which cloud companies can keep building if lenders keep pulling back.",
+      "Who's Lining Up?",
+      "The fear for cloud companies is that big customers such as OpenAI will cut back, and on Monday the Financial Times reported that OpenAI was trailing its targets for fourth-quarter revenue. Miglino said he has seen demand grow instead.",
+      "\"For every deal we do, there's like four people that want it, that are in line, and if one falls out, there's one right behind them,\" he said.",
+      "Miglino said the big AI labs, or \"all the big boys,\" took the available computing power at first, but they now compete for it with \"every other corporation in the world,\" including financial institutions that would rather control their own infrastructure than share a building with other companies.",
+      "Dell Technologies (NYSE:DELL), which makes servers for AI data centers, has also seen interest spread beyond the labs, with COO Jeff Clarke saying corporate customers were the fastest-growing source of potential AI orders last quarter.",
+      "Who Pays for the Chips Upfront?",
+      "Cloud companies usually borrow to build data centers and fill them with chips before customers start paying, but Miglino said the elections and growing opposition to the projects had led lenders to \"pull back on their willingness to lend.\"",
+      "At Axe, customers have stepped in, paying the company more than half a billion dollars in advance by the end of September, which covered most of the chips it bought that quarter.",
+      "Nscale, another cloud provider, is building a data center in West Virginia for Anthropic (NASDAQ:ANT), which owes nothing until the computing power is delivered. So even with a deal worth up to $44.6 billion, Nscale still needs lenders to help pay for the building and the Nvidia chips it has ordered, and this month it put construction on hold while it looks for the money."
+    ],
+    "html": null
+  }
+}

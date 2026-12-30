@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+    "fetched_at": "2026-12-30T07:00:44.870574-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now more openly evaluating competing offerings from Alphabet Inc's (NASDAQ:GOOGL) Google and Advanced Micro Devices Inc (NASDAQ:AMD).\nThe most tangible competitive challenge appears to be emerging from Google, which is expanding the commercial reach of its proprietary tensor processing units (TPUs) beyond its own data centers. Sources familiar with the plans told Reuters that Google expects its production volumes at contract manufacturers such as Taiwan Semiconductor Manufacturing Co. (NYSE: TSM) to roughly match Nvidia's next year. Meanwhile, Meta Platforms Inc (NASDAQ:META) has reportedly agreed to lease the majority of the 2027 TPU capacity held by Crux AI, a joint venture backed by Google and Blackstone Inc (NYSE:BX).\nFor years, Nvidia's near-monopoly on AI computing hardware and its proprietary CUDA software ecosystem granted it extraordinary pricing and allocation leverage over the broader technology sector. Now, emerging AI-assisted software tools are beginning to lower switching costs by reducing reliance on CUDA, while leadership turbulence has weakened the company's hold over smaller cloud providers and distributors. Some distributors have reported a recent uptick in order cancellations, reflecting a confluence of executive uncertainty, tightening financing conditions, and heightened scrutiny from U.S. lawmakers over potential chip diversions to China.\nEven so, the immediate financial impact on Nvidia may remain contained against a backdrop of persistent supply constraints. The chipmaker has projected revenue growth of 75% in the coming fiscal year, a trajectory that would likely push annual sales above $700 billion, and major supply and partnership agreements, including those with Coherent Inc (NYSE:COHR), Intel Corporation (NASDAQ:INTC), and Marvell Technology Inc (NASDAQ:MRVL), are not expected to unravel.",
+    "text_blocks": [
+      "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now more openly evaluating competing offerings from Alphabet Inc's (NASDAQ:GOOGL) Google and Advanced Micro Devices Inc (NASDAQ:AMD).",
+      "The most tangible competitive challenge appears to be emerging from Google, which is expanding the commercial reach of its proprietary tensor processing units (TPUs) beyond its own data centers. Sources familiar with the plans told Reuters that Google expects its production volumes at contract manufacturers such as Taiwan Semiconductor Manufacturing Co. (NYSE: TSM) to roughly match Nvidia's next year. Meanwhile, Meta Platforms Inc (NASDAQ:META) has reportedly agreed to lease the majority of the 2027 TPU capacity held by Crux AI, a joint venture backed by Google and Blackstone Inc (NYSE:BX).",
+      "For years, Nvidia's near-monopoly on AI computing hardware and its proprietary CUDA software ecosystem granted it extraordinary pricing and allocation leverage over the broader technology sector. Now, emerging AI-assisted software tools are beginning to lower switching costs by reducing reliance on CUDA, while leadership turbulence has weakened the company's hold over smaller cloud providers and distributors. Some distributors have reported a recent uptick in order cancellations, reflecting a confluence of executive uncertainty, tightening financing conditions, and heightened scrutiny from U.S. lawmakers over potential chip diversions to China.",
+      "Even so, the immediate financial impact on Nvidia may remain contained against a backdrop of persistent supply constraints. The chipmaker has projected revenue growth of 75% in the coming fiscal year, a trajectory that would likely push annual sales above $700 billion, and major supply and partnership agreements, including those with Coherent Inc (NYSE:COHR), Intel Corporation (NASDAQ:INTC), and Marvell Technology Inc (NASDAQ:MRVL), are not expected to unravel."
+    ],
+    "html": null
+  }
+}

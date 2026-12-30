@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AAPL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
+    "fetched_at": "2026-12-30T07:00:07.301133-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Apple has agreed to pay Samsung Electronics roughly 30% more for mobile DRAM, according to IT market research firm Sigmaintell, as reported by the Seoul Economic Daily. The price increase stems from tightening mobile memory supply, driven by major chipmakers shifting production capacity toward higher-margin AI server memory products.\nSigmaintell said Samsung requested the increase after mobile memory supply tightened, and Apple accepted the new terms. SK Hynix (KRX:000660) is also in the process of negotiating mobile DRAM supply contracts, and its customers are reportedly open to similar price increases.\nLooking into the first quarter of 2027, Sigmaintell forecasts mobile DRAM contract prices to rise further. LPDDR4X 4GB chips are expected to increase 21% from the prior quarter, while LPDDR5X 12GB parts are projected to climb 13%. This would mark a return to double-digit price growth after mobile DRAM prices slowed in the fourth quarter of 2026.\nSigmaintell attributed the price increases to supply constraints rather than stronger smartphone demand. Memory manufacturers have been concentrating production on high-bandwidth memory (HBM) and server-grade DDR5, reducing the capacity available for mobile DRAM.\nThe older DRAM market is also feeling the squeeze. Fixed transaction prices for DDR4 2GB and 16GB chips are expected to rise 8% and 6%, respectively, in the first quarter of 2027.\nSmartphone storage prices are moving in the opposite direction. Contract prices for Universal Flash Storage (UFS) 3.1 256GB are forecast to fall 8% in the first quarter of 2027, as smartphone makers reduce new purchases and work through existing inventory. Embedded Multimedia Card (eMMC) 5.1 16GB prices, used mainly in TVs and entry-level devices, are projected to drop 16% over the same period. Even 512GB consumer solid-state drive prices, which had been relatively stable, are expected to decline 4%.\nSigmaintell said, \"In the case of DRAM, the restructuring of production centered on AI server products is supporting price increases, while general-purpose NAND is showing signs of oversupply. Such diverging price trends will be a key feature of the memory market next year.\"\nOriginal Article\nApple to pay Samsung about 30% more for mobile DRAM as supply tightens - report\nWhat's next for markets? Analyst shares his outlook for stocks, forex, gold\nOracle seeks to borrow up to $16 bln to buy OpenAI's chips - The Information",
+    "text_blocks": [
+      "Investing.com -- Apple has agreed to pay Samsung Electronics roughly 30% more for mobile DRAM, according to IT market research firm Sigmaintell, as reported by the Seoul Economic Daily. The price increase stems from tightening mobile memory supply, driven by major chipmakers shifting production capacity toward higher-margin AI server memory products.",
+      "Sigmaintell said Samsung requested the increase after mobile memory supply tightened, and Apple accepted the new terms. SK Hynix (KRX:000660) is also in the process of negotiating mobile DRAM supply contracts, and its customers are reportedly open to similar price increases.",
+      "Looking into the first quarter of 2027, Sigmaintell forecasts mobile DRAM contract prices to rise further. LPDDR4X 4GB chips are expected to increase 21% from the prior quarter, while LPDDR5X 12GB parts are projected to climb 13%. This would mark a return to double-digit price growth after mobile DRAM prices slowed in the fourth quarter of 2026.",
+      "Sigmaintell attributed the price increases to supply constraints rather than stronger smartphone demand. Memory manufacturers have been concentrating production on high-bandwidth memory (HBM) and server-grade DDR5, reducing the capacity available for mobile DRAM.",
+      "The older DRAM market is also feeling the squeeze. Fixed transaction prices for DDR4 2GB and 16GB chips are expected to rise 8% and 6%, respectively, in the first quarter of 2027.",
+      "Smartphone storage prices are moving in the opposite direction. Contract prices for Universal Flash Storage (UFS) 3.1 256GB are forecast to fall 8% in the first quarter of 2027, as smartphone makers reduce new purchases and work through existing inventory. Embedded Multimedia Card (eMMC) 5.1 16GB prices, used mainly in TVs and entry-level devices, are projected to drop 16% over the same period. Even 512GB consumer solid-state drive prices, which had been relatively stable, are expected to decline 4%.",
+      "Sigmaintell said, \"In the case of DRAM, the restructuring of production centered on AI server products is supporting price increases, while general-purpose NAND is showing signs of oversupply. Such diverging price trends will be a key feature of the memory market next year.\"",
+      "Original Article",
+      "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+      "What's next for markets? Analyst shares his outlook for stocks, forex, gold",
+      "Oracle seeks to borrow up to $16 bln to buy OpenAI's chips - The Information"
+    ],
+    "html": null
+  }
+}
