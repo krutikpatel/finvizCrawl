@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html",
+    "fetched_at": "2026-12-31T07:00:31.233049-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener's rating scale isn't labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.\nThe Consensus Leaderboard\nWhat Stands Out\n-\nStrongest consensus: Analysts rate Monolithic (MPWR) most bullishly overall. Among deeply covered names (30 or more analysts), Broadcom (AVGO) has the best score at 1.29, followed by Analog Devices (ADI), Lam Research (LRCX) and AMD (AMD).\n-\nRating plus upside: Lam Research (LRCX), Applied Materials (AMAT), Micron (MU) and Marvell (MRVL) combine a rating of 1.45 or better with 61% to 86% target upside and 30 or more analysts. This is the broadest support in the group. Equipment makers and memory are cyclical, so earnings forecasts carry more risk.\n-\nRating without upside: Lattice (LSCC) is rated a buy by analysts, but its price (+144.4% YTD) already sits above their average target. Analysts may be slow to raise targets, or the stock may have run too far.\n-\nBear case: Targets lag fast rallies. A wide gap, as at Credo Technology (CRDO), can mean undervaluation, or it can mean estimates that haven't been cut yet. Consensus ratings are also a lagging signal, and chip earnings swing with the cycle.",
+    "text_blocks": [
+      "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener's rating scale isn't labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.",
+      "The Consensus Leaderboard",
+      "What Stands Out",
+      "-",
+      "Strongest consensus: Analysts rate Monolithic (MPWR) most bullishly overall. Among deeply covered names (30 or more analysts), Broadcom (AVGO) has the best score at 1.29, followed by Analog Devices (ADI), Lam Research (LRCX) and AMD (AMD).",
+      "-",
+      "Rating plus upside: Lam Research (LRCX), Applied Materials (AMAT), Micron (MU) and Marvell (MRVL) combine a rating of 1.45 or better with 61% to 86% target upside and 30 or more analysts. This is the broadest support in the group. Equipment makers and memory are cyclical, so earnings forecasts carry more risk.",
+      "-",
+      "Rating without upside: Lattice (LSCC) is rated a buy by analysts, but its price (+144.4% YTD) already sits above their average target. Analysts may be slow to raise targets, or the stock may have run too far.",
+      "-",
+      "Bear case: Targets lag fast rallies. A wide gap, as at Credo Technology (CRDO), can mean undervaluation, or it can mean estimates that haven't been cut yet. Consensus ratings are also a lagging signal, and chip earnings swing with the cycle."
+    ],
+    "html": null
+  }
+}

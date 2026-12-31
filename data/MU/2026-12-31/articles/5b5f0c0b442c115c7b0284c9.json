@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MU",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/memory-price-forecasts-signal-strong-113002064.html",
+    "fetched_at": "2026-12-31T07:00:15.187858-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "New Memory Price Forecasts Signal Strong Demand for Micron but Raises Questions About Its Stock Performance",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Micron Technology could benefit from continued strength in the memory chip market in 2027, although new pricing forecasts suggest the semiconductor manufacturer may face challenges sustaining the extraordinary earnings growth that fueled its stock performance.\nTaiwan-based market research firm TrendForce expects dynamic random-access memory (DRAM) prices to increase between 3% and 8% in the first quarter of 2027 compared with the previous quarter. According to CNBC. Meanwhile, NAND flash memory prices are projected to decline between 3% and 8% during the same period.\nThe diverging forecasts are particularly relevant for Micron, which generates a substantial portion of its revenue from DRAM products, including the high-bandwidth memory (HBM) used in advanced artificial intelligence infrastructure.\nThe projections are broadly consistent with the outlook Micron provided when it reported quarterly earnings earlier in December. \"We still see supply-demand conditions remaining tight in calendar 2027 and 2028, with DRAM tighter than in 2026 and NAND as tight as in 2026,\" Micron CEO Sanjay Mehrotra said.\nThe growing demand for memory chips has been driven by technology companies investing heavily in AI infrastructure. Advanced AI systems require increasingly large amounts of memory to process information, train models and deliver responses to users.\nHigh-bandwidth memory has become particularly important because it allows AI accelerators to access vast amounts of data at high speeds while improving energy efficiency. This has positioned memory manufacturers such as Micron, Samsung Electronics and SK Hynix as critical suppliers in the global AI ecosystem.\nHigher memory prices generally support revenue growth and profit margins for manufacturers. When prices rise more slowly, companies may need stronger shipment volumes, manufacturing efficiencies or a more profitable product mix to maintain the same pace of earnings growth.\nMicron shares have gained approximately 150% in 2026 but remain more than 40% below their all-time intraday high of $1,255, reached on June 25. The stock's performance over the past six months reflects uncertainty about how much additional growth investors can expect from the memory industry's expansion.\nAt approximately 3.8 times forward earnings estimates, Micron trades at a relatively low valuation. However, memory manufacturers have historically traded at discounted multiples during periods of heightened profitability because of the industry's cyclical nature. An eventual increase in manufacturing capacity or weakening demand could put pressure on prices and earnings, even after extended periods of supply shortages.\nThe current AI investment cycle could alter those historical patterns. While previous memory industry expansions were largely driven by personal computers, smartphones and conventional data centers, emerging AI applications are creating new sources of demand.\nNAND chips provide persistent data storage in products such as solid-state drives, smartphones and enterprise storage systems. Although DRAM represents the larger opportunity for Micron, weakness in NAND pricing could partially offset gains elsewhere in its business.\nThe 10-year U.S. Treasury yield is on track to finish 2026 above 5% for the first time since 2001, while investors are anticipating additional Federal Reserve interest rate increases next year as inflation remains elevated.",
+    "text_blocks": [
+      "Micron Technology could benefit from continued strength in the memory chip market in 2027, although new pricing forecasts suggest the semiconductor manufacturer may face challenges sustaining the extraordinary earnings growth that fueled its stock performance.",
+      "Taiwan-based market research firm TrendForce expects dynamic random-access memory (DRAM) prices to increase between 3% and 8% in the first quarter of 2027 compared with the previous quarter. According to CNBC. Meanwhile, NAND flash memory prices are projected to decline between 3% and 8% during the same period.",
+      "The diverging forecasts are particularly relevant for Micron, which generates a substantial portion of its revenue from DRAM products, including the high-bandwidth memory (HBM) used in advanced artificial intelligence infrastructure.",
+      "The projections are broadly consistent with the outlook Micron provided when it reported quarterly earnings earlier in December. \"We still see supply-demand conditions remaining tight in calendar 2027 and 2028, with DRAM tighter than in 2026 and NAND as tight as in 2026,\" Micron CEO Sanjay Mehrotra said.",
+      "The growing demand for memory chips has been driven by technology companies investing heavily in AI infrastructure. Advanced AI systems require increasingly large amounts of memory to process information, train models and deliver responses to users.",
+      "High-bandwidth memory has become particularly important because it allows AI accelerators to access vast amounts of data at high speeds while improving energy efficiency. This has positioned memory manufacturers such as Micron, Samsung Electronics and SK Hynix as critical suppliers in the global AI ecosystem.",
+      "Higher memory prices generally support revenue growth and profit margins for manufacturers. When prices rise more slowly, companies may need stronger shipment volumes, manufacturing efficiencies or a more profitable product mix to maintain the same pace of earnings growth.",
+      "Micron shares have gained approximately 150% in 2026 but remain more than 40% below their all-time intraday high of $1,255, reached on June 25. The stock's performance over the past six months reflects uncertainty about how much additional growth investors can expect from the memory industry's expansion.",
+      "At approximately 3.8 times forward earnings estimates, Micron trades at a relatively low valuation. However, memory manufacturers have historically traded at discounted multiples during periods of heightened profitability because of the industry's cyclical nature. An eventual increase in manufacturing capacity or weakening demand could put pressure on prices and earnings, even after extended periods of supply shortages.",
+      "The current AI investment cycle could alter those historical patterns. While previous memory industry expansions were largely driven by personal computers, smartphones and conventional data centers, emerging AI applications are creating new sources of demand.",
+      "NAND chips provide persistent data storage in products such as solid-state drives, smartphones and enterprise storage systems. Although DRAM represents the larger opportunity for Micron, weakness in NAND pricing could partially offset gains elsewhere in its business.",
+      "The 10-year U.S. Treasury yield is on track to finish 2026 above 5% for the first time since 2001, while investors are anticipating additional Federal Reserve interest rate increases next year as inflation remains elevated."
+    ],
+    "html": null
+  }
+}

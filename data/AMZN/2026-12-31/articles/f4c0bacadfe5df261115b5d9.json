@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMZN",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/media-advertising/articles/amazon-removes-ad-pacing-metrics-133816076.html",
+    "fetched_at": "2026-12-31T07:00:41.397183-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "As industry insiders struggle to find datawithin campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.\nAdvertisers have until Jan.15 to find alternative methods of retrieving, calculating or monitoring campaigns, according to the post, which explains what will change, why and how to update report requests andwhere advertisers can view pacing for display, video and audio campaigns after the removal.\nPacing measures how quickly a campaign is spending its budget relative to its scheduled timeframe, also known as \"flight.\"\nThe move is part of a massive cleanup of Amazon's advertising infrastructure, which will occur in January. It is designed to eliminate conflictingdata and force a shift toward unified reporting and AI-assisted campaign management.\nThe cleanup aims to protect media buyers from making bad decisions with faulty numbers, although the suddenchange creates short-term challenges for teams that have not updated their tools.\nAmazon explains that current flight-pacing metrics are not reliable to determine budgets, and describe onlythe active time frame as the report runs, so its values change with every run, dropping to 0 once they have ended.\n\"Say you run a report on 12/1 for 12/1 and see a value of 100,\"Amazon explains in a post. \"On 12/2 you run a report for 12/2 and see 50. If you then rerun the 12/1 report on 12/2, it also shows 50, not the 100 you saw on 12/1.\"\nUnreliablemeans that adding these values across days produces totals that marketers cannot or should not act on if they want to improve performance.\n\"Summing previous day spend across a 30-dayreport doesn't give you 30 days of spend,\" according to the post, which tells advertisers to remove the current flight-pacing metrics before the deadline.\nAdvertisers can seepacing for display, video and audio campaigns in the Pacing card in campaign manager, or by asking the agent in the Chat panel of Amazon Ads Agent, formerly the Amazon Ads console, by selectingCampaigns in the left sidebar to open the campaign manager feature.\nThe page header also shows the campaign's status, days remaining in the timeframe, delivery rate and internal campaignID.\nAgencies and brands that run custom scripts are at the highest risk, but Amazon notes that the fields in reports for these metrics have been returning an empty value -- which means no data-- since Dec. 17, 2026.",
+    "text_blocks": [
+      "As industry insiders struggle to find datawithin campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.",
+      "Advertisers have until Jan.15 to find alternative methods of retrieving, calculating or monitoring campaigns, according to the post, which explains what will change, why and how to update report requests andwhere advertisers can view pacing for display, video and audio campaigns after the removal.",
+      "Pacing measures how quickly a campaign is spending its budget relative to its scheduled timeframe, also known as \"flight.\"",
+      "The move is part of a massive cleanup of Amazon's advertising infrastructure, which will occur in January. It is designed to eliminate conflictingdata and force a shift toward unified reporting and AI-assisted campaign management.",
+      "The cleanup aims to protect media buyers from making bad decisions with faulty numbers, although the suddenchange creates short-term challenges for teams that have not updated their tools.",
+      "Amazon explains that current flight-pacing metrics are not reliable to determine budgets, and describe onlythe active time frame as the report runs, so its values change with every run, dropping to 0 once they have ended.",
+      "\"Say you run a report on 12/1 for 12/1 and see a value of 100,\"Amazon explains in a post. \"On 12/2 you run a report for 12/2 and see 50. If you then rerun the 12/1 report on 12/2, it also shows 50, not the 100 you saw on 12/1.\"",
+      "Unreliablemeans that adding these values across days produces totals that marketers cannot or should not act on if they want to improve performance.",
+      "\"Summing previous day spend across a 30-dayreport doesn't give you 30 days of spend,\" according to the post, which tells advertisers to remove the current flight-pacing metrics before the deadline.",
+      "Advertisers can seepacing for display, video and audio campaigns in the Pacing card in campaign manager, or by asking the agent in the Chat panel of Amazon Ads Agent, formerly the Amazon Ads console, by selectingCampaigns in the left sidebar to open the campaign manager feature.",
+      "The page header also shows the campaign's status, days remaining in the timeframe, delivery rate and internal campaignID.",
+      "Agencies and brands that run custom scripts are at the highest risk, but Amazon notes that the fields in reports for these metrics have been returning an empty value -- which means no data-- since Dec. 17, 2026."
+    ],
+    "html": null
+  }
+}

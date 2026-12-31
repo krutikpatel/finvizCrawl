@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+    "fetched_at": "2026-12-31T07:00:45.156631-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "-\nOpenAI plans to deploy its AI-assisted Jalapeño chips at an 8-gigawatt Ohio facility slated to open in 2028.\n-\nHo said AI models are dismantling traditional engineering silos across cooling, networking, rack layouts and supply-chain forecasting.\n-\nWhile keeping partnerships open with rivals such as AMD, Nvidia and Google to meet surging demand, Ho did not rule out manufacturing its own silicon in the future.\nOpenAI is reportedly weighing a future in which it controls far more of the physical machinery behind artificial intelligence, including the possibility of operating its own chip factories, according to a Semafor report.\nRichard Ho, OpenAI's vice president of hardware, told Semafor in an interview that AI's growing role in chip design and infrastructure planning is making projects such as chip fabrication plants appear less far-fetched. When asked whether OpenAI could eventually build a chip plant, Ho did not dismiss the idea, saying he would not put it out of the question to \"go full full full vertical.\"\nOhio Facility And Jalapeño Chips Ahead of IPO\nOpenAI intends to open a data center in Ohio in 2028 with initial capacity slated to start around 800 MW in 2028 and scale toward roughly 8 GW of IT compute capacity. The data center is slated to host OpenAI's Jalapeño accelerators, which were developed with assistance from the company's AI models.\nCustom silicon is central to OpenAI's financial positioning as it moves toward an initial public offering amid investor anxiety over steep infrastructure bills and competition from Anthropic (ANT), which listed on the Nasdaq on November 19.\nBreaking Silos and Navigating Supply Constraints\nHo highlighted in his interview with Semafor that data center design was the domain of specialists and that many of the designs were so complex that they were siloed. Now, thanks to AI, those silos are going away. \"It has expertise across a wide number of these domain spaces and is able to find optimizations across a number of them,\" Ho said.\nOpenAI is also applying models to supply chain forecasting, Ho said, helping teams anticipate bottlenecks involving components such as connectors, rack screws and optical lasers.\n\"If you were to give it full freedom across the entire stack, what could it do? That's an interesting question,\" Ho said, adding, \"I haven't done that\".\nNear term, OpenAI's hardware push centers on expanding compute supply—even by collaborating with outside vendors. Meanwhile, OpenAI and AMD earlier in October announced a 6 gigawatt agreement to power OpenAI's next-generation AI infrastructure across multiple generations of AMD Instinct GPUs.",
+    "text_blocks": [
+      "-",
+      "OpenAI plans to deploy its AI-assisted Jalapeño chips at an 8-gigawatt Ohio facility slated to open in 2028.",
+      "-",
+      "Ho said AI models are dismantling traditional engineering silos across cooling, networking, rack layouts and supply-chain forecasting.",
+      "-",
+      "While keeping partnerships open with rivals such as AMD, Nvidia and Google to meet surging demand, Ho did not rule out manufacturing its own silicon in the future.",
+      "OpenAI is reportedly weighing a future in which it controls far more of the physical machinery behind artificial intelligence, including the possibility of operating its own chip factories, according to a Semafor report.",
+      "Richard Ho, OpenAI's vice president of hardware, told Semafor in an interview that AI's growing role in chip design and infrastructure planning is making projects such as chip fabrication plants appear less far-fetched. When asked whether OpenAI could eventually build a chip plant, Ho did not dismiss the idea, saying he would not put it out of the question to \"go full full full vertical.\"",
+      "Ohio Facility And Jalapeño Chips Ahead of IPO",
+      "OpenAI intends to open a data center in Ohio in 2028 with initial capacity slated to start around 800 MW in 2028 and scale toward roughly 8 GW of IT compute capacity. The data center is slated to host OpenAI's Jalapeño accelerators, which were developed with assistance from the company's AI models.",
+      "Custom silicon is central to OpenAI's financial positioning as it moves toward an initial public offering amid investor anxiety over steep infrastructure bills and competition from Anthropic (ANT), which listed on the Nasdaq on November 19.",
+      "Breaking Silos and Navigating Supply Constraints",
+      "Ho highlighted in his interview with Semafor that data center design was the domain of specialists and that many of the designs were so complex that they were siloed. Now, thanks to AI, those silos are going away. \"It has expertise across a wide number of these domain spaces and is able to find optimizations across a number of them,\" Ho said.",
+      "OpenAI is also applying models to supply chain forecasting, Ho said, helping teams anticipate bottlenecks involving components such as connectors, rack screws and optical lasers.",
+      "\"If you were to give it full freedom across the entire stack, what could it do? That's an interesting question,\" Ho said, adding, \"I haven't done that\".",
+      "Near term, OpenAI's hardware push centers on expanding compute supply—even by collaborating with outside vendors. Meanwhile, OpenAI and AMD earlier in October announced a 6 gigawatt agreement to power OpenAI's next-generation AI infrastructure across multiple generations of AMD Instinct GPUs."
+    ],
+    "html": null
+  }
+}

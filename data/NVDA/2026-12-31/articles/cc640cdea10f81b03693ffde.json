@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/options/articles/exclusive-hedging-nvidia-chip-costs-124531718.html",
+    "fetched_at": "2026-12-31T07:00:37.997484-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nKalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn't convinced.\n\"I mean, I think that hedging on Kalshi on something that doesn't settle is just pure gambling,\" Miglino, CEO of Axe Compute (NASDAQ:AGPU), told Benzinga.\nKalshi's contracts do settle, but only in cash, so nobody gets a chip. Miglino said chip prices can vary widely from one deal to the next, depending on a number of variables, so it's very hard to price a chip accurately.\nKalshi Sees a 'Massive' Opportunity\nAirlines often lock in fuel prices in case oil jumps, and Kalshi wants to offer AI companies similar protection on chips. In July, it launched forecasts of future chip rents, built from bets on its markets, to help them hedge computing costs.\nBut an airline's oil hedge typically pays more the higher oil climbs, while Kalshi's bets are binary and pay the same whether chip rents creep past a set price or double.\nBy November those markets were gone amid talks with regulators, though co-founder Luana Lopes Lara was still predicting \"an absolutely massive, massive market.\"\nKalshi did not immediately respond to a request for comment.\nOne Chip, Two Prices\nFor a hedge to offset higher bills, the index must rise with the rent. With B300s like those in Axe's Georgia data center, Miglino said, one price \"could be completely different than another B300 price because of everything that comes along with it,\" including storage, networking and location.\nOn Oct. 2, price tracker Ornn put B300 rent at $12.59 an hour, while Silicon Data put it at $6.70. By Dec. 30, Ornn was at $9.50 and Silicon Data at $8.72.\nA renter using Ornn to hedge against rising costs would have watched its index fall while Silicon Data's climbed. Ornn tracks on-demand rentals, while Silicon Data adjusts for rental length, chip count and how the chips connect.\nWho's Actually Hedging?\nPolymarket is still taking similar bets, and on Thursday its traders gave January's average B300 price a 32% chance of topping $10 an hour. A company worried about rising rents could buy that bet and still lose out, because it pays on Ornn's index alone. If the company's own rent rose to $12 but Ornn averaged $9.90, it would collect nothing.\nAneraLabs, which tested the idea with a six-figure Polymarket trade, found \"almost no demand\" from businesses that buy or sell computing power, CEO Vishwa Naik wrote in October. He said the cloud giants serving OpenAI and Anthropic already lock in their rates for years, so they have nothing to hedge.",
+    "text_blocks": [
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn't convinced.",
+      "\"I mean, I think that hedging on Kalshi on something that doesn't settle is just pure gambling,\" Miglino, CEO of Axe Compute (NASDAQ:AGPU), told Benzinga.",
+      "Kalshi's contracts do settle, but only in cash, so nobody gets a chip. Miglino said chip prices can vary widely from one deal to the next, depending on a number of variables, so it's very hard to price a chip accurately.",
+      "Kalshi Sees a 'Massive' Opportunity",
+      "Airlines often lock in fuel prices in case oil jumps, and Kalshi wants to offer AI companies similar protection on chips. In July, it launched forecasts of future chip rents, built from bets on its markets, to help them hedge computing costs.",
+      "But an airline's oil hedge typically pays more the higher oil climbs, while Kalshi's bets are binary and pay the same whether chip rents creep past a set price or double.",
+      "By November those markets were gone amid talks with regulators, though co-founder Luana Lopes Lara was still predicting \"an absolutely massive, massive market.\"",
+      "Kalshi did not immediately respond to a request for comment.",
+      "One Chip, Two Prices",
+      "For a hedge to offset higher bills, the index must rise with the rent. With B300s like those in Axe's Georgia data center, Miglino said, one price \"could be completely different than another B300 price because of everything that comes along with it,\" including storage, networking and location.",
+      "On Oct. 2, price tracker Ornn put B300 rent at $12.59 an hour, while Silicon Data put it at $6.70. By Dec. 30, Ornn was at $9.50 and Silicon Data at $8.72.",
+      "A renter using Ornn to hedge against rising costs would have watched its index fall while Silicon Data's climbed. Ornn tracks on-demand rentals, while Silicon Data adjusts for rental length, chip count and how the chips connect.",
+      "Who's Actually Hedging?",
+      "Polymarket is still taking similar bets, and on Thursday its traders gave January's average B300 price a 32% chance of topping $10 an hour. A company worried about rising rents could buy that bet and still lose out, because it pays on Ornn's index alone. If the company's own rent rose to $12 but Ornn averaged $9.90, it would collect nothing.",
+      "AneraLabs, which tested the idea with a six-figure Polymarket trade, found \"almost no demand\" from businesses that buy or sell computing power, CEO Vishwa Naik wrote in October. He said the cloud giants serving OpenAI and Anthropic already lock in their rates for years, so they have nothing to hedge."
+    ],
+    "html": null
+  }
+}

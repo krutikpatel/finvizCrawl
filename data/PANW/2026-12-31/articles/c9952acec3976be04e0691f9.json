@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PANW",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+    "fetched_at": "2026-12-31T07:00:47.730964-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- Cybersecurity stocks extended their rally in Thursday premarket trading, as a string of security incidents disclosed at major companies in recent days kept the threat of cyberattacks in focus.\nPalo Alto Networks rose 2.6% by 4:34 a.m. ET, after closing 3% higher on Wednesday. CrowdStrike gained 3.1% following a 3.4% advance in the regular session, and Okta also rose 3.1% after jumping 4.8%.\nCloudflare added 2.9% after climbing 4.9%, while Rubrik gained 5.6% after closing 10.1% higher.\nAmong the latest disclosures came those from Google, which said in a blog post on Tuesday that an attacker stole software code from two of its recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on Dec. 24 and 25. The attacker exploited a vulnerability involving an employee's credential, such as a password, the post said.\nOn Wednesday, Reuters reported, citing a person familiar with the matter, that Anthropic had detected and foiled break-in attempts similar to those Google disclosed. The company had no indication that anything was stolen, the report said, and found no impact on source code, customer or employee data, models or model weights.\nAnthropic CEO Dario Amodei later said the company had dodged a hacking campaign but that its security needed to be far stronger. He said Anthropic had moved some of its best technical staff to security work in recent months and plans to step up those efforts in January.\nAmodei urged the AI industry to invest significantly more in security even if it slows model development. He said he agreed with those who argue that \"having a lead is pointless if [intellectual property] and models can simply be stolen.\"\nThe incidents add to a recent wave of attacks that have been linked to sophisticated new AI systems capable of running large hacking campaigns.\nShares of RS Group, the British industrial and electronics distributor, fell sharply on Wednesday after it became the latest high-profile victim. The London-listed company warned investors on Dec. 30 that the incident could cut as much as 100 million pounds ($127.3 million) from its fiscal 2027 revenue.",
+    "text_blocks": [
+      "Investing.com -- Cybersecurity stocks extended their rally in Thursday premarket trading, as a string of security incidents disclosed at major companies in recent days kept the threat of cyberattacks in focus.",
+      "Palo Alto Networks rose 2.6% by 4:34 a.m. ET, after closing 3% higher on Wednesday. CrowdStrike gained 3.1% following a 3.4% advance in the regular session, and Okta also rose 3.1% after jumping 4.8%.",
+      "Cloudflare added 2.9% after climbing 4.9%, while Rubrik gained 5.6% after closing 10.1% higher.",
+      "Among the latest disclosures came those from Google, which said in a blog post on Tuesday that an attacker stole software code from two of its recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on Dec. 24 and 25. The attacker exploited a vulnerability involving an employee's credential, such as a password, the post said.",
+      "On Wednesday, Reuters reported, citing a person familiar with the matter, that Anthropic had detected and foiled break-in attempts similar to those Google disclosed. The company had no indication that anything was stolen, the report said, and found no impact on source code, customer or employee data, models or model weights.",
+      "Anthropic CEO Dario Amodei later said the company had dodged a hacking campaign but that its security needed to be far stronger. He said Anthropic had moved some of its best technical staff to security work in recent months and plans to step up those efforts in January.",
+      "Amodei urged the AI industry to invest significantly more in security even if it slows model development. He said he agreed with those who argue that \"having a lead is pointless if [intellectual property] and models can simply be stolen.\"",
+      "The incidents add to a recent wave of attacks that have been linked to sophisticated new AI systems capable of running large hacking campaigns.",
+      "Shares of RS Group, the British industrial and electronics distributor, fell sharply on Wednesday after it became the latest high-profile victim. The London-listed company warned investors on Dec. 30 that the incident could cut as much as 100 million pounds ($127.3 million) from its fiscal 2027 revenue."
+    ],
+    "html": null
+  }
+}

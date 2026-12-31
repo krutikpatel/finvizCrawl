@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "ticker": "TSLA",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html",
+    "fetched_at": "2026-12-31T07:00:06.812471-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- The setup for Tesla Inc (TSLA) heading into 2027 is neutral-to-cautious: improving technical momentum, but an extremely demanding valuation.\nThe latest close was $387.54 as of Dec 30, 3:59 PM EST. Pre-market trading was $385.06 as of Dec 31, 7:50 AM EST.\nA Valuation Tug-Of-War\nTechnical Regime\nMomentum stabilizes. On the daily chart as of Dec 30:\n-\nPrice: $387.54\n-\n20-day EMA: 383.49\n-\n50-day SMA: 384.42\n-\n200-day SMA: 378.80\n-\nRSI(14): 52.35\n-\nMACD histogram: +1.46\nPrice sits above all three moving averages, while RSI remains neutral. MACD has turned positive, but not forcefully. This is a recovery attempt, not yet a confirmed trend acceleration.\nKey trigger: Tesla Inc (TSLA) breaking above $400 would improve the bullish case. The next major technical challenge is the late-2026 range near the low-$420s.\nRisk line: Tesla Inc (TSLA) breaking below $378.80 would put price back under the daily 200-day SMA. That would weaken the setup and expose the mid-$350s area.\nFundamentals Fight Back\nThe core business has not yet earned the autonomy premium:\n-\nRevenue fell from $97.69B in 2024 to $94.83B in 2025.\n-\nNet income dropped from $7.13B to $3.79B over the same period.\n-\nGross margin remained near 18.0%, versus 25.6% in 2022.\n-\nLevered free cash flow improved to $6.22B in 2025, but remains below 2022's $7.56B.\nThe bull case depends on revenue reacceleration and new software-like businesses. Consensus forecasts point to roughly $122.06B of 2027 revenue and $2.00 of 2027 EPS.\nThe bear case is arithmetic: at $387.54, the stock trades near 194 times forecast 2027 EPS. The FinQL forecast is slightly lower at $1.98 EPS and $121.82B revenue, highlighting ordinary estimate dispersion.\nThe 2027 Test\nThe 2027 question is not simply whether deliveries recover. It is whether autonomy, robotics, and energy storage become measurable profit engines.\nRecent coverage makes the dependency clear. A Dec 30 analysis argued that a record delivery year could restore confidence, but said the valuation remains tied to autonomy and robotics. Read more",
+    "text_blocks": [
+      "Investing.com -- The setup for Tesla Inc (TSLA) heading into 2027 is neutral-to-cautious: improving technical momentum, but an extremely demanding valuation.",
+      "The latest close was $387.54 as of Dec 30, 3:59 PM EST. Pre-market trading was $385.06 as of Dec 31, 7:50 AM EST.",
+      "A Valuation Tug-Of-War",
+      "Technical Regime",
+      "Momentum stabilizes. On the daily chart as of Dec 30:",
+      "-",
+      "Price: $387.54",
+      "-",
+      "20-day EMA: 383.49",
+      "-",
+      "50-day SMA: 384.42",
+      "-",
+      "200-day SMA: 378.80",
+      "-",
+      "RSI(14): 52.35",
+      "-",
+      "MACD histogram: +1.46",
+      "Price sits above all three moving averages, while RSI remains neutral. MACD has turned positive, but not forcefully. This is a recovery attempt, not yet a confirmed trend acceleration.",
+      "Key trigger: Tesla Inc (TSLA) breaking above $400 would improve the bullish case. The next major technical challenge is the late-2026 range near the low-$420s.",
+      "Risk line: Tesla Inc (TSLA) breaking below $378.80 would put price back under the daily 200-day SMA. That would weaken the setup and expose the mid-$350s area.",
+      "Fundamentals Fight Back",
+      "The core business has not yet earned the autonomy premium:",
+      "-",
+      "Revenue fell from $97.69B in 2024 to $94.83B in 2025.",
+      "-",
+      "Net income dropped from $7.13B to $3.79B over the same period.",
+      "-",
+      "Gross margin remained near 18.0%, versus 25.6% in 2022.",
+      "-",
+      "Levered free cash flow improved to $6.22B in 2025, but remains below 2022's $7.56B.",
+      "The bull case depends on revenue reacceleration and new software-like businesses. Consensus forecasts point to roughly $122.06B of 2027 revenue and $2.00 of 2027 EPS.",
+      "The bear case is arithmetic: at $387.54, the stock trades near 194 times forecast 2027 EPS. The FinQL forecast is slightly lower at $1.98 EPS and $121.82B revenue, highlighting ordinary estimate dispersion.",
+      "The 2027 Test",
+      "The 2027 question is not simply whether deliveries recover. It is whether autonomy, robotics, and energy storage become measurable profit engines.",
+      "Recent coverage makes the dependency clear. A Dec 30 analysis argued that a record delivery year could restore confidence, but said the valuation remains tied to autonomy and robotics. Read more"
+    ],
+    "html": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AMD",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+    "fetched_at": "2026-12-31T07:00:45.147130-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Stocks drop as AI uncertainty mounts",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "By Chuck Mikolajczak and Purvi Agarwal\nNEW YORK, Dec 30 (Reuters) - US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the AI trade grew after a report that SpaceX engineers covertly used Anthropic's AI models, while investors digested the minutes from the Federal Reserve's latest meeting.\nSpaceX shares closed 2.3% lower, extending declines after the New York Times reported the company's engineers used Anthropic's AI models to train its Grok chatbot, with SpaceX cutting off employee access last month after a complaint from Anthropic. Anthropic shares rose 2%.\nFollowing the report, SpaceX CEO Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving \"tainted data.\"\nConcerns surrounding the AI sector have piled up in recent weeks. Investors have questioned whether the AI trade can last, given the debt-funded buildout of AI infrastructure and uncertain returns, as interest rates rise on expectations of more Fed rate hikes.\nIn addition, chip designer Nvidia, which is central to the AI buildout, came under sharper scrutiny over its chip exports, and more regulation is anticipated in the new year as the Democratic-controlled Congress takes office. In another setback, President Donald Trump said on Sunday he would allow a bill restricting Chinese access to advanced chips to become law without his signature.\n\"It is a competitive space and they're after each other's territory,\" said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York.\n\"But the momentum is still there in terms of the buildout of data centers, the need for better and better and more powerful and more powerful chips. That's all still happening despite all this negativity.\"\nINVESTORS FLOCK TO CYBERSECURITY\nInvestors flocked to cybersecurity companies such as CrowdStrike, up 3.4%, and Palo Alto Networks, up 3%, following AI-driven cyberattacks worldwide. Alphabet-owned Google said on Tuesday a hacker had stolen code from two of its Gemini AI models.\nReuters reported on Wednesday, citing a person familiar with the matter, that Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google.\nThe Dow Jones Industrial Average fell 493.43 points, or 0.98%, to 49,962.51, the S&P 500 lost 61.96 points, or 0.84%, to 7,331.44 and the Nasdaq Composite shed 206.51 points, or 0.83%, to 24,729.82.\nThe declines pushed the S&P 500 down 0.2% for December, putting the index on track for its fourth straight monthly decline. That would mark its longest streak of monthly losses since 2011 and the first time the index has ended the year with four straight monthly drops since 1941.",
+    "text_blocks": [
+      "By Chuck Mikolajczak and Purvi Agarwal",
+      "NEW YORK, Dec 30 (Reuters) - US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the AI trade grew after a report that SpaceX engineers covertly used Anthropic's AI models, while investors digested the minutes from the Federal Reserve's latest meeting.",
+      "SpaceX shares closed 2.3% lower, extending declines after the New York Times reported the company's engineers used Anthropic's AI models to train its Grok chatbot, with SpaceX cutting off employee access last month after a complaint from Anthropic. Anthropic shares rose 2%.",
+      "Following the report, SpaceX CEO Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving \"tainted data.\"",
+      "Concerns surrounding the AI sector have piled up in recent weeks. Investors have questioned whether the AI trade can last, given the debt-funded buildout of AI infrastructure and uncertain returns, as interest rates rise on expectations of more Fed rate hikes.",
+      "In addition, chip designer Nvidia, which is central to the AI buildout, came under sharper scrutiny over its chip exports, and more regulation is anticipated in the new year as the Democratic-controlled Congress takes office. In another setback, President Donald Trump said on Sunday he would allow a bill restricting Chinese access to advanced chips to become law without his signature.",
+      "\"It is a competitive space and they're after each other's territory,\" said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York.",
+      "\"But the momentum is still there in terms of the buildout of data centers, the need for better and better and more powerful and more powerful chips. That's all still happening despite all this negativity.\"",
+      "INVESTORS FLOCK TO CYBERSECURITY",
+      "Investors flocked to cybersecurity companies such as CrowdStrike, up 3.4%, and Palo Alto Networks, up 3%, following AI-driven cyberattacks worldwide. Alphabet-owned Google said on Tuesday a hacker had stolen code from two of its Gemini AI models.",
+      "Reuters reported on Wednesday, citing a person familiar with the matter, that Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google.",
+      "The Dow Jones Industrial Average fell 493.43 points, or 0.98%, to 49,962.51, the S&P 500 lost 61.96 points, or 0.84%, to 7,331.44 and the Nasdaq Composite shed 206.51 points, or 0.83%, to 24,729.82.",
+      "The declines pushed the S&P 500 down 0.2% for December, putting the index on track for its fourth straight monthly decline. That would mark its longest streak of monthly losses since 2011 and the first time the index has ended the year with four straight monthly drops since 1941."
+    ],
+    "html": null
+  }
+}
