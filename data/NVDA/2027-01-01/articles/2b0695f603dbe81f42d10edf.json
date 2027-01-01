@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "ticker": "NVDA",
+  "source": {
+    "name": "article",
+    "url": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html",
+    "fetched_at": "2027-01-01T07:00:44.556954-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
+    "byline": null,
+    "published_at": null,
+    "site_name": "www.digitimes.com",
+    "language": null
+  },
+  "content": {
+    "text": "A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware...\nThe article requires paid subscription.\nSubscribe Now\nA South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware...",
+    "text_blocks": [
+      "A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware...",
+      "The article requires paid subscription.",
+      "Subscribe Now",
+      "A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware..."
+    ],
+    "html": null
+  }
+}

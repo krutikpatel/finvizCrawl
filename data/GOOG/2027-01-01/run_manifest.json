@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "ticker": "GOOG",
+  "run_date": "2027-01-01",
+  "started_at": "2027-01-01T07:00:29.175114-08:00",
+  "finished_at": "2027-01-01T07:00:31.108459-08:00",
+  "timezone": "America/Los_Angeles",
+  "config": {
+    "project": {
+      "name": "finzwiz",
+      "schema_version": "1.0"
+    },
+    "output": {
+      "data_dir": "data",
+      "pretty_json": true
+    },
+    "dedup": {
+      "retention_days": 15,
+      "seen_urls_filename": "seen_urls.jsonl",
+      "compact_on_write": false
+    },
+    "scraping": {
+      "backend": "http",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+      "timeout_seconds": 30,
+      "retries": 2,
+      "delay_seconds": 1.0,
+      "max_concurrency": 5,
+      "playwright": {
+        "headless": true
+      }
+    },
+    "articles": {
+      "include_raw_html": false,
+      "max_text_chars": 0,
+      "max_articles_per_ticker": 5
+    },
+    "sentiment": {
+      "model": "gpt-5.6-terra",
+      "max_articles_per_batch": 20,
+      "log_filename": "sentiment_log.jsonl",
+      "summary_filename": "sentiment_summary.json"
+    }
+  },
+  "artifacts": {
+    "finviz_quote": "data/GOOG/2027-01-01/finviz_quote.json",
+    "finviz_news": "data/GOOG/2027-01-01/finviz_news.json",
+    "articles_dir": "data/GOOG/2027-01-01/articles",
+    "dedup_file": "data/GOOG/seen_urls.jsonl",
+    "run_manifest": "data/GOOG/2027-01-01/run_manifest.json"
+  },
+  "stats": {
+    "news_links_total": 100,
+    "news_links_new": 70,
+    "news_links_skipped_recent": 16,
+    "news_links_retry_failed": 14,
+    "articles_fetched_ok": 0,
+    "articles_failed": 5
+  },
+  "errors": [
+    {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_FV",
+      "context": {
+        "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_FV"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "403 Client Error: Forbidden for url: https://qz.com/google-meta-tiktok-california-social-media-law-123126",
+      "context": {
+        "url": "https://qz.com/google-meta-tiktok-california-social-media-law-123126"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "401 Client Error: HTTP Forbidden for url: https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_FV",
+      "context": {
+        "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_FV"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "403 Client Error: Forbidden for url: https://qz.com/before-the-gemini-4-code-theft",
+      "context": {
+        "url": "https://qz.com/before-the-gemini-4-code-theft"
+      }
+    },
+    {
+      "type": "http_error",
+      "message": "403 Client Error: Forbidden for url: https://www.ttnews.com/articles/uber-lyft-pressure-tesla-waymo",
+      "context": {
+        "url": "https://www.ttnews.com/articles/uber-lyft-pressure-tesla-waymo"
+      }
+    }
+  ]
+}

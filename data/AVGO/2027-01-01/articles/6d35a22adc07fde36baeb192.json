@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AVGO",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
+    "fetched_at": "2027-01-01T07:00:37.446434-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nSome companies that order a key AI data center chip today may not get it until the end of 2028, according to research firm TrendForce.\nThe chips clean up the signals AI servers send each other over fiber-optic cable. Only Broadcom (NASDAQ:AVGO) and Marvell (NASDAQ:MRVL) can reliably supply the most advanced ones, TrendForce said Thursday, and their customers are already waiting more than a year.\nBoth companies depend on the same manufacturer, TSMC (NYSE:TSM) which has more orders than it can fill. How long a buyer waits depends largely on how early its supplier booked space there, and on how quickly TSMC can open new factories.\n'Sorry, We Don't Have Extra 1.6T DSPs for You'\nApplied Optoelectronics (NASDAQ:AAOI) makes modules that connect AI servers over fiber-optic cable. The newest, known as 1.6T, are twice as fast as the older 800G ones and rely on the scarce chips, called digital signal processors, or DSPs.\nIn November, CEO Thompson Lin said the company had roughly $450 million in 1.6T orders but could deliver only $50 million to $70 million in the fourth quarter. CFO Stefan Murry called DSPs \"a significant limitation on 1.6T.\"\nOne customer had planned to buy mostly 800G modules, then wanted more of the faster ones, and sooner. At a Dec. 9 conference, Murry recalled what his suppliers told him.\n\"Sorry, we don't have extra 1.6T DSPs for you.\"\nMurry blamed timing rather than an overall shortage. His suppliers have to book space at TSMC about nine months ahead, so there were no spare chips when the customer changed its mind. He said the company has been assured it will get the DSPs it needs for the first half of 2027.\nWith waits across the industry already past a year, other AI companies that change their plans late could run into the same problem.\nWho Else Is in Line?\n\"TSMC is really selling slots in the queue,\" Applied Materials veteran Steve Williams told Benzinga in October. He said Nvidia (NASDAQ:NVDA) was overtaking Apple as TSMC's biggest customer, while Advanced Micro Devices couldn't get all the capacity it wanted.\nMarvell is waiting in that queue too, even as it expects revenue from the business that sells these chips to roughly double this fiscal year. CEO Matt Murphy said Dec. 1 there was \"no freeing up of supply, that's for sure.\"\nWhen Will the Wait End?\nHow fast the queue moves depends partly on how much TSMC spends on new factories. It budgeted $60 billion to $64 billion for 2026. Polymarket traders see a 77% chance its 2027 guidance, due Jan. 14, tops $81 billion.",
+    "text_blocks": [
+      "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "Some companies that order a key AI data center chip today may not get it until the end of 2028, according to research firm TrendForce.",
+      "The chips clean up the signals AI servers send each other over fiber-optic cable. Only Broadcom (NASDAQ:AVGO) and Marvell (NASDAQ:MRVL) can reliably supply the most advanced ones, TrendForce said Thursday, and their customers are already waiting more than a year.",
+      "Both companies depend on the same manufacturer, TSMC (NYSE:TSM) which has more orders than it can fill. How long a buyer waits depends largely on how early its supplier booked space there, and on how quickly TSMC can open new factories.",
+      "'Sorry, We Don't Have Extra 1.6T DSPs for You'",
+      "Applied Optoelectronics (NASDAQ:AAOI) makes modules that connect AI servers over fiber-optic cable. The newest, known as 1.6T, are twice as fast as the older 800G ones and rely on the scarce chips, called digital signal processors, or DSPs.",
+      "In November, CEO Thompson Lin said the company had roughly $450 million in 1.6T orders but could deliver only $50 million to $70 million in the fourth quarter. CFO Stefan Murry called DSPs \"a significant limitation on 1.6T.\"",
+      "One customer had planned to buy mostly 800G modules, then wanted more of the faster ones, and sooner. At a Dec. 9 conference, Murry recalled what his suppliers told him.",
+      "\"Sorry, we don't have extra 1.6T DSPs for you.\"",
+      "Murry blamed timing rather than an overall shortage. His suppliers have to book space at TSMC about nine months ahead, so there were no spare chips when the customer changed its mind. He said the company has been assured it will get the DSPs it needs for the first half of 2027.",
+      "With waits across the industry already past a year, other AI companies that change their plans late could run into the same problem.",
+      "Who Else Is in Line?",
+      "\"TSMC is really selling slots in the queue,\" Applied Materials veteran Steve Williams told Benzinga in October. He said Nvidia (NASDAQ:NVDA) was overtaking Apple as TSMC's biggest customer, while Advanced Micro Devices couldn't get all the capacity it wanted.",
+      "Marvell is waiting in that queue too, even as it expects revenue from the business that sells these chips to roughly double this fiscal year. CEO Matt Murphy said Dec. 1 there was \"no freeing up of supply, that's for sure.\"",
+      "When Will the Wait End?",
+      "How fast the queue moves depends partly on how much TSMC spends on new factories. It budgeted $60 billion to $64 billion for 2026. Polymarket traders see a 77% chance its 2027 guidance, due Jan. 14, tops $81 billion."
+    ],
+    "html": null
+  }
+}

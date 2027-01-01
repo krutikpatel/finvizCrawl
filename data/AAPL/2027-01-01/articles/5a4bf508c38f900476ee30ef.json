@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "ticker": "AAPL",
+  "source": {
+    "name": "article",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
+    "fetched_at": "2027-01-01T07:00:11.513095-08:00"
+  },
+  "extraction": {
+    "method": "http",
+    "success": true,
+    "error": null
+  },
+  "metadata": {
+    "title": "How the Mag 7 became the Lag 7 in 2026",
+    "byline": null,
+    "published_at": null,
+    "site_name": "finance.yahoo.com",
+    "language": null
+  },
+  "content": {
+    "text": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year's final trading day with a $31 loss.\nPutting the same $7,000 in a fund tracking the S&P 500 would have earned about $572. Giving each company in the index an equal say would have earned nearly $1,000.\nIt was a striking reversal for seven companies that accounted for 55% of the S&P 500's total return over the three years through 2025, according to S&P Dow Jones Indices. At the end of 2025, they made up nearly 35% of the index by market value.\nWith just hours left in 2026, the Mag 7 had become the Lag 7.\nThe SPDR S&P 500 ETF, which gives the biggest companies the most weight, returned 8.2% through Wednesday's close. The Invesco S&P 500 Equal Weight ETF, which resets each company's share to 0.2% every quarter, gained 14.2%.\nThe Roundhill Magnificent Seven ETF (MAGS), which resets the seven stocks to equal weights each quarter, eked out a 0.6% gain. The $31 loss assumes an investor bought equal amounts and never rebalanced. All returns include reinvested dividends.\nEven investors who stayed in technology had plenty of ways to beat the Mag 7. The Technology Select Sector SPDR Fund (XLK) returned 15.4%. The clear winner among the 11 S&P 500 sector funds was energy, up nearly 44%.\nA $255 gain, wiped out\nOnly Apple and Amazon beat the broad S&P 500 fund. Apple returned 25.5%, enough to turn that initial $1,000 into $1,255. Nvidia lost 26.4%, wiping out every dollar of Apple's gain and another $9, amid the Jensen Huang China chip scandal.\nAmazon gained 17.8% and Meta Platforms added 7.2%. Microsoft lost 3.6%, Google parent Alphabet fell 9.6% and Tesla dropped 13.8%.\nAs recently as October, Nvidia was setting records. The chipmaker closed Wednesday at $136.67, down 44% from its Oct. 6 high of $243.37.\nDemand for its artificial intelligence chips was still booming. On Nov. 17, Nvidia reported that data center revenue had more than doubled from a year earlier to $107.6 billion in the quarter ended Oct. 25.",
+    "text_blocks": [
+      "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year's final trading day with a $31 loss.",
+      "Putting the same $7,000 in a fund tracking the S&P 500 would have earned about $572. Giving each company in the index an equal say would have earned nearly $1,000.",
+      "It was a striking reversal for seven companies that accounted for 55% of the S&P 500's total return over the three years through 2025, according to S&P Dow Jones Indices. At the end of 2025, they made up nearly 35% of the index by market value.",
+      "With just hours left in 2026, the Mag 7 had become the Lag 7.",
+      "The SPDR S&P 500 ETF, which gives the biggest companies the most weight, returned 8.2% through Wednesday's close. The Invesco S&P 500 Equal Weight ETF, which resets each company's share to 0.2% every quarter, gained 14.2%.",
+      "The Roundhill Magnificent Seven ETF (MAGS), which resets the seven stocks to equal weights each quarter, eked out a 0.6% gain. The $31 loss assumes an investor bought equal amounts and never rebalanced. All returns include reinvested dividends.",
+      "Even investors who stayed in technology had plenty of ways to beat the Mag 7. The Technology Select Sector SPDR Fund (XLK) returned 15.4%. The clear winner among the 11 S&P 500 sector funds was energy, up nearly 44%.",
+      "A $255 gain, wiped out",
+      "Only Apple and Amazon beat the broad S&P 500 fund. Apple returned 25.5%, enough to turn that initial $1,000 into $1,255. Nvidia lost 26.4%, wiping out every dollar of Apple's gain and another $9, amid the Jensen Huang China chip scandal.",
+      "Amazon gained 17.8% and Meta Platforms added 7.2%. Microsoft lost 3.6%, Google parent Alphabet fell 9.6% and Tesla dropped 13.8%.",
+      "As recently as October, Nvidia was setting records. The chipmaker closed Wednesday at $136.67, down 44% from its Oct. 6 high of $243.37.",
+      "Demand for its artificial intelligence chips was still booming. On Nov. 17, Nvidia reported that data center revenue had more than doubled from a year earlier to $107.6 billion in the quarter ended Oct. 25."
+    ],
+    "html": null
+  }
+}
